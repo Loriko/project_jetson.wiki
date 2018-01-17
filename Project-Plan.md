@@ -1,0 +1,2 @@
+## Purpose of Page
+This page is meant to define what milestones/deliverables the development of the project will need to respect, as well as the name of the person accountable for the successful delivery of each deliverable.
