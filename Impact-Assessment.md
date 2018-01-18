@@ -25,13 +25,13 @@ processing hardware and efficient processing algorithms becomes more and more cr
 
 Another important parameter to consider would be the frames per second of the video being captured. Ideally, the highest number possible supported by the camera interface
 would be best (most likely, 24, 30 or 60 fps). However, the benefit to fps ratio increases in a logarithmic way, and a target of 4 to 5 frames per second would be sufficient
-for our needs, without missing any significant amount of benefit. Having a few frames per second rather than a something very low such as 0.5 fps, is that the system
-will have more opportunities to analyze the data and properly detect the object under monitoring.   
+for our needs, without missing any significant amount of benefit. Having a few frames per second rather than something very low such as 0.5 fps, is that the system
+will have more opportunities to analyze the data, ignore noise and properly detect the object under monitoring.   
 
 ## Liability Issues
 
 Not every individual is comfortable of being video recorded without consent, nor does everyone agree with Canadian privacy laws. It is possible that 
-individuals decide to take this into their own hands and physically destroy the embedded system if it is in an unsure public environment.
+individuals decide to take this into their own hands and physically destroy the embedded system if it is in an insecure public environment.
 Theft of the equipment and hacking (such as data interception) of the system is also possible, however, this should not be a privacy concern. 
  
 ## Societal Issues
@@ -49,6 +49,6 @@ benefit from this system by being provided a count of empty parking spots in rea
 ## Financial Impact
 
 There is an initial cost for all of the hardware to procure, as well as any paid third part libraries and/or software which would be required.
-As the 5 students software engineers are not being compensated for their work, development and initial software maintenance costs are non existent.
+As the 5 student software engineers are not being compensated for their work, development and initial software maintenance costs are non existent.
 Depending on the customization of this system and the environment it is placed in, the hardware would have to be powered for a few hours a day to 
 running 24 hours/day non-stop, and the power consumption is a financial factor to consider. 
