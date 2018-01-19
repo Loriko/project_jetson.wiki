@@ -2,4 +2,5 @@
 This page is meant to show an updated list of risks endangering the development of the system
 
 ## Risks
-*insert table here*
+|Id|Risk Name|Risk Description|Risk Importance|
+|--|--|--|--|
