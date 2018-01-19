@@ -1,5 +1,11 @@
 ## Purpose of page
-This page will be used to help new developers setup up their own development environment
+On this page will be listed all the steps new developers will need to go through to setup up their own development environment.
+
+## Summary
+There are multiple components making up the system. Each of these components will likely be developed separately with the use of stubs and integrated together once the development of each piece has reached a workable state.
+
+
+It is too early at time to make assumptions on these instructions as the technologies that will be used have not yet been chosen.
 
 ## Detailed Instructions
 TBD
