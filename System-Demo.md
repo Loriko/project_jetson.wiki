@@ -1,7 +1,6 @@
-## Purpose of page
-This page will be used to illustrate the key scenario that our users will use our system for.
+##This page will be used to illustrate the key scenario that our users will use our system for.
 
 ## Storyboard of key scenario
-Screen Shot 2018-01-19 at 12.05.54 PM
+![](https://img-9gag-fun.9cache.com/photo/ax121OW_700b.jpg)
 
 ## Explanation of storyboard
