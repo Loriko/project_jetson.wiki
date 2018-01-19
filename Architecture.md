@@ -12,4 +12,4 @@ The system is made up of the following components :
 * Web interface: Interacts with the REST API of the cloud server to display the data gathered by the image processing system through a web interface
 
 ## Deployment diagram
-*Insert first draft of deployment diagram here*
+[https://drive.google.com/uc?id=1dq-yWpDDmSV-JCoR67kIzCBJy8LJNAb-](Deployment Diagram)
