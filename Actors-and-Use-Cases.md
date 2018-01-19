@@ -11,4 +11,10 @@ The principal and only actor for our system is the person querying the system to
 As we are planning to offer an API allowing automated access, this actor may take many form. He could be for example someone using the web interface we are developing, or someone using an application not developed by us that displays data it gets using our API.
 
 
-This actor could also be using our system for very different reasons. What we are developing is a technology that could be used in a variety of ways. The one we are focusing on is the one where a camera is positioned above a waiting area and users want to learn in advance how many people are waiting there. In this case the actor is some kind of client. Another case we are picturing is the one where a camera is positioned above a parking area and users want to know if there is space in the parking lot. In that case the actor is either a driver wanting to know if there is enough space in the lot for him to park his car, or a parking lot agent wanting to know if the parking lot is full.  
+This actor could also be using our system for very different reasons. What we are developing is a technology that could be used in a variety of ways. 
+
+
+The one we are focusing on is the one where a camera is positioned above a waiting area and users want to learn in advance how many people are waiting there. In this case the actor is some kind of client. 
+
+
+Another case we are picturing is the one where a camera is positioned above a parking area and users want to know if there is space in the parking lot. In that case the actor is either a driver wanting to know if there is enough space in the lot for him to park his car, or a parking lot agent wanting to know if the parking lot is full.  
