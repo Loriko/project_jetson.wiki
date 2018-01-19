@@ -1,7 +1,6 @@
 ## Purpose of Page
 
-This page is meant to identify the potential impacts of the system being developed. These issues can be of the following types:
-
+This page is meant to identify the potential impacts of the system being developed.
 ## Legal Issues
 
 At the time of writing, there are currently no laws against using video/audio equipment to record people or property open to public view.
