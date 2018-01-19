@@ -8,7 +8,7 @@ This page keeps track of the main actors interacting with our system and what th
 The principal and only actor for our system is the person querying the system to find out what the system has extracted out of the footage captured with the camera attached to the system. 
 
 
-As we are planning to offer an API allowing automated access, this actor may take many form. He could be for example someone using the web interface we are developing, or someone using an application not developed by us that displays data it gets using our API.
+As we are planning to offer an API allowing automated access, this actor may take many form. He could be for example someone using the web interface we are developing, or someone using an application not developed by us (external system) that displays data it gets using our API.
 
 
 This actor could also be using our system for very different reasons. What we are developing is a technology that could be used in a variety of ways. 
