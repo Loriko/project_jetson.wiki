@@ -47,7 +47,7 @@ benefit from this system by being provided a count of empty parking spots in rea
 
 ## Financial Impact
 
-There is an initial cost for all of the hardware to procure, as well as any paid third part libraries and/or software which would be required.
+There is an initial cost for all of the hardware to procure, as well as any paid third party libraries and/or software which would be required.
 As the 5 student software engineers are not being compensated for their work, development and initial software maintenance costs are non existent.
 Depending on the customization of this system and the environment it is placed in, the hardware would have to be powered for a few hours a day to 
 running 24 hours/day non-stop, and the power consumption is a financial factor to consider. 
