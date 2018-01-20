@@ -27,27 +27,28 @@ The use of a JavaScript Framework (TBD) which is compatible with ASP.Net Core, w
 These are the goals for our technology choices, depending on roadblocks, these may change.
 
 1. Embedded System
-OS: Linux (TBD)
-Language: Python
-Libraries: OpenCV, ...
-Hardware: Nvidia (Model TBD)
+1.1. OS: Linux (TBD)
+1.2. Language: Python
+1.3. Libraries: OpenCV, ...
+1.4. Hardware: Nvidia Jetson (Model TBD)
 
 2. Embedded System <-> Back-end: Python HTTP Library for Web Service calls
 
 3. Back-end: 
-ASP.Net Core Framework
-C# Language
-Microsoft library for API Creation
-Server running on Windows 10
+3.1. ASP.Net Core Framework
+3.2. C# Language
+3.3. Microsoft library for API Creation
+3.4. Server running on Windows 10
 
 4. Back-end <-> Database : MySQL.Data Library for ASP.Net Core
 
 5. Database
-MySQL RDBMS
+5.1. MySQL RDBMS
 
 6. Front-end
-A choice of a JavaScript Framework (up to Front-End Lead Developer)
-Must have an HTTP Library for web service calls
-Google Charts API (for Graphs)
-
+6.1. A choice of a JavaScript Framework (up to Front-End Lead Developer)
+6.2. Must have an HTTP Library for web service calls
+6.3. Google Charts API (for Graphs)
+6.4. Google Chrome (Web Browser)
+6.5. Windows 10 OS
 
