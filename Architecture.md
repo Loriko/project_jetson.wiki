@@ -1,11 +1,17 @@
 ## Purpose of page
 This page is meant to specify what components make up the system and how they connect together.
+The system 
 
 ## Introduction
 The complete system is a combination of separate systems interacting with each other. The aim of the system is to provide a way to extract information from a footage captured by a camera, and provide an interface so that a non technical user may read this data. In order to accomplish this feature, we have identified the need to build the components listed below. 
 
+## Architecture
+The entire system will use a combination of:
+1. Observe and React Architecture (Image capture and processing system)
+2. Client-Server Architecture (Front-End + Back-end + Database)
+
 ## Definition of components
-The system is made up of the following components :
+The system is made up of the following components:
 * Image capture and processing system: Embedded system to be directly linked with a camera module. An OS (most likely a Linux distribution, preferably a RTOS) must be flashed to the development board. The system would require the OpenCV library to be installed as well as drivers for the camera module. A program written in Python or another language compatible with the OpenCV library will be executed by the system. The system must be connected to a back-end server which will receive the output results of the real-time image processing.
 * Back-end (cloud server): A back-end server that will be dedicated to receive the data from the image processing system. The back-end will be responsible for properly storing information in a separate database.
 The back-end will offer a web service (most likely REST) that will act as an API between the back-end and the front-end (UI application) for data retrieval requests.
