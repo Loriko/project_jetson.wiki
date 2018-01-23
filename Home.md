@@ -17,11 +17,11 @@ whoever is interested in knowing this amount through a web interface.
 ## Roles
 * Project Manager: Sarmad
 * Business Analyst: Francis
-* QA Manager: Sarmad (Placeholder) 
+* QA Manager: Umar
 * Build Manager: Kevin 
 * Architect: Mohamed 
 * Lead Developer for Embedded system: Francis 
-* Lead Developer for Back End: Mohamed 
-* Lead Developer for Communication between embedded system and Back End: Umar 
+* Lead Developer for Back End: Mohamed
+* Lead Developer for Communication between embedded system and Back End: Kevin
 * Lead Developer for Front End: Umar 
-* Lead Developer for Database: Kevin (Placeholder)
+* Lead Developer for Database: Sarmad
