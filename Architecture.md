@@ -26,29 +26,37 @@ The use of a JavaScript Framework (TBD) which is compatible with ASP.Net Core, w
 
 These are the goals for our technology choices, depending on roadblocks, these may change.
 
-1. Embedded System
-1.1. OS: Linux (TBD)
-1.2. Language: Python
-1.3. Libraries: OpenCV, ...
-1.4. Hardware: Nvidia Jetson (Model TBD)
+0. Host PC for Setting Up and Training Embedded System
+	* OS: Ubuntu 16.04 
+
+1. 1. Embedded System
+	1. 1.1. OS: Linux For Tegra v28.1 (Custom Ubuntu)
+	2. 1.2: SDK: Nvidia Jetpack v3.1
+	3. 1.2. Programming Language: Python v3.6.4
+	4. 1.3. Libraries: 
+		* OpenCV Unix v3.4.0 (with all prerequisite packages) 
+			* https://docs.opencv.org/2.4/doc/tutorials/introduction/linux_install/linux_install.html
+			* https://sourceforge.net/projects/opencvlibrary/
+	5. 1.4. Hardware: Nvidia Jetson (Model TBD)
 
 2. Embedded System <-> Back-end: Python HTTP Library for Web Service calls
 
 3. Back-end: 
-3.1. ASP.Net Core Framework
+3.1. ASP.Net Core v2.0 Framework
 3.2. C# Language
-3.3. Microsoft library for API Creation
-3.4. Server running on Windows 10
+3.3. Microsoft library for API Creation (available in Visual Studio 2017)
+3.4. Back-end server running on Windows 10
 
-4. Back-end <-> Database : MySQL.Data Library for ASP.Net Core
+4. Back-end <-> Database : MySQL.Data v6.10.5 Library 
+	* https://www.nuget.org/packages/MySql.Data/
 
 5. Database
-5.1. MySQL RDBMS
+5.1. MySQL v5.7.1 RDBMS
 
 6. Front-end
-6.1. A choice of a JavaScript Framework (up to Front-End Lead Developer)
+6.1. A choice of a JavaScript Framework (with HTML, CSS, JavaSript, ...) (up to Front-End Lead Developer)
 6.2. Must have an HTTP Library for web service calls
 6.3. Google Charts API (for Graphs)
-6.4. Google Chrome (Web Browser)
-6.5. Windows 10 OS
+6.4. Will be tested with Google Chrome v60.0.3112.78 (Web Browser)
+6.5. Will be tested Windows 10 OS
 
