@@ -13,3 +13,15 @@ The reason for this is that there are privacy concerns that restrict us from sen
 that would analyze the images. For now, all we want to extract from the pictures are how many people or cars (which one is yet to be decided) are present in the footage.
 We are picturing the scenario of a camera being placed above a waiting area connected to our system, which computes how many people are present in the waiting area and informs
 whoever is interested in knowing this amount through a web interface.
+
+## Roles
+* Project Manager: Sarmad
+* Business Analyst: Francis
+* QA Manager: Umar
+* Build Manager: Kevin 
+* Architect: Mohamed 
+* Lead Developer for Embedded system: Francis 
+* Lead Developer for Back End: Mohamed
+* Lead Developer for Communication between embedded system and Back End: Kevin
+* Lead Developer for Front End: Umar 
+* Lead Developer for Database: Sarmad
