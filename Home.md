@@ -22,6 +22,6 @@ whoever is interested in knowing this amount through a web interface.
 * Architect: Mohamed 
 * Lead Developer for Embedded system: Francis 
 * Lead Developer for Back End: Mohamed
-* Lead Developer for Communication between embedded system and Back End: Kevin
+* Lead Developer for Image Recognition: Kevin
 * Lead Developer for Front End: Umar 
 * Lead Developer for Database: Sarmad
