@@ -27,16 +27,21 @@ The use of a JavaScript Framework (TBD) which is compatible with ASP.Net Core, w
 These are the goals for our technology choices, depending on roadblocks, these may change.
 
 0. Host PC for Setting Up and Training Embedded System
-	* OS: Ubuntu 16.04 
+	* OS: Ubuntu 16.04
+	* TensorFlow for Ubuntu (training model creation) https://www.tensorflow.org/install/install_linux 
 
 1. Embedded System
 	* OS: Linux For Tegra v28.1 (Custom Ubuntu)
 	* SDK: Nvidia Jetpack v3.1
+	
 	* Programming Language: Python v3.6.4
 	* Libraries: 
 		* OpenCV Unix v3.4.0 (with all prerequisite packages) 
 			* https://docs.opencv.org/2.4/doc/tutorials/introduction/linux_install/linux_install.html
 			* https://sourceforge.net/projects/opencvlibrary/
+		* TensorRT v2.1 (included in Jetpack SDK)
+			* https://devblogs.nvidia.com/tensorrt-3-faster-tensorflow-inference/
+			* Python API, Allows importing TensorFlow models
 	* 1.4. Hardware: Nvidia Jetson (Model TBD)
 
 2. Embedded System <-> Back-end: Python HTTP Library for Web Service calls
