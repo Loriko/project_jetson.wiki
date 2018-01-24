@@ -50,7 +50,9 @@ These are the goals for our technology choices, depending on roadblocks, these m
 4. Back-end <-> Database : MySQL.Data v6.10.5 Library 
 	* https://www.nuget.org/packages/MySql.Data/
 
-5. Database: MySQL v5.7.1 RDBMS
+5. Database: 
+	* RDBMS: MySQL v5.7.1
+	* OS: Windows 10
 
 6. Front-end
 	* A choice of a JavaScript Framework (with HTML, CSS, JavaSript, ...) (up to Front-End Lead Developer)
