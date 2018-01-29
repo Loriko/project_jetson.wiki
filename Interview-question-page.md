@@ -1,2 +1,0 @@
-## Purpose of page
-On this page are listed potential interview questions to be asked when we will conduct a requirements gathering interview with this project's client. These questions are meant to help get a better idea of what exactly the client expects from the system.
