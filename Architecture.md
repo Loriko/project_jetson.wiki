@@ -52,25 +52,24 @@ These are the goals for our technology choices, depending on roadblocks, these m
 			* Python API, Allows importing TensorFlow models
 	* 1.4. Hardware: Nvidia Jetson TX2
 
-2. Embedded System <-> Back-end: Standard Python Restful HTTP Requests (https://stackoverflow.com/questions/17301938/making-a-request-to-a-restful-api-using-python)
+2. Embedded System <-> Back-end: Standard Python Restful HTTP Requests [https://stackoverflow.com/questions/17301938/making-a-request-to-a-restful-api-using-python]
 
 3. Back-end: 
-	* ASP.Net Core v2.0 Framework
-	* C# Language
-	* Microsoft library for API Creation (available in Visual Studio 2017)
-	* Back-end API server running on Windows 10
+	* Framework: ASP.Net Core v2.0 [https://docs.microsoft.com/en-us/aspnet/core/]
+	* Programming Language: C#
+	* OS: Windows 10 64-Bit
+	* IDE: Visual Studio Community 2017
 
-4. Back-end <-> Database : MySQL.Data v6.10.5 Library 
-	* https://www.nuget.org/packages/MySql.Data/
+4. Back-end <-> Database: MySQL.Data v6.10.6 Library [https://www.nuget.org/packages/MySql.Data/6.10.6]
 
 5. Database: 
-	* RDBMS: MySQL v5.7.1
-	* OS: Windows 10
+	* RDBMS: MySQL v5.7.21 64-Bit [https://dev.mysql.com/downloads/mysql/]
+	* OS: Windows 10 64-Bit
 
 6. Front-end
-	* AngularJS v1.6: https://angularjs.org/
-	* Google Charts API (for Graphs)
-	* Will be tested with Google Chrome v60.0.3112.78 (Web Browser)
-	* Will be tested Windows 10 OS
+	* Framework: AngularJS v1.6 [https://angularjs.org/]
+	* Graph API: Google Charts API [https://developers.google.com/chart/]
+	* Browser: Google Chrome v60.0.3112.78 [http://www.filepuma.com/download/google_chrome_64bit_60.0.3112.78-16030/]
+	* OS: Windows 10 64-Bit
 
 7. Front-End <-> Back-end API: AngularJS HTTP Requests [https://www.w3schools.com/angular/angular_http.asp]
