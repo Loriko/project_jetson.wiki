@@ -16,7 +16,20 @@ This page keeps track of the main actors interacting with our system and what th
 
 ## Description of use cases
 
-** Authenticate:** User enters his username and password to authenticate himself to the system.
+**Authenticate:** User enters his username and password to authenticate himself to the system.
+
+
+**Access most recent data:** View what information was last captured by the camera. For example, let's say a camera is positioned above a waiting area of an hospital. This use case addresses our user's need to know how many people are currently in the waiting area so that they may know whether or not they want to head over to that hospital or try another one.
+
+
+**Access time specific data:** View what data was captured by the camera on a specific time. Could be useful for example if a user wants to make sure no one was spotted by the camera at night when no one is supposed to be there.
+
+
+**Access average statistics:** View aggregations of the past data captured by the camera in order to be able to perceive trends. Statistics will be available on a daily/monthly/yearly basis and graphs will be provided in order to communicate the data more clearly.
+
+
+
+
 
 ## Additional information
 
