@@ -2,7 +2,7 @@
 This page keeps track of the main actors interacting with our system and what these interactions are.
 
 ## Use case diagram
-![Use case diagram](https://drive.google.com/uc?id=1Ni-XlH89unsb-N3X-zHQLMTopamaFlkF)
+![Use case diagram](group2049-project/documentation/diagrams/png/useCaseDiagram.png)
 
 ## Description of actors
 
