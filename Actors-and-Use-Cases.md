@@ -14,6 +14,8 @@ This page keeps track of the main actors interacting with our system and what th
 **Third Party System:** Any system querying information from our system through the planned REST API. If a some system not developed by us wishes to show information captured by one of the cameras integrated with our system on his own user interface, he can do so by querying the REST API to get the data and then show it on his own terms.
 
 
+## Description of Use Cases
+
 The principal actor for our system is the person querying the system to find out what the system has extracted out of the footage captured with the camera attached to the system. 
 
 
