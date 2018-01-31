@@ -16,6 +16,7 @@ This page keeps track of the main actors interacting with our system and what th
 
 ## Description of use cases
 
+** Authenticate:** User enters his username and password to authenticate himself to the system.
 
 ## Additional information
 
