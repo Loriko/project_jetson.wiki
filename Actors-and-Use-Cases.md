@@ -46,13 +46,7 @@ The principal actor for our system is the person querying the system to find out
 We are also accounting for the need to create users for our system. Right now, we will assume that this will be done by an administrator manually on request.
 
 
-As we are planning to offer an API allowing automated access, this actor may take many form. He could be for example someone using the web interface we are developing, or someone using an application not developed by us (external system) that displays data it gets using our API.
+The main idea behind the system is that we use a camera to monitor a "zone", and then use image recognition techniques to extract data from the footage captured by the camera. 
 
 
-This actor could also be using our system for very different reasons. What we are developing is a technology that could be used in a variety of ways. 
-
-
-The one we are focusing on is the one where a camera is positioned above a waiting area and users want to learn in advance how many people are waiting there. In this case the actor is some kind of client. 
-
-
-Another case we are picturing is the one where a camera is positioned above a parking area and users want to know if there is space in the parking lot. In that case the actor is either a driver wanting to know if there is enough space in the lot for him to park his car, or a parking lot agent wanting to know if the parking lot is full.
+Right now, we are limiting ourselves to only recording the amount of people that showed up in front of the camera. All of our use cases are centered around the idea that we have cameras connected to our systems that monitor zones of interest to our customers, and with the help of a interface we need to enable our customers to view the data captured by the cameras that we are collecting for them
