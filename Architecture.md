@@ -12,10 +12,10 @@ The entire system will use a combination of:
 ## Definition of components
 The system is made up of the following components:
 * Image capture and processing system: Embedded system to be directly linked with a camera module. An OS (most likely a Linux distribution, preferably a RTOS) must be flashed to the development board. The system would require the OpenCV library to be installed as well as drivers for the camera module. A program written in Python or another language compatible with the OpenCV library will be executed by the system. The system must be connected to a back-end server which will receive the output results of the real-time image processing.
-* Back-end (cloud server): A back-end server (based on the ASP.NET Core open-source Framework) that will be dedicated to receive the data from the image processing system. The back-end will be responsible for properly storing information in a separate database.
-The back-end will offer a web service (most likely REST) that will act as an API between the back-end and the front-end (UI application) for data retrieval requests.
-* Database: A simple database that the back-end (cloud server) will use to persist its data. An open-source Relational Database Management System (RDBMS), such as MySQL should be enough for our simple database. 
-* Front-end Application: A web application with the main goal of displaying real-time data to the end-user. A web-service is called frequently to display real-time statistics into a dynamic graph.
+* Back-end (API): A back-end server (based on the ASP.NET Core open-source Framework) that will be dedicated to receive the data from the image processing system. The back-end will be responsible for properly storing information in a separate database.
+The back-end will offer HTTP/HTTPS web services (with JSON responses) that will act as an API between the back-end and the front-end (UI application) for data retrieval requests from the front-end, data storage requests from the embedded system and user authentication requests.
+* Database: A simple database that the back-end will use to persist its data. An open-source Relational Database Management System (RDBMS), such as MySQL should be enough for our simple database. 
+* Front-end Application: A web application with the main goal of displaying real-time data to the end-user. A web-service is called frequently to obtain, process (JSON format) and display real-time statistics into a dynamic graph.
 Depending on requirements, the user may or may not have the capability to request and view graphs in the past, by specifying a start date (Format: Day:Hour:Minute) and an end date.
 The use of a JavaScript Framework (TBD) which is compatible with ASP.Net Core, will be used for the front-end. An API for dynamic graph creation is required, and Google Charts API will be used.
 
@@ -27,14 +27,22 @@ The use of a JavaScript Framework (TBD) which is compatible with ASP.Net Core, w
 These are the goals for our technology choices, depending on roadblocks, these may change.
 
 0. Host PC for Setting Up and Training Embedded System
-	* OS: Ubuntu 16.04
+	* OS: Ubuntu 16.04 (Nvidia Jetson Setup Requirement)
 	* TensorFlow for Ubuntu (training model creation) https://www.tensorflow.org/install/install_linux 
 
 1. Embedded System
+	
+	Prototype:
+	* OS: Windows 10
+	* Programming Language: Python v2.7.5
+	* OpenCV for Python on Windows : http://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_setup/py_setup_in_windows/py_setup_in_windows.html
+	* TensorFlow Python API r1.5 : https://www.tensorflow.org/api_docs/python/
+	
+	Intended Device:
 	* OS: Linux For Tegra v28.1 (Custom Ubuntu)
 	* SDK: Nvidia Jetpack v3.1
 	
-	* Programming Language: Python v3.6.4
+	* Programming Language: Python v3.6.4 
 	* Libraries: 
 		* OpenCV Unix v3.4.0 (with all prerequisite packages) 
 			* https://docs.opencv.org/2.4/doc/tutorials/introduction/linux_install/linux_install.html
@@ -42,15 +50,15 @@ These are the goals for our technology choices, depending on roadblocks, these m
 		* TensorRT v2.1 (included in Jetpack SDK)
 			* https://devblogs.nvidia.com/tensorrt-3-faster-tensorflow-inference/
 			* Python API, Allows importing TensorFlow models
-	* 1.4. Hardware: Nvidia Jetson (Model TBD)
+	* 1.4. Hardware: Nvidia Jetson TX2
 
-2. Embedded System <-> Back-end: Python HTTP Library for Web Service calls
+2. Embedded System <-> Back-end: Standard Python Restful HTTP Requests (https://stackoverflow.com/questions/17301938/making-a-request-to-a-restful-api-using-python)
 
 3. Back-end: 
 	* ASP.Net Core v2.0 Framework
 	* C# Language
 	* Microsoft library for API Creation (available in Visual Studio 2017)
-	* Back-end server running on Windows 10
+	* Back-end API server running on Windows 10
 
 4. Back-end <-> Database : MySQL.Data v6.10.5 Library 
 	* https://www.nuget.org/packages/MySql.Data/
@@ -60,9 +68,9 @@ These are the goals for our technology choices, depending on roadblocks, these m
 	* OS: Windows 10
 
 6. Front-end
-	* A choice of a JavaScript Framework (with HTML, CSS, JavaSript, ...) (up to Front-End Lead Developer)
-	* Must have an HTTP Library for web service calls
+	* AngularJS v1.6: https://angularjs.org/
 	* Google Charts API (for Graphs)
 	* Will be tested with Google Chrome v60.0.3112.78 (Web Browser)
 	* Will be tested Windows 10 OS
 
+7. Front-End <-> Back-end API: AngularJS HTTP Requests [https://www.w3schools.com/angular/angular_http.asp]
