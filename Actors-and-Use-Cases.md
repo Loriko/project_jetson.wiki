@@ -2,7 +2,7 @@
 This page keeps track of the main actors interacting with our system and what these interactions are.
 
 ## Use case diagram
-![Use case diagram](group2049-project/documentation/diagrams/png/useCaseDiagram.png)
+![Use case diagram](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/useCaseDiagram.png)
 
 ## Description of actors
 
