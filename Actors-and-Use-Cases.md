@@ -8,7 +8,7 @@ This page keeps track of the main actors interacting with our system and what th
 
 **Customer:** The main user of our system. Refers to anyone who is interested in viewing the image data we have captured. There are two classes of customer planned right now, one that has the permission to see the actual images that the system has processed to extract information from and one which does not.
 
-**Administrator:** Special user with user administration privileges. Can do everything a standard user does on top of his special powers. With that said, it is unknown right now whether this type of user would be able to see every customer's camera data or only see information on cameras to which he is granted access.
+**Administrator:** Special user with user administration privileges. Can do everything a standard user does on top of his special powers. With that said, it is unknown right now whether this type of user would have access to data from every single camera associated with the system or only certain cameras to which he is granted access.
 
 
 The principal actor for our system is the person querying the system to find out what the system has extracted out of the footage captured with the camera attached to the system. 
