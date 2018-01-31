@@ -43,9 +43,6 @@ This page keeps track of the main actors interacting with our system and what th
 The principal actor for our system is the person querying the system to find out what the system has extracted out of the footage captured with the camera attached to the system. 
 
 
-We are also accounting for the need to create users for our system. Right now, we will assume that this will be done by an administrator manually on request.
-
-
 The main idea behind the system is that we use a camera to monitor a "zone", and then use image recognition techniques to extract data from the footage captured by the camera. 
 
 
