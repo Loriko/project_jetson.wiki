@@ -16,6 +16,10 @@ This page keeps track of the main actors interacting with our system and what th
 
 ## Description of Use Cases
 
+
+## Additional information
+
+
 The principal actor for our system is the person querying the system to find out what the system has extracted out of the footage captured with the camera attached to the system. 
 
 
