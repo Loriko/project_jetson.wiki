@@ -11,6 +11,9 @@ This page keeps track of the main actors interacting with our system and what th
 **Administrator:** Special user with user administration privileges. Can do everything a standard user does on top of his special powers. With that said, it is unknown right now whether this type of user would have access to data from every single camera associated with the system or only certain cameras to which he is granted access.
 
 
+**Third Party System:** Any system querying information from our system through the planned REST API. If a some system not developed by us wishes to show information captured by one of the cameras integrated with our system on his own user interface, he can do so by querying the REST API to get the data and then show it on his own terms.
+
+
 The principal actor for our system is the person querying the system to find out what the system has extracted out of the footage captured with the camera attached to the system. 
 
 
