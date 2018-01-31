@@ -31,6 +31,12 @@ This page keeps track of the main actors interacting with our system and what th
 **Select camera to enquire about:** Before being able to view the data captured by a camera (either most recent data/time specific data/average statistics), the user needs to select which camera the data is coming from. As discussed with the client, the user will first select which location he wants to learn about, and then will have to select a camera from the list of cameras available at that location.
 
 
+**Log out:** The user disconnects from the system and closes his session.
+
+
+**Create user:** Administrative function which lets administrators create customer accounts. Account creation is done manually due to the small scale of the system.
+
+
 ## Additional information
 
 
