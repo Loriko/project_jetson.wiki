@@ -12,7 +12,7 @@ The system we are building will capture and process video information only (audi
 and in real-time, eliminating the need to store recorded video data on permanent storage hardware. Even though this (recording of the public) would not be illegal in Canada,
 avoiding it will help reduce any risks that may or may not occur if video data was being saved. 
 
-IP and License Terms: TBD
+IP and License Terms: Open-Source License
 
 ## Standards
 
