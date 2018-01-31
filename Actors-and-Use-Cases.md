@@ -28,7 +28,7 @@ This page keeps track of the main actors interacting with our system and what th
 **Access average statistics:** View aggregations of the past data captured by the camera in order to be able to perceive trends. Statistics will be available on a daily/monthly/yearly basis and graphs will be provided in order to communicate the data more clearly.
 
 
-
+**Select camera to enquire about:** Before being able to view the data captured by a camera (either most recent data/time specific data/average statistics), the user needs to select which camera the data is coming from. As discussed with the client, the user will first select which location he wants to learn about, and then will have to select a camera from the list of cameras available at that location.
 
 
 ## Additional information
