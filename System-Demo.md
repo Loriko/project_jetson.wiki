@@ -14,7 +14,7 @@ The following images describe the experience of a customer using the application
 ![](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/amvStoryboard/amvStoryBoardStep1.png)
 ![](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/amvStoryboard/amvStoryBoardStep2.png)
 ![](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/amvStoryboard/amvStoryBoardStep3.png)
-![](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/amvStoryboard/amvStoryBoardStep4.png)
+![](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/amvStoryboard/amvStoryboardStep4.png)
 
 
 ## Explanation of storyboard
