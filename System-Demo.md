@@ -26,9 +26,9 @@ We are very unsure of the actual demonstration that will be made in the end beca
 
 
 From the first image shown above, we can see customers lining up for a DMV. It is assumed that customers for the DMV are lining up outside. 
-Our system is setup on the top right corner of the building for the DMV. The system recognizes that there are currently 7 humans standing outside the DMV. The system recognizes and counts all the humans lined up in real-time. The estimated time for waiting is calculated based off the number of humans lined up currently in the line and determines that wait number by estimating already that every customer will take about 5 minutes. So it takes the 5 minutes and multiplies it by the number of humans standing in line to give an estimate of how long it will take. It can also send that estimated wait time number to the DMV's website from the system.
+Our system is setup on the top right corner of the building for the DMV. The system recognizes that there are currently 7 humans standing outside the DMV. The system recognizes and counts all the humans lined up in real-time. It also estimates the wait time using this count.
 
-The second image shows the wait time now that one customer is now being served and there is a 5 minute decrease to the first wait time.
+The second image shows that the system is constantly updated about the footage captured by the camera.
 
 
 The mockups describe in little details the web interface we are building to allow our customers to view the data the cameras are collecting. This data only consists of the number of people captured by the camera for now. The web interface will need to be drastically improved to be both more pleasant and usable.
