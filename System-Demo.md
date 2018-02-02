@@ -39,3 +39,6 @@ What is most important about the mockups is the flow of actions that need to be 
 2. User selects location to view camera data of
 3. User is presented with the cameras installed at this location and selects which one he wants to view data from
 4. User is presented with the most recent data collected by the camera
+
+
+The last mockup shows a picture. This is not meant to be a recently updated picture captured by the camera but a sample picture taken randomly to show for each camera what area is monitored.
