@@ -42,6 +42,8 @@ This page keeps track of the main actors interacting with our system and what th
 
 **Send footage data:** Using a to be defined format, footage data will be sent to the central server which will take this data and persist it.
 
+**Receive footage data:** Receives camera footage data from various sources and persists the data. The camera footage data can come from a variety of sources, but will have to follow a format yet to be defined.
+
 ## Additional information
 
 
