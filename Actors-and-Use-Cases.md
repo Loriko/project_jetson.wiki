@@ -15,6 +15,8 @@ This page keeps track of the main actors interacting with our system and what th
 
 **Camera System:** Any system that captures camera footage, analyses the footage using image recognition techniques and sends the data to our central server.
 
+**Central Server:** The computer on which the back end runs that will receive all kinds of camera data from various camera systems.
+
 ## Description of use cases
 
 **Authenticate:** User enters his username and password to authenticate himself to the system.
