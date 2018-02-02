@@ -6,11 +6,15 @@ This storyboard pretends that we have cameras set up at various DMVs and will be
 
 
 The following images describe how the cameras will be installed in vague details:
+
+
 ![](https://img-9gag-fun.9cache.com/photo/ax121OW_700b.jpg)
 ![](https://i.imgur.com/Stv68zc.png)
 
 
 The following images describe the experience of a customer using the application's web interface on his laptop to enquire about the current wait times at the DMV.
+
+
 ![](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/amvStoryboard/amvStoryBoardStep1.png)
 ![](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/amvStoryboard/amvStoryBoardStep2.png)
 ![](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/amvStoryboard/amvStoryBoardStep3.png)
@@ -26,4 +30,12 @@ Our system is setup on the top right corner of the building for the DMV. The sys
 
 The second image shows the wait time now that one customer is now being served and there is a 5 minute decrease to the first wait time.
 
-This is just an example of a demo the real demo will relatively be the same consisting of putting our system hardware to observe a line of sorts and it counts the amount of customers in the line and provides only counts human customers.
+
+The mockups describe in little details the web interface we are building to allow our customers to view the data the cameras are collecting. This data only consists of the number of people captured by the camera for now. The web interface will need to be drastically improved to be both more pleasant and usable.
+
+
+What is most important about the mockups is the flow of actions that need to be performed to perform a common task (View recent camera data use case):
+1. User signs in
+2. User selects location to view camera data of
+3. User is presented with the cameras installed at this location and selects which one he wants to view data from
+4. User is presented with the most recent data collected by the camera
