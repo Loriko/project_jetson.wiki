@@ -8,5 +8,17 @@ There are multiple components making up the system. Each of these components wil
 It is too early at time to make assumptions on these instructions as the technologies that will be used have not yet been chosen.
 
 ## Detailed Instructions
-TBD
+Work in Progress
 
+Back-end API.
+
+Framework: ASP.Net Core; Version: TBD
+
+IDE: Visual Studios; Version: TBD
+
+| Library | Version |
+| --- | --- |
+| TBD | TBD |
+
+Instructions for setting up development environment:
+<b>TBD</b>

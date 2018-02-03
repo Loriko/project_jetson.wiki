@@ -13,6 +13,9 @@ This page keeps track of the main actors interacting with our system and what th
 
 **Third Party System:** Any system querying information from our system through the planned REST API. If a some system not developed by us wishes to show information captured by one of the cameras integrated with our system on his own user interface, he can do so by querying the REST API to get the data and then show it on his own terms.
 
+**Camera System:** Any system that captures camera footage, analyses the footage using image recognition techniques and sends the data to our central server.
+
+**Central Server:** The computer on which the back end runs that will receive all kinds of camera data from various camera systems.
 
 ## Description of use cases
 
@@ -36,6 +39,10 @@ This page keeps track of the main actors interacting with our system and what th
 
 **Create user:** Administrative function which lets administrators create customer accounts. Account creation is done manually due to the small scale of the system.
 
+
+**Send footage data:** Using a to be defined format, footage data will be sent to the central server which will take this data and persist it.
+
+**Receive footage data:** Receives camera footage data from various sources and persists the data. The camera footage data can come from a variety of sources, but will have to follow a format yet to be defined.
 
 ## Additional information
 
