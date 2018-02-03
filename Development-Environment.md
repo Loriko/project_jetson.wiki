@@ -4,17 +4,26 @@ On this page will be listed all the steps new developers will need to go through
 ## Summary
 There are multiple components making up the system. Each of these components will likely be developed separately with the use of stubs and integrated together once the development of each piece has reached a workable state.
 
-
-It is too early at time to make assumptions on these instructions as the technologies that will be used have not yet been chosen.
-
 ## Detailed Instructions
+
 Work in Progress
 
-Back-end API.
+## Web API as a Back-end:
 
-Framework: ASP.Net Core; Version: TBD
+0. Have a PC running Windows 10 64-Bit.
 
-IDE: Visual Studios; Version: TBD
+1. Install Visual Studio 2017 Community
+* https://www.visualstudio.com/
+
+2. Install ASP.Net Core 2.0 Framework
+* https://www.microsoft.com/net/download/windows (Runtime v2.0.5)
+
+3. Open the .Net Command Line Interface and use the following command : *dotnet add package MySql.Data --version 6.10.6*
+* https://www.nuget.org/packages/MySql.Data/6.10.6	
+* Connection to MySQL Database: TBD
+
+4. Deploy the Web API on a server. 
+* Steps TBD.
 
 | Library | Version |
 | --- | --- |
