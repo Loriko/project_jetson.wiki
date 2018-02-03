@@ -20,7 +20,7 @@ Depending on requirements, the user may or may not have the capability to reques
 The use of a JavaScript Framework (TBD) which is compatible with ASP.Net Core, will be used for the front-end. An API for dynamic graph creation is required, and Google Charts API will be used.
 
 ## Deployment diagram
-![Deployment Diagram](https://drive.google.com/uc?id=1EK6MOuzVCiagPUFB1H1uob39aaFWglD3)
+![Deployment Diagram](https://drive.google.com/file/d/1mYs8-w27rYYhP_QvlVBoSa5jVMl8w5vE/view?usp=sharing)
 
 ## Technologies
 
