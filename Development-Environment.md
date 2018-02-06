@@ -25,9 +25,18 @@ Work in Progress
 4. Deploy the Web API on a server. 
 * Steps TBD.
 
-| Library | Version |
-| --- | --- |
-| TBD | TBD |
+## Front-end:
 
-Instructions for setting up development environment:
-<b>TBD</b>
+
+
+
+## Database:
+
+
+
+## Embedded System:
+
+
+
+
+## Training Environment: 
