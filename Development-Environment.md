@@ -12,17 +12,21 @@ Work in Progress
 
 0. Have a PC running Windows 10 64-Bit.
 
-1. Install Visual Studio 2017 Community
+1. Install Visual Studio 2017 Community (IDE to be used for this component)
 * https://www.visualstudio.com/
 
-2. Install ASP.Net Core 2.0 Framework
+2. Install ASP.Net Core 2.0 Framework (Framework used by this component)
 * https://www.microsoft.com/net/download/windows (Runtime v2.0.5)
 
-3. Open the .Net Command Line Interface and use the following command : *dotnet add package MySql.Data --version 6.10.6*
+3. Install MySQL.Data Library for Web API to MySQL Database communication
+* Open the .Net Command Line Interface and use the following command : *dotnet add package MySql.Data --version 6.10.6*
 * https://www.nuget.org/packages/MySql.Data/6.10.6	
-* Connection to MySQL Database: TBD
+* Connection to MySQL Database: Steps TBD
 
-4. Deploy the Web API on a server. 
+4. Install Postman (API Development Tool, any version as this is not part of the system)
+* https://www.getpostman.com/
+
+5. Deploying the Web API on a server:
 * Steps TBD.
 
 ## Front-end:
