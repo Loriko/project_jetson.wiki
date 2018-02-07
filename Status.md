@@ -4,7 +4,7 @@ This page is meant to log the team's progress by tracking status reports every m
 
 ## Status Report (Due Feb. 9th, 2018)
 
-Sprint 1 from: January 22nd to February 4th
+Sprint 1 from: January 22nd to February 9th
 
 The objectives of this sprint were to:
 1. Meet with our client in order to get a narrowed down vision of what the end system will be, and perform requirement elicitation through interview questions. The specific model of the embedded development board (which will be available to use) by Nvidia was also specified, eliminating one of the major unknowns of the project.
@@ -13,7 +13,7 @@ The objectives of this sprint were to:
 
 Implementation Status: Nothing so far.
 
-Schedule: We are currently behind schedule. Communication in our team needs improvement and members must dedicate more time towards this project.
+Schedule: We are currently a bit behind schedule. Communication in our team needs improvement and members must dedicate more time towards this project.
 
 Planned Sprints: 
 We are planning for 2 sprints before the end of the second milestone.
