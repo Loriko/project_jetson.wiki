@@ -40,6 +40,26 @@ On this page are listed the up-to-date requirements for the project.
 |CAMERA-PROTOCOL|The system will must be able to receive and process people count data sent from the cameras with the HTTP protocol.|-|
 |CAMERA-FORMAT|The system must be able to process people count data sent from the cameras formatted with the JSON format.
 
+### API Requirements
+
+|Id|Description|Related Test Case Id|
+|-|-|-|
+|API|The system will offer a REST API to third-party systems.|-|
+|API-FORMAT|The system must respond to requests made to its REST API with responses formatted with the JSON format.|-|
+|API-DOC|The REST endpoints offered by the system must be documented. The documentation will list the parameters expected from the request and the content of the response of the system.|-|
+|API-AUTHEN|The system's REST API must offer a mechanism allowing third party systems wanting to use to API to authenticate themselves to the system through the REST API using a user account's authentication information.|-|
+|API-UNAUTHO|The same access restrictions will apply to users accessing the system through the REST API as they do to users accessing the system through the web interface.|-|
+|API-FUNC|At least 50% of the functionalities available through the web interface will be available through the REST API. These functionalities will include the main functionalities of the system.|-|
+
+### Usability Requirements
+
+|Id|Description|Related Test Case Id|
+|-|-|-|
+|US-LOGOUT|From any screen, users must be able to close their sessions with 2 clicks or less.|-|
+|US-LOGIN|If a user is not currently authenticated to the system, the authentication form must be present on the home screen.|-|
+|US-CURRENT|From the home screen, users must be able to access the last recorded people count data of a camera in 5 clicks or less.|-|
+|US-HISTORY|From the home screen, users must be able to access the history of a camera in 5 clicks or less.|-|
+
 ## Additional Information
 
 As this is a "Proof of Concept" type of project, we have no non functional requirements as the degree of performance of the system isn't a concern to the client.
