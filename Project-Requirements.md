@@ -36,15 +36,14 @@ On this page are listed the up-to-date requirements for the project.
 
 ### Camera Communication Requirements
 
+|Id|Description|Related Test Case Id|
+|-|-|-|
 |CAMERA-DEF|The system must recognize as a camera any device sending to the system people count data with the correct communication protocol and data exchange format.|-|
 |CAMERA-NAME|Every camera integrated with the system must be identified by a name.|-|
 |CAMERA-META|The system must lets users see information kept by the system about a camera. This information can include the name of the camera, its placement location, the model of the camera and its resolution.|-|
 |CAMERA-OWNER|The system must keep in memory for each camera which user registered it to the system.|-|
 |CAMERA-PROTOCOL|The system will must be able to receive and process people count data sent from the cameras with the HTTP protocol.|-|
 |CAMERA-FORMAT|The system must be able to process people count data sent from the cameras formatted with the JSON format.
-
-|Id|Description|Related Test Case Id|
-|-|-|-|
 
 ### API Requirements
 
