@@ -13,17 +13,10 @@ On this page are listed the up-to-date requirements for the project.
 |CURRENT|The system must let user view for each camera integrated to the system what was the last recorded people count by the camera.|-|
 |HISTORY|The system must let users view an overview of the history of the people count data recorded by a camera.|-|
 |HISTORY-GRAPH|The system must offer graphs when presenting the camera history to the users.|-|
-|ALERT|The system must let users configure alerts that when triggered will contact the configured people about the alert.|-|
-|ALERT-CFG|The system must let alerts be configured to trigger when the people count recorded by a camera reaches a determined amount.|-|
 |QUERY|The system must let users view the people count recorded by a camera on a specific date and time.|-|
-|ACT-CREATE|The system must let administrators create user accounts|-|
-|PWD-CHANGE|The system must let users modify their password.|-|
 |RGSTR-CAMERA|The system must let users register a camera to integrate with the system|-|
 |CAMERA_LOC|The system must lets users view for each location what cameras are positioned there|-|
-|PERMISION-GIVE|The system must let users who possess a camera authorize other users to view people count data pertaining to that camera.|-|
 |VIEW_IMAGE|The system must users who possess a camera to view the images taken by the camera and sent to the system.|-|
-|LOGIN|The system must let users identify themselves to the system.|-|
-|LOGOUT|The system must lets users close their session.|-|
 |RESTRICT|The system must only let users with view access to a camera view people count data about that camera and know of its existence.|-|
 |BROWSER|The system must be accessible to users through a web browser.|-|
 |BROWSER-SPRT|Every functionality of the system must be accessible through the 2018 version of the Chrome, Safari, Firefox and Edge web browsers.|-|
@@ -31,8 +24,24 @@ On this page are listed the up-to-date requirements for the project.
 |ENCRYPTION-PWD|The system must encrypt the passwords of its users.|-|
 |ENCRYPTION-CAMERA|The system must encrypt the data it receives from cameras integrated with the system.|-|
 |PRF|The system must let users modify their account preferences.|-|
-|PING|The system must let users see if a camera is offline or online.|-|
 |COMPARE-AVG|When the system shows the last recorded people count data for a camera, it must also present the average people count for the same day of the week and time.|-|
+
+### User Management Requirements
+
+|Id|Description|Related Test Case Id|
+|-|-|-|
+|ACT-CREATE|The system must let administrators create user accounts|-|
+|PWD-CHANGE|The system must let users modify their password.|-|
+|LOGIN|The system must let users identify themselves to the system.|-|
+|LOGOUT|The system must lets users close their session.|-|
+|PERMISION-GIVE|The system must let users who possess a camera authorize other users to view people count data pertaining to that camera.|-|
+
+### Alert Requirements
+
+|Id|Description|Related Test Case Id|
+|-|-|-|
+|ALERT|The system must let users configure alerts that when triggered will contact the configured people about the alert.|-|
+|ALERT-CFG|The system must let alerts be configured to trigger when the people count recorded by a camera reaches a determined amount.|-|
 
 ### Camera Communication Requirements
 
@@ -40,6 +49,7 @@ On this page are listed the up-to-date requirements for the project.
 |-|-|-|
 |CAMERA-DEF|The system must recognize as a camera any device sending to the system people count data with the correct communication protocol and data exchange format.|-|
 |CAMERA-NAME|Every camera integrated with the system must be identified by a name.|-|
+|PING|The system must let users see if a camera is offline or online.|-|
 |CAMERA-META|The system must lets users see information kept by the system about a camera. This information can include the name of the camera, its placement location, the model of the camera and its resolution.|-|
 |CAMERA-OWNER|The system must keep in memory for each camera which user registered it to the system.|-|
 |CAMERA-PROTOCOL|The system will must be able to receive and process people count data sent from the cameras with the HTTP protocol.|-|
