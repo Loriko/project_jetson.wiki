@@ -9,18 +9,29 @@ On this page are listed the up-to-date requirements for the project.
 
 |Id|Description|Related Test Case Id|
 |-|-|-|
-|PURPOSE|The system must let its users view how many people passed in front of cameras integrated with the system.|-|
-|CURRENT|The system must let its user view for each camera integrated to the system what was the last recorded people count by the camera.|-|
+|PURPOSE|The system must let users view how many people passed in front of cameras integrated with the system.|-|
+|CURRENT|The system must let user view for each camera integrated to the system what was the last recorded people count by the camera.|-|
 |HISTORY|The system must let users view an overview of the history of the people count data recorded by a camera.|-|
 |HISTORY-GRAPH|The system must offer graphs when presenting the camera history to the users.|-|
-|ALERT|The system must let its users configure alerts that when triggered will contact the configured people about the alert.|-|
+|ALERT|The system must let users configure alerts that when triggered will contact the configured people about the alert.|-|
 |ALERT-CFG|The system must let alerts be configured to trigger when the people count recorded by a camera reaches a determined amount.|-|
 |QUERY|The system must let users view the people count recorded by a camera on a specific date and time.|-|
 |ACT-CREATE|The system must let administrators create user accounts|-|
-|PWD-CHANGE|The system must let its users modify their password.|-|
-|RGSTR-CAMERA|The system must let its users register a camera to integrate with the system|-|
-|CAMERA_LOC|The system must lets its users view for each location what cameras are positioned there|-|
+|PWD-CHANGE|The system must let users modify their password.|-|
+|RGSTR-CAMERA|The system must let users register a camera to integrate with the system|-|
+|CAMERA_LOC|The system must lets users view for each location what cameras are positioned there|-|
 |PERMISION-GIVE|The system must let users who possess a camera authorize other users to view people count data pertaining to that camera.|-|
+|VIEW_IMAGE|The system must users who possess a camera to view the images taken by the camera and sent to the system.|-|
+|LOGIN|The system must let users identify themselves to the system.|-|
+|LOGOUT|The system must lets users close their session.|-|
+|RESTRICT|The system must only let users with view access to a camera view people count data about that camera and know of its existence.|-|
+|BROWSER|The system must be accessible to users through a web browser.|-|
+|BROWSER-SPRT|Every functionality of the system must be accessible through the 2018 version of the Chrome, Safari, Firefox and Edge web browsers.|-|
+|SECURITY|The system must protect the accounts of its users against non authorized intrusion attempts.|-|
+|ENCRYPTION-PWD|The system must encrypt the passwords of its users.|-|
+|ENCRYPTION-CAMERA|The system must encrypt the data it receives from cameras integrated with the system.|-|
+|CAMERA-DEF|The system must recognize as a camera any device sending to the system people count data with the correct communication protocol and data exchange format.|-|
+
 
 ## Additional Information
 
