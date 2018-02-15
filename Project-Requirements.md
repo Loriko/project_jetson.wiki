@@ -13,10 +13,14 @@ On this page are listed the up-to-date requirements for the project.
 |CURRENT|The system must let its user view for each camera integrated to the system what was the last recorded people count by the camera.|-|
 |HISTORY|The system must let users view an overview of the history of the people count data recorded by a camera.|-|
 |HISTORY-GRAPH|The system must offer graphs when presenting the camera history to the users.|-|
-<!--- |HISTORY-TABLE|The system must let users view the camera history in the form of a table|-| --->
 |ALERT|The system must let its users configure alerts that when triggered will contact the configured people about the alert.|-|
-|ALERT-CFG|The system must let alerts be configured to trigger when the people count recorded by a camera reaches a determined amount|-|
-
+|ALERT-CFG|The system must let alerts be configured to trigger when the people count recorded by a camera reaches a determined amount.|-|
+|QUERY|The system must let users view the people count recorded by a camera on a specific date and time.|-|
+|ACT-CREATE|The system must let administrators create user accounts|-|
+|PWD-CHANGE|The system must let its users modify their password.|-|
+|RGSTR-CAMERA|The system must let its users register a camera to integrate with the system|-|
+|CAMERA_LOC|The system must lets its users view for each location what cameras are positioned there|-|
+|PERMISION-GIVE|The system must let users who possess a camera authorize other users to view people count data pertaining to that camera.|-|
 
 ## Additional Information
 
