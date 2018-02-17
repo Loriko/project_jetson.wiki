@@ -40,7 +40,13 @@ Work in Progress
 
 ## Embedded System:
 
+We have built a facade that the embedded system will need to comply with in order to integrate with the other modules. In the first phase of the development, a stub filling out the role of the embedded system will be used to send fake camera footage data to the back end so that the rest of the system can be developed without being held up by the development progress of the embedded system.
 
+To work on the stub of the embedded system, the following development is recommended:
+
+1. Install Python 2.7
+
+2. Install Intellij Pro 2017.3 ^
 
 
 ## Training Environment: 
