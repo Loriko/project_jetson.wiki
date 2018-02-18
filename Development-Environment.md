@@ -46,7 +46,7 @@ To work on the stub of the embedded system, the following development is recomme
 
 1. Install Python 2.7
 
-2. Install Intellij Pro 2017.3 ^
+2. Install Intellij Ultimate 2017.3 and up
 
 
 ## Training Environment: 
