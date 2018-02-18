@@ -72,7 +72,7 @@ On this page are listed the up-to-date requirements for the project.
 |API-UNAUTHO|The same access restrictions will apply to users accessing the system through the REST API as they do to users accessing the system through the web interface.|-|
 |API-CURRENT|The REST API offered by the system must answer queries trying to access the people count last recorded by a camera.|-|
 |API-QUERY|The REST API offered by the system must answer queries trying to access the people count recorded on a specific time by a camera.|-|
-|API-AVG|The REST API offered by the system must answer queries trying to access the average people count recorded by the system over a specified period.|-|
+|API-AVG|The REST API offered by the system must answer queries trying to access the average people count recorded by a camera over a specified period.|-|
 
 ### Usability Requirements
 
