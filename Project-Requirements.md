@@ -40,12 +40,14 @@ On this page are listed the up-to-date requirements for the project.
 |-|-|-|
 |CAMERA-DEF|The system must recognize as a camera any device sending to the system people count data with the correct communication protocol and data exchange format.|-|
 |RGSTR-CAMERA|The system must let users register a camera to integrate with the system|-|
-|CAMERA-NAME|Every camera integrated with the system must be identified by a name.|-|
 |CAMERA_LOC|The system must lets users view for each location what cameras are positioned there|-|
 |PING|The system must let users see if a camera is offline or online.|-|
 |VIEW_IMAGE|The system must let users who possess a camera view the images taken by the camera and sent to the system.|-|
+|COLLIDE|The system must let users merge data coming from multiple cameras so that the merged cameras are seen as one.|-|
+|COLLIDE_PER|The system must only let the merging of cameras occur when the user requesting the merger possesses every camera to be merged.|-|
 |CAMERA-META|The system must lets users see information kept by the system about a camera. This information can include the name of the camera, its placement location, the model of the camera and its resolution.|-|
 |CAMERA-OWNER|The system must keep in memory for each camera which user registered it to the system.|-|
+|CAMERA-NAME|Every camera integrated with the system must be identified by a name.|-|
 |CAMERA-PROTOCOL|The system will must be able to receive and process people count data sent from the cameras with the HTTP protocol.|-|
 |CAMERA-FORMAT|The system must be able to process people count data sent from the cameras formatted with the JSON format.
 
