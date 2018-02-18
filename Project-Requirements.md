@@ -70,9 +70,8 @@ On this page are listed the up-to-date requirements for the project.
 |API-DOC|The REST endpoints offered by the system must be documented. The documentation will list the parameters expected from the request and the content of the response of the system.|-|
 |API-AUTHEN|The system's REST API must offer a mechanism allowing third party systems wanting to use to API to authenticate themselves to the system through the REST API using a user account's authentication information.|-|
 |API-UNAUTHO|The same access restrictions will apply to users accessing the system through the REST API as they do to users accessing the system through the web interface.|-|
-|API-FUNC|The REST API offered by the system must at least offer the following functionalities:
-* Access the people count last recorded by a camera.
-* Access the people count recorded on a specific time by a camera.|-|
+|API-CURRENT|The REST API offered by the system must support queries to access the people count last recorded by a camera.|-|
+|API-CURRENT|The REST API offered by the system must support queries to access the people count recorded on a specific time by a camera.|-|
 
 ### Usability Requirements
 
