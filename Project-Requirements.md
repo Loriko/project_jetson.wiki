@@ -32,6 +32,7 @@ On this page are listed the up-to-date requirements for the project.
 |Id|Description|Related Test Case Id|
 |-|-|-|
 |ALERT|The system must let users configure alerts that when triggered will contact the configured people about the alert.|-|
+|ALERT-EMAIL|The system must support contacting people regarding alerts via emails.|-|
 |ALERT-CFG|The system must let alerts be configured to trigger when the people count recorded by a camera reaches a determined amount.|-|
 
 ### Camera Management Requirements
