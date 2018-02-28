@@ -44,13 +44,13 @@ Setup config for SSH tunnel in Putty
 
 6.Go back to "Sessions" and click save.
 
-## Opening Tunnel
+<b>Opening Tunnel</b>
 
 Load your session info from putty by clicking the session name and press load.
 
 Go to SSH > Tunnels and click open. Enter login info as requested. Keep session open to keep the tunnel open.
 
-# Linux or MacOS
+## Linux or MacOS
 
 Command line enter the following:
 
