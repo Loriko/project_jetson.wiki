@@ -55,4 +55,4 @@ Command line enter the following:
 ssh -L 3307:127.0.0.1:3306 jetson@159.65.229.209 -N
 
 
-## After this is done, it would act as if the mysql server was running on 127.0.0.1:3307
+After this is done, it would act as if the mysql server was running on 127.0.0.1:3307
