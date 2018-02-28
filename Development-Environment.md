@@ -40,7 +40,12 @@ PLEASE FILL UP
 
 ## Database:
 
-PLEASE FILL UP
+Install MySql from the instructions in the following youtube video:
+ - https://www.youtube.com/watch?v=WuBcTJnIuzo&t=1100s
+ - https://dev.mysql.com/downloads/windows/installer/5.7.html
+
+Name of Database: jetson
+
 
 ## Embedded System:
 
