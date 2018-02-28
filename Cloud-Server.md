@@ -1,7 +1,7 @@
 # Deployment Server
 This will be our server running in cloud. It is currently being hosted from my account on digital ocean.
 The server specs can be resized if it is not enough for our use.
-# Configuration
+## Configuration
 Os: Ubuntu 16.04
 Ram: 1GB
 CPU: 1 cpu core
@@ -17,10 +17,10 @@ On the command line enter the following command
 - ssh jetson@159.65.229.209
 
 
-MySQL server tunnelling:
+# MySQL server tunnelling:
 To use the sql server as if it was installed on your computer, it would require tunneling.
 
-Windows:
+## Windows:
 http://realprogrammers.com/how_to/set_up_an_ssh_tunnel_with_putty.html
 
 Setup config for SSH tunnel in Putty
@@ -42,14 +42,17 @@ Setup config for SSH tunnel in Putty
 
 6.Go back to "Sessions" and click save.
 
-Opening Tunnel
+## Opening Tunnel
 
 Load your session info from putty by clicking the session name and press load.
 
-Go to SSH > Tunnels and click open. Enter login info as requested
+Go to SSH > Tunnels and click open. Enter login info as requested. Keep session open to keep the tunnel open.
 
-Linux or MacOS
+# Linux or MacOS
 
 Command line enter the following:
 
 ssh -L 3307:127.0.0.1:3306 jetson@159.65.229.209 -N
+
+
+## After this is done, it would act as if the mysql server was running on 127.0.0.1:3307
