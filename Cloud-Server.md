@@ -20,6 +20,8 @@ On the command line enter the following command
 # MySQL server tunnelling:
 To use the sql server as if it was installed on your computer, it would require tunneling.
 
+Once tunnel is open, it would act as if the mysql server was running on 127.0.0.1:3307
+
 ## Windows:
 http://realprogrammers.com/how_to/set_up_an_ssh_tunnel_with_putty.html
 
@@ -53,6 +55,3 @@ Go to SSH > Tunnels and click open. Enter login info as requested. Keep session 
 Command line enter the following:
 
 ssh -L 3307:127.0.0.1:3306 jetson@159.65.229.209 -N
-
-
-After this is done, it would act as if the mysql server was running on 127.0.0.1:3307
