@@ -59,7 +59,6 @@ On this page are listed the up-to-date requirements for the project.
 |RESTRICT|The system must only let users with view access to a camera view people count data about that camera and know of its existence.|-|
 |SECURITY|The system must protect the accounts of its users against non authorized intrusion attempts.|-|
 |ENCRYPTION-PWD|The system must encrypt the passwords of its users.|-|
-|ENCRYPTION-CAMERA|The system must encrypt the data it receives from cameras integrated with the system.|-|
 
 ### API Requirements
 
