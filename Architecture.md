@@ -50,26 +50,25 @@ These are the goals for our technology choices, depending on roadblocks, these m
 		* TensorRT v2.1 (included in Jetpack SDK)
 			* https://devblogs.nvidia.com/tensorrt-3-faster-tensorflow-inference/
 			* Python API, Allows importing TensorFlow models
-	* 1.4. Hardware: Nvidia Jetson TX2
+	* Hardware: Nvidia Jetson TX2
 
 2. Embedded System <-> Back-end: Standard Python Restful HTTP Requests https://stackoverflow.com/questions/17301938/making-a-request-to-a-restful-api-using-python
 
 3. Back-end: 
 	* Framework: ASP.Net Core v2.0 https://docs.microsoft.com/en-us/aspnet/core/
 	* Programming Language: C#
-	* OS: Windows 10 64-Bit
-	* IDE: Visual Studio Community 2017
+	* OS: Deployed on cloud server (https://github.com/Loriko/project_jetson/wiki/Cloud-Server)
 
 4. Back-end <-> Database: MySQL.Data v6.10.6 Library https://www.nuget.org/packages/MySql.Data/6.10.6
 
 5. Database: 
 	* RDBMS: MySQL v5.7.21 64-Bit https://dev.mysql.com/downloads/mysql/
-	* OS: Windows 10 64-Bit
+	* OS: Deployed on cloud server (https://github.com/Loriko/project_jetson/wiki/Cloud-Server)
 
 6. Front-end
-	* Framework: AngularJS v1.6 https://angularjs.org/
+	* Framework: TBD By Umar
 	* Graph API: Google Charts API https://developers.google.com/chart/
 	* Browser: Google Chrome v60.0.3112.78 http://www.filepuma.com/download/google_chrome_64bit_60.0.3112.78-16030/
 	* OS: Windows 10 64-Bit
 
-7. Front-End <-> Back-end API: AngularJS HTTP Requests https://www.w3schools.com/angular/angular_http.asp
+7. Front-End <-> Back-end API: TBD By Umar
