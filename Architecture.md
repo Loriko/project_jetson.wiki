@@ -66,9 +66,9 @@ These are the goals for our technology choices, depending on roadblocks, these m
 	* OS: Deployed on cloud server (https://github.com/Loriko/project_jetson/wiki/Cloud-Server)
 
 6. Front-end
-	* Framework: TBD By Umar
+	* Plain HTML5, CSS3 and JavaScript (No Framework Needed)
 	* Graph API: Google Charts API https://developers.google.com/chart/
 	* Browser: Google Chrome v60.0.3112.78 http://www.filepuma.com/download/google_chrome_64bit_60.0.3112.78-16030/
 	* OS: Windows 10 64-Bit
 
-7. Front-End <-> Back-end API: TBD By Umar
+7. Front-End <-> Back-end API: JavaScript HTTP GET and POST Requests
