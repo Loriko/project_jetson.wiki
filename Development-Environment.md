@@ -6,7 +6,6 @@ There are multiple components making up the system. Each of these components wil
 
 ## Detailed Instructions
 
-Work in Progress
 ## Web API as a Back-end:
 
 0. Have a PC running Windows 10 64-Bit.
@@ -27,16 +26,19 @@ Work in Progress
 * Official Link: https://www.nuget.org/packages/MySql.Data/6.10.6
 * Exact connection parameters to be provided by Sarmad. Do not post password in Wiki !	
 
-4. Install Postman (API Development Tool, any version as this is not part of the system)
+4. Install the NewtonSoft Json.Net v11.0.1 Library (for receiving and sending Json serialized objects)
+* This is done in Visual Studio the same way as in step 3 for the MySQL.Data Library.
+* https://www.newtonsoft.com/json
+
+5. Install Postman (API Development Tool, any version as this is not part of the system)
 * https://www.getpostman.com/
 
-5. Deploying the Web API on a server:
+6. Deploying the Web API on a server:
 * Steps TBD.
 
 ## Front-end:
-
-PLEASE FILL UP
-
+* IDE: Install WebStorm by JetBrains (v2017.3.4)
+* Browser: Install Google Chrome (same version to be used by client, view Architecture Page for version and link)
 
 ## Database:
 
@@ -49,8 +51,7 @@ Name of Database: jetson
 
 ## Embedded System:
 
-<<<<<<< HEAD
-PLEASE FILL UP
+
 
 ## Training Environment: 
 =======
@@ -62,5 +63,3 @@ To work on the stub of the embedded system, the following development is recomme
 
 2. Install Intellij Ultimate 2017.3 and up
 >>>>>>> 70c235c087d5e891f1e5ae544fe4bf4d1ba10800
-
-PLEASE FILL UP

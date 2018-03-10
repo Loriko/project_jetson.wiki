@@ -57,6 +57,7 @@ These are the goals for our technology choices, depending on roadblocks, these m
 3. Back-end: 
 	* Framework: ASP.Net Core v2.0 https://docs.microsoft.com/en-us/aspnet/core/
 	* Programming Language: C#
+	* Libraries: NewtonSoft Json.Net v11.0.1 https://www.newtonsoft.com/json
 	* OS: Deployed on cloud server (https://github.com/Loriko/project_jetson/wiki/Cloud-Server)
 
 4. Back-end <-> Database: MySQL.Data v6.10.6 Library https://www.nuget.org/packages/MySql.Data/6.10.6
