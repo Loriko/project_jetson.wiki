@@ -17,6 +17,8 @@ The system is made up of the following components:
 * Database: A simple database that the Web-API will use to persist and query its data. An open-source Relational Database Management System (RDBMS), such as MySQL should be enough for our simple database. 
 * Front-end: HTML pages with the main goal of displaying data to the end-user. This will include graphs for past statistics.
 
+* Note for HTTP/HTTPS connections: These must be requests with only JSON within the body.
+
 ## Deployment diagram
 ![Deployment Diagram](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/deploymentDiagram.jpg)
 
