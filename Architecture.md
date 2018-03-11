@@ -18,7 +18,7 @@ The system is made up of the following components:
 * Front-end: HTML pages with the main goal of displaying data to the end-user. This will include graphs for past statistics.
 
 ## Deployment diagram
-![Deployment Diagram](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/deploymentDiagram.png)
+![Deployment Diagram](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/deploymentDiagram.jpg)
 
 ## Technologies
 
