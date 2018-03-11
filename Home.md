@@ -15,8 +15,8 @@ that would analyze the images. For now, all we want to extract from the pictures
 
 ## Roles
 
-* Project Manager: Sarmad
-* Business Analyst: Francis
+* Project Manager: Francis
+* Business Analyst: Sarmad
 * QA Manager: Umar
 * Build Manager: Kevin 
 * Architect: Mohamed 
