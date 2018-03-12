@@ -44,7 +44,9 @@ The second image shows that the system is constantly updated about the footage c
 
 ## Explanation of Mockups
 
-The mockups describe in little details the web interface we are building to allow our customers to register their cameras against the system and to allow them to view the data their cameras are collecting. This data only consists of the number of people captured by the camera for now. The web interface will need to be drastically improved to be both more pleasant and usable. What is most important about the mockups is the flow of actions that need to be performed to perform a common task. 
+The mockups describe in little details the web interface we are building to allow our customers to register their cameras against the system and to allow them to view the data their cameras are collecting. This data only consists of the number of people captured by the camera for now.
+
+The web interface will need to be drastically improved to be both more pleasant and usable. What is most important about the mockups is the flow of actions that need to be performed to perform a common task. 
 
 Here is a description of how some uses cases which will make use of the screens represented by the mockups:
 
