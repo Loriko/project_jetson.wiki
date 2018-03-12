@@ -21,3 +21,30 @@ We are planning for 2 sprints before the end of the second milestone.
 * Sprint 2: February 10th to February 24th [Basic coding of all components, setup and testing of communication between different components, preparing a rough draft for requirements in the form of user stories.]
 
 * Sprint 3: February 25th to *** [TBD]
+
+
+## Status Report (Due Mar 12th, 2018)
+
+Sprint 4: Mar 4th - Mar 10th
+
+Tasks accomplished:
+- Backend API can now receive JSON request from our embedded system stub.
+- Webserver, using the same framework as the backend, is now setup and can render webpages.
+- Sample login page and some graphs with hardcoded data can now be viewed.
+- Made changes to architecture to reflect the new webserver.
+- Created the tables for our database
+- WebAPI can connect to local database
+
+Tasks for next sprint.
+- Connect the web server and backend api and display the data to the front end web pages.
+- Fill the database with sample data.
+- Set up dynamic charts and graphs based on what info the user wants. e.g. avg, max, min and time frames.
+- Add functionality to add new cameras though the front end/ webserver, which will send it to the web api .
+- Create sql queries for the webserver to retrieve and save stats of cameras in the database.
+- Implementing support for other types of averages.
+- Continue with more documentation as more features and functionalities are finished.
+
+We got most of what we planned to get done except connect the front end to our web api. 
+
+Our plan of action is to decide on which issues are the most important to be finished in the next sprint and complete the tasks from last sprint.  We have also changed some roles, specifically, Francis is now the Project Manager and Sarmad is now the business analyst.
+
