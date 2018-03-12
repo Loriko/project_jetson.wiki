@@ -66,4 +66,4 @@ Here is a description of how some uses cases which will make use of the screens 
 
 Alternatives:
 * Step 2.1. If the location for the camera has not yet been created, then the user clicks on the "Create a location" button (*Camera Registration* mockup)
-* Step 2.2. The user enters the new location's information and clicks create. This creates the new location and returns the user to the Camera Registration screen. (*Location Creation* mockup)
+* Step 2.2. The user enters the new location's information and clicks create. This creates the new location and returns the user to the Camera Registration screen, where the new location is available for selection in the Camera Location field. (*Location Creation* mockup)
