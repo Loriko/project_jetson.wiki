@@ -6,7 +6,7 @@ There are multiple components making up the system. Each of these components wil
 
 ## Detailed Instructions
 
-## Web API as a Back-end:
+### Web API as a Back-end:
 
 0. Have a PC running Windows 10 64-Bit.
 
@@ -36,11 +36,11 @@ There are multiple components making up the system. Each of these components wil
 6. Deploying the Web API on a server:
 * Steps TBD.
 
-## Front-end:
+### Front-end:
 * IDE: Install WebStorm by JetBrains (v2017.3.4)
 * Browser: Install Google Chrome (same version to be used by client, view Architecture Page for version and link)
 
-## Database:
+### Database:
 
 Install MySql from the instructions in the following youtube video:
  - https://www.youtube.com/watch?v=WuBcTJnIuzo&t=1100s
@@ -49,11 +49,11 @@ Install MySql from the instructions in the following youtube video:
 Name of Database: jetson
 
 
-## Embedded System:
+### Embedded System:
 
 The actual embedded system is delayed until the group gets its hand on the Jetson TK2 board. In the meantime, we use some Python scripts which emulate multiple embedded systems each sending randomly generated data to the back-end (This emulator corresponds to the training environment mentioned below).
 
-## Training Environment: 
+### Training Environment: 
 We have built a facade that the embedded system will need to comply with in order to integrate with the other modules. In the first phase of the development, a stub filling out the role of the embedded system will be used to send fake camera footage data to the back end so that the rest of the system can be developed without being held up by the development progress of the embedded system.
 
 To work on the stub of the embedded system, the following development is recommended:
