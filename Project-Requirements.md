@@ -52,14 +52,6 @@ On this page are listed the up-to-date requirements for the project.
 |CAMERA-PROTOCOL|The system will must be able to receive and process people count data sent from the cameras with the HTTP protocol.|-|
 |CAMERA-FORMAT|The system must be able to process people count data sent from the cameras formatted with the JSON format.
 
-### Security Requirements
-
-|Id|Description|Related Test Case Id|
-|-|-|-|
-|RESTRICT|The system must only let users with view access to a camera view people count data about that camera and know of its existence.|-|
-|SECURITY|The system must protect the accounts of its users against non authorized intrusion attempts.|-|
-|ENCRYPTION-PWD|The system must encrypt the passwords of its users.|-|
-
 ### API Requirements
 
 |Id|Description|Related Test Case Id|
@@ -106,10 +98,23 @@ Note: Each of these requirements are stackable, meaning the system must be able 
 These numbers were estimated considering that we believe we should be able support the needs of around 30 camera owners. If each camera owner has around 5 cameras to its name, then we need to support 150 camera systems sending the data they capture every few seconds (exact amount of seconds to be determined depending on what is realistically doable). 
 Needing to support 50 GET requests comes from 30 of these GET requests being the web server asking the back-end for data to insert into the web pages it is serving. We don't expect massive usage for the REST API so a total of 50 GET requests should be enough to cover the needs of our users.
 
+#### Security Requirements
 
-### Primary Non Functional Requirements
+|Id|Description|Related Test Case Id|
+|-|-|-|
+|RESTRICT|The system must only let users with view access to a camera view people count data about that camera and know of its existence.|-|
+|SECURITY|The system must protect the accounts of its users against non authorized intrusion attempts.|-|
+|ENCRYPTION-PWD|The system must encrypt the passwords of its users.|-|
 
+### Secondary Non Functional Requirements
 
+#### Maintainability Requirements
+
+As the system will be handed to our client upon our graduation in December 2018, it needs to be easily maintainable so that our client can continue using our system with minimum maintenance work.
+
+#### Expandability Requirements
+
+Upon the handoff of the project to the client, the client might make use of another team of students to build upon the system and add new features. The system needs to take this into account and be expandable.
 
 ## Additional Information
 
