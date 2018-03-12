@@ -51,7 +51,7 @@ Name of Database: jetson
 
 ## Embedded System:
 
-
+The actual embedded system is delayed until the group gets its hand on the Jetson TK2 board. In the meantime, we use some Python scripts which emulate multiple embedded systems each sending randomly generated data to the back-end (This emulator corresponds to the training environment mentioned below).
 
 ## Training Environment: 
 We have built a facade that the embedded system will need to comply with in order to integrate with the other modules. In the first phase of the development, a stub filling out the role of the embedded system will be used to send fake camera footage data to the back end so that the rest of the system can be developed without being held up by the development progress of the embedded system.
