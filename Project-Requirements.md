@@ -73,7 +73,13 @@ On this page are listed the up-to-date requirements for the project.
 |API-QUERY|The REST API offered by the system must answer queries trying to access the people count recorded on a specific time by a camera.|-|
 |API-AVG|The REST API offered by the system must answer queries trying to access the average people count recorded by a camera over a specified period.|-|
 
-### Usability Requirements
+## Non Functional Requirements
+
+### Primary Non Functional Requirements
+
+#### Usability Requirements
+
+The system's usability is important as the point of building the system is to provide ways for our users to see with a quick glance the data captured by the cameras they connected to our system. As such, one of the focus of the group's work will be to ensure that the system is a breeze to use.
 
 |Id|Description|Related Test Case Id|
 |-|-|-|
@@ -84,10 +90,27 @@ On this page are listed the up-to-date requirements for the project.
 |US-CURRENT|From the home screen, users must be able to access the last recorded people count data of a camera in 5 clicks or less.|-|
 |US-HISTORY|From the home screen, users must be able to access the history of a camera in 5 clicks or less.|-|
 
+#### Scalability Requirements
+
+The system consists of a platform to which users send information perceived by their cameras so that this information may be viewed by a multitude of users. It goes without saying that for the system to be a success it needs to be built so that it can support an ever growing number of users and connected cameras.
+
+|Id|Description|Related Test Case Id|
+|-|-|-|
+|SCAL-CAMERA|The system must be able to simultaneously receive people sighting data from at least 150 camera systems each communicating with the system via their own communication channels.|-|
+|SCAL-USERS|The system must be able to serve web pages to at least 30 simultaneous users.|-|
+|SCAL-API|The system must be receive and serve at least 50 simultaneous GET requests directed to its REST API.|-|
+
+Note: Each of these requirements are stackable, meaning the system must be able to receive data from 
+150 camera systems on top of handling 30 requests for web pages and 50 GET requests.
+
+These numbers were estimated considering that we believe we should be able support the needs of around 30 camera owners. If each camera owner has around 5 cameras to its name, then we need to support 150 camera systems sending the data they capture every few seconds (exact amount of seconds to be determined depending on what is realistically doable). 
+Needing to support 50 GET requests comes from 30 of these GET requests being the web server asking the back-end for data to insert into the web pages it is serving. We don't expect massive usage for the REST API so a total of 50 GET requests should be enough to cover the needs of our users.
+
+
+### Primary Non Functional Requirements
+
+
 
 ## Additional Information
 
-As this is a "Proof of Concept" type of project, we have no non functional requirements as the degree of performance of the system isn't a concern to the client.
-
-
-Furthermore, when we talk about the system in the requirements, we are referring to what is identified as the front-end, back-end and database in our Architecture page. The Image Processing System is for our end a separate system which communicates with our system via a commonly agreed communication protocol and message format. Any system can act as the Image Processing System as long as it communicates with the system properly.
+When we talk about the system in the requirements, we are referring to what is identified as the front-end, back-end and database in our Architecture page. The Image Processing System is for our end a separate system which communicates with our system via a commonly agreed communication protocol and message format. Any system can act as the Image Processing System as long as it communicates with the system properly.
