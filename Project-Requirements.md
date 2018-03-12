@@ -100,11 +100,14 @@ Needing to support 50 GET requests comes from 30 of these GET requests being the
 
 #### Security Requirements
 
+Because the system has the role of storing data for its users (the people sighting data from the cameras), it is important that the users data is properly protected. Moreover, because the system offers a REST API and needs to constantly be up in order to receive sighting data from the cameras, it is important that it is able to protect itself against a denial of service attack.
+
 |Id|Description|Related Test Case Id|
 |-|-|-|
 |RESTRICT|The system must only let users with view access to a camera view people count data about that camera and know of its existence.|-|
 |SECURITY|The system must protect the accounts of its users against non authorized intrusion attempts.|-|
 |ENCRYPTION-PWD|The system must encrypt the passwords of its users.|-|
+|DOS-PRTC|The system must be able to protect itself against denial of service attacks.|-|
 
 ### Secondary Non Functional Requirements
 
@@ -112,9 +115,17 @@ Needing to support 50 GET requests comes from 30 of these GET requests being the
 
 As the system will be handed to our client upon our graduation in December 2018, it needs to be easily maintainable so that our client can continue using our system with minimum maintenance work.
 
+|Id|Description|Related Test Case Id|
+|-|-|-|
+|MAINT-DOC|The system must offer brief documentation on all of its features. Well commented code will pass as proper documentation.|-|
+
 #### Expandability Requirements
 
 Upon the handoff of the project to the client, the client might make use of another team of students to build upon the system and add new features. The system needs to take this into account and be expandable.
+
+|Id|Description|Related Test Case Id|
+|-|-|-|
+|EXP-MOD|The system must be built in a modular fashion.|-|
 
 ## Additional Information
 
