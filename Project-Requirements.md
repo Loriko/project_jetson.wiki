@@ -96,14 +96,13 @@ Needing to support 50 GET requests comes from 30 of these GET requests being the
 
 ### Security Requirements
 
-Because the system has the role of storing data for its users (the people sighting data from the cameras), it is important that the users data is properly protected. Moreover, because the system offers a REST API and needs to constantly be up in order to receive sighting data from the cameras, it is important that it is able to protect itself against a denial of service attack.
+Because the system has the role of storing data for its users (the people sighting data from the cameras), it is important that the users data is properly protected.
 
 |Id|Description|Related Test Case Id|
 |-|-|-|
 |RESTRICT|The system must only let users with view access to a camera view people count data about that camera and know of its existence.|-|
 |INTR-PRTC|The system must protect the accounts of its users against non authorized intrusion attempts.|-|
 |ENCRYPTION-PWD|The system must encrypt the passwords of its users.|-|
-|DOS-PRTC|The system must be able to protect itself against denial of service attacks.|-|
 
 ### Maintainability Requirements
 
