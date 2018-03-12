@@ -50,3 +50,20 @@ Note: The testing plan of the three scalability requirements must made simultane
 
 **Design Plan:** Before accessing any camera resource in the web api, we check that the requester has the permission to view information about that camera. If not, then cut the request short and return a 403 status code. We also review every commit affecting the web api to ensure no backdoor to camera resources which don't check for permissions is created.
 **Testing Plan:** We will make requests to every endpoint available in the web api and the web server using a camera id that the authenticated user doesn't have access to. We will do the same but as an unauthenticated user as well. Moreover, we will automate these calls in a python script so that we can test after every change to the web api and web server that nothing has been broken permission wise.
+
+#INTR-PRTC:
+
+**Design Plan:** First of all, we will force users to adopt secure passwords so that brute force attacks trying to guess the user's password won't work. Furthermore, we will enforce a connection attempt limit (4 possible attempts) that will limit how many times users can try to connect to the system with an incorrect username/password combination, whether it is made as an HTTP request to the web api or a request made inside a user's browser. We will also sanitize our inputs in order to protect ourselves against SQL injection (which could be a way for attackers to get the user's information).
+**Testing Plan:** We will try to make some HTTP requests to the web server and api using a certain user id but with an incorrect/missing password and ensure that the request gets rejected with a 401 status code. This will be automate with the use of python scripts. We will also test manually with the web interface that an unauthorized user cannot get access to the system.
+
+#ENCRYPTION-PWD:
+
+**Design Plan:** We are planning to use the SHA-256 algorithm to encrypt user passwords.
+**Testing Plan:** For a given string, we will compare the result of the encryption of this string through our system with what online implementations of the SHA-256 algorithm return when encrypting the same string with the same salt and private key. We will also make sure that decrypting this encrypting string with the correct key returns the same string.
+
+### Maintainability Requirements
+
+#MAINT-DOC:
+
+**Design Plan:** Starting from the "Hello World" milestone, we will work on a testing suite to implement unit tests for the system's functions. We are aiming at a 50% code coverage rate. Furthermore, we will implement a process that restricts our programmers from pushing straight to master, but instead branch off from master and make a pull request whenever they want to integrate their work. For this pull request to be accepted, a separate programmer will need to go through the code and decide whether the code is of a sufficient quality, whether or not it is sufficiently documented (most of the time, comments in the code will suffice), and whether or not unit tests have been built to cover the written code.
+**Testing Plan:** We will setup sessions throughout the project's development cycle where we go through the code with the client (our client, Professor Laganiere understands code as a software engineering professor), and make sure that he is able to understand the code and that he thinks it is of sufficient quality. Refactoring will be done until the client is satisfied with the results.
