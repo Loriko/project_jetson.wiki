@@ -13,11 +13,14 @@ The entire system will use a combination of:
 The system is made up of the following components:
 * Image capture and processing system: This system could be any computer with at least one camera module capable of sending HTTP requests with the data obtained from the camera(s). For this specific project, the embedded system will be the Nvidia Jetson TX2 running a custom Linux Ubuntu OS, a program (with algorithms) provided by the client to capture and process footage, as well as our own program (in Python) that will send the data from the processed footage to the Web API.
 * Web Server: Will be responsible for receiving HTTP requests from a browser, calling the Web API for data, combining the data to predefined HTML Web Pages and returning those web pages to the browser (front-end client).
-* Web API: An API (based on the ASP.NET Core open-source Framework) that will be dedicated to receive and persist the data from the image processing system. The Web API will has full responsibility for database communication. This Web API will also serve the web server's data requests. This Web API allows future expansion of the system to any software capable of performing HTTP Requests (i.e. mobile application, desktop application, etc.).
+* Web API: An API (based on the ASP.NET Core open-source Framework) that will be dedicated to receive and persist the data from the image processing system. The Web API will has full responsibility for database communication. This Web API will also serve the web server's data requests. 
 * Database: A simple database that the Web-API will use to persist and query its data. An open-source Relational Database Management System (RDBMS), such as MySQL should be enough for our simple database. 
 * Front-end: HTML pages with the main goal of displaying data to the end-user. This will include graphs for past statistics.
 
-* Note for HTTP/HTTPS connections: These must be requests with only JSON within the body.
+## Key Notes
+* Note for HTTP/HTTPS (connections in deployment diagram): These must be requests/responses with only JSON within the body.
+* The Web Server allows future expansion (scalability, interoperability) of the system to any front-end software capable of performing HTTP/HTTPS Requests (i.e. mobile application, desktop application, etc.).
+* The Web API allows future expansion (scalability, interoperability) of the system to any custom (not the Jetson TX2) image capture and processing system that supports HTTP/HTTPS and is capable of running the data transmittal application developed by us or this could even be a custom data transmittal application as well.
 
 ## Deployment diagram
 ![Deployment Diagram](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/deploymentDiagram.jpg)
