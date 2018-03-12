@@ -75,7 +75,6 @@ The system's usability is important as the point of building the system is to pr
 |-|-|-|
 |BROWSER-SPRT|Every functionality of the system must be accessible through the 2018 version of the Chrome, Safari, Firefox and Edge web browsers.|-|
 |US-LOGOUT|From any screen, users must be able to close their sessions with 2 clicks or less.|-|
-|US-LOGIN|If a user is not currently authenticated to the system, the authentication form must be present on the home screen.|-|
 |US-CURRENT|From the home screen, users must be able to access the last recorded people count data of a camera in 5 clicks or less.|-|
 |US-HISTORY|From the home screen, users must be able to access the history of a camera in 5 clicks or less.|-|
 
