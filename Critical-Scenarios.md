@@ -1,12 +1,12 @@
-# Critical Scenario Specifications
-  These two scenarios meet the main functionality requirements and the camera registration requirement addressed on the requirements page. Meeting these requirements is crucial as they provide the benefit of using our system. Scenario 1 and 2 both apply to a customer profile privileged to register cameras to their profile and view camera data (Note: A third party system user is intended to interact with the system just as a customer user would for scenario 1). 
+## Critical Scenario Specifications
+These two scenarios meet the main functionality requirements and the camera registration requirement addressed on the requirements page. Meeting these requirements is crucial as they provide the benefit of using our system. Scenario 1 and 2 both apply to a customer profile privileged to register cameras to their profile and view camera data (Note: A third party system user is intended to interact with the system just as a customer user would for scenario 1). 
 
 **Preconditions:**
   1. Administrator (Bob) has registered Customer (John)
   2. Customer (John) has successfully created a profile
   3. Customer is registering IP Camera
 
-**Scenario 1: Successful return of crowd data statistics from camera view**
+**Scenario 1: Successful access to camera sighting statistics and graphs**
   1. John enters log-in information and clicks log in
   2. System verifies login
   3. Web Interface displays location input/ dropdown field
@@ -28,8 +28,10 @@
   2. System verifies login
   3. John chooses to add camera to his profile
   4. Web interface displays form for camera credentials 
-  5. John clicks “New Location” option
-  6. Pop up form for camera location displays
+  5. (Optional) John clicks “New Location” option
+  6. (Optional) Pop up form for camera location displays
+  5. (Optional) John enters the information about the new location and clicks "Create Location"
   7. John completes form and clicks “Register Camera” option
   8. System verifies completed form and pushes data to database
   9. Web interface indicates successful camera registration 
+
