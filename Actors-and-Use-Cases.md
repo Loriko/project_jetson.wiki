@@ -15,7 +15,7 @@ This page keeps track of the main actors interacting with our system and what th
 
 **Camera System:** Any system that captures camera footage, analyses the footage using image recognition techniques and sends the data to our central server.
 
-**Central Server:** The computer on which the back end runs that will receive all kinds of camera data from various camera systems.
+**Central Server:** The computer on which the back end runs that will receive all kinds of camera data from various camera systems. Not an actor but listed on the use case diagram to explicitly state what component is received the camera data.
 
 ## Description of use cases
 
