@@ -29,6 +29,6 @@ The four first attribute denote the rectangle that is drawn over the video frame
 **Training of algorithm:**
 We know that the algorithm will require training, meaning that before the algorithm can correctly identify the position of people in camera footage a human will need to go over the video data and tell it where in the video are the people located. The details of this task will be discussed once we actually have the image recognition algorithm.
 
-** Integration of Algorithm
+** Integration of Algorithm:**
 The image recognition algorithm will be integrated inside an embedded system developed for a Jetson TK2 board. While we don't have the algorithm, we assume that it writes to a socket in order to pass the arrays of bounded boxes to the embedded system program. This lets us develop the part of the embedded system that communicates with the back-end without worrying about the algorithm while we don't have it at our disposal.
 
