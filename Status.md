@@ -34,6 +34,7 @@ Tasks accomplished:
 - Made changes to architecture to reflect the new webserver.
 - Created the tables for our database
 - WebAPI can connect to local database
+- Made many changes to the wiki, such as the Actors and Use Cases, Non Functional Requirements Test Plan, System Demo, and Algorithms pages.
 
 Tasks for next sprint.
 - Connect the web server and backend api and display the data to the front end web pages.
