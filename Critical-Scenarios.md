@@ -44,9 +44,7 @@ The generic "Customer" user is the actor for this scenario.
 ### Scenario 2: Successful Camera Registration
 
 **Requirements Addressed:**
-This scenario addresses every requirement in the "Main Requirements" category save for the requirement with id "QUERY", which was judged to be important but not for this iteration of the system.
-
-It also addresses requirements with ids "LOGIN", "CAMERA-LOC" and "CAMERA-NAME".
+This scenario addresses the "CAMERA-DEF", "RGSTR-CAMERA", "CAMERA-META", "CAMERA-OWNER", "CAMERA-NAME" either explicitly or implicitly.
 
 **Actors:**
 The generic "Customer" user is the actor for this scenario.
@@ -56,12 +54,18 @@ The generic "Customer" user is the actor for this scenario.
   2. Customer (John) has successfully created a profile
   3. Customer (John) is logged in
 
-**Steps:**
+**Normal flow of interactions:**
   1. John chooses to register a camera by clicking on the "Register a camera" link in the top navigation bar.
   2. Web interface displays form for camera credentials.
-  3. (Optional) John clicks “New Location” option.
-  4. (Optional) Pop up form for camera location displays.
-  5. (Optional) John enters the information about the new location and clicks "Create Location".
-  6. John completes form and clicks “Register Camera” option.
-  7. System verifies completed form and pushes data to database.
-  8. Web interface indicates successful camera registration.
+  3. John completes form and clicks “Register Camera” option.
+  4. System verifies completed form and pushes data to database.
+  5. Web interface indicates successful camera registration.
+
+**Alternatives:**
+
+  * (Step 3.a.1) If no location is available in the location dropdown, or if none of the locations in the dropdown correspond to the location of the new camera, then John clicks on the “New Location” option.
+  * (Step 3.a.2) Pop up form for camera location displays.
+  * (Step 3.a.3) John enters the information about the new location and clicks "Create Location". (We assume that correct information is entered, else an error message telling him to enter correct information is displayed. The only kind of incorrect information here would be duplicate values for the name field or a missing name or address).
+  * (Step 3.a.4) The location is created, the location modal creation is closed automatically and the newly created location is available for selection in the location selection dropdown. Normal sequence of steps resumes.
+  * (Step 3.b.1) If an incorrect value was detected for one of the fields (such as one of the required fields being missing, or incorrect characters used for some of the fields), then the erroneous fields are highlighted and an error message is shown to the user telling him the problem with the values he entered. Execution of interactions resumes to step 3.
+
