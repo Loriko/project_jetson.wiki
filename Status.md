@@ -44,6 +44,7 @@ Tasks for next sprint.
 - Create sql queries for the webserver to retrieve and save stats of cameras in the database.
 - Implementing support for other types of averages.
 - Continue with more documentation as more features and functionalities are finished.
+- Make a system demo with the client to get his feedback on the user interface of the system, and make establish once and for all the correct format of the data we are expecting to get from his algorithm by presenting to him our mock embedded system
 
 We got most of what we planned to get done except connect the front end to our web api. 
 
