@@ -2,7 +2,7 @@
   These two scenarios meet the main functionality requirements and the camera registration requirement addressed on the requirements page. Meeting these requirements is crucial as they provide the benefit of using our system. Scenario 1 and 2 both apply to a customer profile privileged to register cameras to their profile and view camera data (Note: A third party system user is intended to interact with the system just as a customer user would for scenario 1). 
 
 **Preconditions:**
-  1. Administrator has registered Customer (John)
+  1. Administrator (Bob) has registered Customer (John)
   2. Customer (John) has successfully created a profile
   3. Customer is registering IP Camera
 
