@@ -67,9 +67,7 @@ On this page are listed the up-to-date requirements for the project.
 
 ## Non Functional Requirements
 
-### Primary Non Functional Requirements
-
-#### Usability Requirements
+### Usability Requirements
 
 The system's usability is important as the point of building the system is to provide ways for our users to see with a quick glance the data captured by the cameras they connected to our system. As such, one of the focus of the group's work will be to ensure that the system is a breeze to use.
 
@@ -82,7 +80,7 @@ The system's usability is important as the point of building the system is to pr
 |US-CURRENT|From the home screen, users must be able to access the last recorded people count data of a camera in 5 clicks or less.|-|
 |US-HISTORY|From the home screen, users must be able to access the history of a camera in 5 clicks or less.|-|
 
-#### Scalability Requirements
+### Scalability Requirements
 
 The system consists of a platform to which users send information perceived by their cameras so that this information may be viewed by a multitude of users. It goes without saying that for the system to be a success it needs to be built so that it can support an ever growing number of users and connected cameras.
 
@@ -98,7 +96,7 @@ Note: Each of these requirements are stackable, meaning the system must be able 
 These numbers were estimated considering that we believe we should be able support the needs of around 30 camera owners. If each camera owner has around 5 cameras to its name, then we need to support 150 camera systems sending the data they capture every few seconds (exact amount of seconds to be determined depending on what is realistically doable). 
 Needing to support 50 GET requests comes from 30 of these GET requests being the web server asking the back-end for data to insert into the web pages it is serving. We don't expect massive usage for the REST API so a total of 50 GET requests should be enough to cover the needs of our users.
 
-#### Security Requirements
+### Security Requirements
 
 Because the system has the role of storing data for its users (the people sighting data from the cameras), it is important that the users data is properly protected. Moreover, because the system offers a REST API and needs to constantly be up in order to receive sighting data from the cameras, it is important that it is able to protect itself against a denial of service attack.
 
@@ -109,23 +107,13 @@ Because the system has the role of storing data for its users (the people sighti
 |ENCRYPTION-PWD|The system must encrypt the passwords of its users.|-|
 |DOS-PRTC|The system must be able to protect itself against denial of service attacks.|-|
 
-### Secondary Non Functional Requirements
-
-#### Maintainability Requirements
+### Maintainability Requirements
 
 As the system will be handed to our client upon our graduation in December 2018, it needs to be easily maintainable so that our client can continue using our system with minimum maintenance work.
 
 |Id|Description|Related Test Case Id|
 |-|-|-|
 |MAINT-DOC|The system must offer brief documentation on all of its features. Well commented code will pass as proper documentation.|-|
-
-#### Expandability Requirements
-
-Upon the handoff of the project to the client, the client might make use of another team of students to build upon the system and add new features. The system needs to take this into account and be expandable.
-
-|Id|Description|Related Test Case Id|
-|-|-|-|
-|EXP-MOD|The system must be built in a modular fashion.|-|
 
 ## Additional Information
 
