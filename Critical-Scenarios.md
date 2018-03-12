@@ -1,12 +1,12 @@
 # Critical Scenario Specifications
   These two scenarios meet the main functionality requirements and the camera registration requirement addressed on the requirements page. Meeting these requirements is crucial as they provide the benefit of using our system. Scenario 1 and 2 both apply to a customer profile privileged to register cameras to their profile and view camera data (Note: A third party system user is intended to interact with the system just as a customer user would for scenario 1). 
 
-****h** Preconditions:
+**Preconditions:**
   1. Administrator has registered Customer (John)
   2. Customer (John) has successfully created a profile
   3. Customer is registering IP Camera
 
-** Scenario 1: Successful return of crowd data statistics from camera view **
+**Scenario 1: Successful return of crowd data statistics from camera view**
   1. John enters log-in information and clicks log in
   2. System verifies login
   3. Web Interface displays location input/ dropdown field
@@ -23,7 +23,7 @@
   14. Web interface displays graph of plotted data with option to choose date/time values (avg count at specific time; 
   count at specific time)
 
-** Scenario 2: Successful Camera Registration **
+**Scenario 2: Successful Camera Registration**
   1. John enters log-in information and clicks log in
   2. System verifies login
   3. John chooses to add camera to his profile
