@@ -50,18 +50,18 @@ The web interface will need to be drastically improved to be both more pleasant 
 
 Here is a description of how some uses cases which will make use of the screens represented by the mockups:
 
-####View recent camera data use case
+###View recent camera data use case
 1. User enters his authentication information and signs in (*Sign In* mockup)
 2. User selects the location in which the camera he wishes to visualize is located (*Location Selection* mockup)
 3. User is presented with the cameras installed at this location and selects the one he is interested in (*Camera Selection* mockup)
 4. User is presented with the most recent data collected by the camera (*Most Recently Updated Camera Information* mockup)
 
-####View Camera History Graphs use case
+###View Camera History Graphs use case
 1. Include **View recent camera data use case**
 2. User clicks on the "View statistics and trends over past data" button
 3. User is presented with a selection of graphs showing him the data collected over time by the camera in an illustrative manner (*Camera History* mockup)
 
-####Register Camera use case
+###Register Camera use case
 1. User clicks on "Register Camera" in the top navigation bar and is presented with the camera registration form (any mockup where the top navigation bar is present)
 2. User enters the information identifying the camera and selects the location in which the camera is located (*Camera Registration* mockup)
 3. System returns the camera id and the camera passphrase which the user will have to use to send data from his camera to the system (*Camera Registration Successful* mockup)
