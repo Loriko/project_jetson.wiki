@@ -86,6 +86,24 @@ These are the goals for our technology choices, depending on roadblocks, these m
 9. Web Server <-> Web API: 
 	* HTTP Requests and Responses.
 
-## Interaction diagram illustrating how the system's architecture supports Critical Scenario 1
+## Critical Scenario #1 as an Interaction Diagram
+
+Details about Critical Scenario #1 can be found [here](https://github.com/Loriko/project_jetson/wiki/Critical-Scenarios#scenario-1-successful-access-to-camera-sighting-statistics-and-graphs).
+
+This interaction diagram shows how the system's architecture supports the implementation of critical scenario #1: Successful access to camera sighting statistics and graphs.
+
+Please note that the scenario has been cut short in the implementation diagram as the diagram stops when the camera details page is shown, where as the scenario goes up to the showing of the camera history page. We didn't bother including this last step in the interaction diagram as there are many implementation details we still need to define in order to execute this last step.
+
+Please also note that most of the alternatives were not shown on the diagram in order to reduce its complexity.
 
 ![](https://i.imgur.com/cnLU7B8.png)
+
+## Critical Scenario #2 as an Interaction Diagram
+
+Details about Critical Scenario #2 can be found [here](https://github.com/Loriko/project_jetson/wiki/Critical-Scenarios#scenario-2-successful-camera-registration).
+
+This interaction diagram shows how the system's architecture supports the implementation of critical scenario #1: Successful Camera Registration.
+
+Please note that the alternatives were not shown on the diagram in order to reduce its complexity.
+
+![](https://i.imgur.com/S99XMT5.png)
