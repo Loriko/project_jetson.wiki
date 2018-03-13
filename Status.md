@@ -22,6 +22,10 @@ We are planning for 2 sprints before the end of the second milestone.
 
 * Sprint 3: February 25th to March 2nd [Resolving component connection issues, improving and adding to basic code, updating wiki and architecture as we go, work on issues in git hub.]
 
+## Status Report (Due February 24th, 2018)
+
+Sprint 2: February 10th - February 24th
+
 ## Status Report (Due Mar 2nd, 2018)
 
 Sprint 3: February 25th - Mar 2nd
