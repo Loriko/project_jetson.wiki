@@ -103,7 +103,7 @@ DMV managers and DMV clients are both plausible actors for this test scenario.
   4. Four locations have been created each associated with active cameras (DMV Merivale, DMV Walkley, DMV Ridgemont, DMV Westgate)
   5. The DMV Walkley location has been set up with cameras in the east waiting room, the west waiting room, the entrance, the written test area.
 
-In order to see how the first scenario would be illustrated with the use of test data, please visit the [system demo page](https://github.com/Loriko/project_jetson/wiki/System-Demo#explanation-of-mockups) which contains mockups which were built around the use of the DMV test data (Scenario 1 corresponds to the View Camera History Graphs use case, so please use the corresponding Explanation of Mockups section to understand how the mockups flow better).
+In order to see how the first scenario would be illustrated with the use of test data, please visit the [system demo page](https://github.com/Loriko/project_jetson/wiki/System-Demo#view-camera-history-graphs-use-case) which contains mockups which were built around the use of the DMV test data (Scenario 1 corresponds to the View Camera History Graphs use case, so please use the corresponding Explanation of Mockups section to understand how the mockups flow better).
 
 ### Scenario 2 with Test Data: Successful Camera Registration
 
