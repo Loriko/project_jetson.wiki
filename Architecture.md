@@ -85,3 +85,7 @@ These are the goals for our technology choices, depending on roadblocks, these m
 
 9. Web Server <-> Web API: 
 	* HTTP Requests and Responses.
+
+## Interaction diagram illustrating how the system's architecture supports Critical Scenario 1
+
+![](https://i.imgur.com/cnLU7B8.png)
