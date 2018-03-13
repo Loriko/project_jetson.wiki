@@ -116,7 +116,7 @@ IT Personnel is the most likely actor for this test scenario.
   3. Customer (John Doe) is logged in
 
 
-In order to see how the second scenario would be illustrated with the use of test data, please visit the [system demo page](https://github.com/Loriko/project_jetson/wiki/System-Demo#explanation-of-mockups) which contains mockups which were built around the use of the DMV test data. Scenario 2 corresponds to the Register Camera use case, so please use the corresponding Explanation of Mockups section to understand how the mockups flow better.
+In order to see how the second scenario would be illustrated with the use of test data, please visit the [system demo page](https://github.com/Loriko/project_jetson/wiki/System-Demo#register-camera-use-case) which contains mockups which were built around the use of the DMV test data. Scenario 2 corresponds to the Register Camera use case, so please use the corresponding Explanation of Mockups section to understand how the mockups flow better.
 
 **Additional Information:**
 Not illustrated in the mockups is what the IT Personnel would do with the connection information returned by the system. This will be detailed more the next time this page is updated, but put simply, every time he wishes to send information to the system under this camera's name, he will provide the presented camera id and passphrase in the POST request made to the Web API so that the Web API knows that what camera the information it receives is related to using the camera id and whether or not this information really comes from this camera by using the provided passphrase.
