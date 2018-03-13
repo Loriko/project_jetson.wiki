@@ -20,8 +20,19 @@ We are planning for 2 sprints before the end of the second milestone.
 
 * Sprint 2: February 10th to February 24th [Basic coding of all components, setup and testing of communication between different components, preparing a rough draft for requirements in the form of user stories.]
 
-* Sprint 3: February 25th to March 9th [Resolving component connection issues, improving and adding to basic code, updating wiki and architecture as we go, work on issues in git hub.]
+* Sprint 3: February 25th to March 2nd [Resolving component connection issues, improving and adding to basic code, updating wiki and architecture as we go, work on issues in git hub.]
 
+## Status Report (Due Mar 2nd, 2018)
+
+Sprint 3: February 25th - Mar 2nd
+
+Tasks accomplished:
+- Basic implementation of the back end
+- Basic implementation of the front-end (supporting the last updated camera data use case)
+- Basic implementation of the database schema
+- Basic implementation of the camera system emulator
+- Wrote first draft of our functional requirements
+- Validated functional requirements with client
 
 ## Status Report (Due Mar 12th, 2018)
 
@@ -49,4 +60,3 @@ Tasks for next sprint.
 We got most of what we planned to get done except connect the front-end/web-server to our Web API. 
 
 Our plan of action is to decide on which issues are the most important to be finished in the next sprint and complete the tasks from last sprint.  We have also changed some roles, specifically, Francis is now the Project Manager and Sarmad is now the business analyst.
-
