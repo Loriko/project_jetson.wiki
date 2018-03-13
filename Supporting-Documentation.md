@@ -1,0 +1,8 @@
+## Purpose of Page
+On this page will be listed all the documentation that can be helpful in order to understand how the application is developed and how it communicates with external systems.
+
+## Database Documentation
+See the [DB schema page]().
+
+## Algorithms Documentation
+See the [Algorithms page](https://github.com/Loriko/project_jetson/wiki/Algorithms).
