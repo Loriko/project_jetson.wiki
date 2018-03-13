@@ -1,6 +1,9 @@
 ## Purpose of page
 This page is meant to show an updated list of risks endangering the development of the system
 
+## DEPRECATION WARNING
+This page is now deprecated. Please refer to the Repository's issue section for updated risks (Risks are issues tagged with the RISK tag).
+
 ## Risks
 |Id|Risk subject|Risk description|Status|
 |--|--|--|--|
