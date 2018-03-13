@@ -5,11 +5,15 @@ The data is persistent, constantly uploading data to the perSecondStats table an
 
 ## Example Illustrations of How Data is Added to Tables
 
+### Address Table
+|idAddress|location|
+| ---- | ---- |
+|1 | DMV Rockland  |
+
 ### Camera Table
 |idCamera|User_idUser|Address_idAddress|cameraName |
 | ---- | ---- | ---- | ---- | 
-|1 |  john123 |   DMV Rockland |TestRoomCam|
-
+|1 |  john123 |   1 |TestRoomCam|
 
 ### User Table
 |idUser|username|password|
