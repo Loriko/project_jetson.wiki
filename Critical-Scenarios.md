@@ -74,6 +74,10 @@ The generic "Customer" user is the actor for this scenario.
 ### Test Data Environment
 The tests conducted for our system are imagined from the point of view of managers and customers of the Department of Motor Vehicles Ontario chain of operation centers (meaning multiple DMV locations) using our system as an interface with the cameras installed in the DMV. In the present section (mostly by referring to our system demo section), we will show how our critical scenarios would run using this test data.
 
+The following map should help picture the area where we are pretending to have our cameras installed:
+
+![](https://i.imgur.com/UHMXQuV.png)
+
 ### Test Data Actors
 For our critical scenarios, we differentiate the generic customer actor in three different sub-actors that are differentiated not by their privileges but by their goals:
 
