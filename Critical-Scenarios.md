@@ -69,3 +69,51 @@ The generic "Customer" user is the actor for this scenario.
   * (Step 3.a.4) The location is created, the location modal creation is closed automatically and the newly created location is available for selection in the location selection dropdown. Normal sequence of steps resumes.
   * (Step 3.b.1) If an incorrect value was detected for one of the fields (such as one of the required fields being missing, or incorrect characters used for some of the fields), then the erroneous fields are highlighted and an error message is shown to the user telling him the problem with the values he entered. Execution of interactions resumes to step 3.
 
+## Application of Critical Scenarios to the Test Data
+
+### Test Data Environment
+The tests conducted for our system are imagined from the point of view of managers and customers of the Department of Motor Vehicles Ontario chain of operation centers (meaning multiple DMV locations) using our system as an interface with the cameras installed in the DMV. In the present section (mostly by referring to our system demo section), we will show how our critical scenarios would run using this test data.
+
+### Test Data Actors
+For our critical scenarios, we differentiate the generic customer actor in three different sub-actors that are differentiated not by their privileges but by their goals:
+
+**Managers:** 
+
+Represented by John, managers are responsible for making sure that there is enough staff to serve every customer that presents itself to one of the DMV centers he is managing in an acceptable amount of time. For this end, he monitors the amount of people detected in real-time by the cameras installed in the DMV centers in order to dynamically allocate staff to the counters in the DMV centers.
+
+Moreover, he uses the graphs provided by the system illustrating the overall people sighting statistics in order to detect trends in the sighting data such as peak times and make forecasts on when he should allocate more staff to the counters in the future.
+
+**Clients:**
+
+Clients are users who are not invested in the system heavily and just want to quickly assess how long they  will have to wait if they go to the DMV at a certain time. They make similar uses of the system as the managers however, as they will look at the real-time data for the waiting area cameras of different DMVs to decide which one they should go to, and will look at the camera history graphs provided by the system in order to be able to tell when is a good time and day of the week to head over to the DMV.
+
+**IT Personnel:**
+
+Setting up a smart camera that periodically sends over data to the system's back-end requires good knowledge in technologies. The DMV centers will most likely have to resort to using a small team of specialists to install a new camera and connect it to our system. These are the users that will make use of camera registering function of our system and use the connection information returned by our system to send over the data from their camera to our system.
+
+### Scenario 1 with Test Data: Successful access to camera sighting statistics and graphs
+
+**Actors:**
+DMV managers and DMV clients are both plausible actors for this test scenario.
+
+**Preconditions:**
+  1. An administrator has registered Customer (John Doe)
+  2. Customer (John Doe) has successfully created a profile
+  3. Customer (John Doe) is logged in
+  4. Four locations have been created each associated with active cameras (DMV Merivale, DMV Walkley, DMV Ridgemont, DMV Westgate)
+  5. The DMV Walkley location has been set up with cameras in the east waiting room, the west waiting room, the entrance, the written test area.
+
+In order to see how the first scenario would be illustrated with the use of test data, please visit the [system demo page](https://github.com/Loriko/project_jetson/wiki/System-Demo#explanation-of-mockups) which contains mockups which were built around the use of the DMV test data (Scenario 1 corresponds to the View Camera History Graphs use case, so please use the corresponding Explanation of Mockups section to understand how the mockups flow better).
+
+### Scenario 2 with Test Data: Successful Camera Registration
+
+**Actors:**
+IT Personnel is the most likely actor for this test scenario.
+
+**Preconditions:**
+  1. An administrator has registered Customer (John Doe)
+  2. Customer (John Doe) has successfully created a profile
+  3. Customer (John Doe) is logged in
+
+
+In order to see how the second scenario would be illustrated with the use of test data, please visit the [system demo page](https://github.com/Loriko/project_jetson/wiki/System-Demo#explanation-of-mockups) which contains mockups which were built around the use of the DMV test data. Scenario 2 corresponds to the Register Camera use case, so please use the corresponding Explanation of Mockups section to understand how the mockups flow better.
