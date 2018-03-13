@@ -24,3 +24,13 @@ The data is persistent, constantly uploading data to the perSecondStats table an
 |idStat|camera_idCamera|camera_User_idUser | date | time | num Object |
 | ---- | ---- | ---- | ---- | ---- | ---- |
 |1 | 1  |  1 | 2018-03-12| 20:50:26 | 4|
+
+### persecondstat_has_perhourstat Table
+|persecondstat_idStat|persecondstat_camera_idCamera|persecondstat_camera_User_idUser | persecondstat_idHourStat |
+| ---- | ---- | ---- | ---- |
+|1 | 1  |  1 | 1|
+
+### perhourstat Table
+|idHourStat|
+| ---- |
+|1 |
