@@ -69,6 +69,9 @@ The generic "Customer" user is the actor for this scenario.
   * (Step 3.a.4) The location is created, the location modal creation is closed automatically and the newly created location is available for selection in the location selection dropdown. Normal sequence of steps resumes.
   * (Step 3.b.1) If an incorrect value was detected for one of the fields (such as one of the required fields being missing, or incorrect characters used for some of the fields), then the erroneous fields are highlighted and an error message is shown to the user telling him the problem with the values he entered. Execution of interactions resumes to step 3.
 
+## High Level Interaction Diagram
+For interaction diagrams showing how the system's architecture is used to implement the critical scenarios, check the [architecture page](https://github.com/Loriko/project_jetson/wiki/Architecture#critical-scenario-1-as-an-interaction-diagram).
+
 ## Application of Critical Scenarios to the Test Data
 
 ### Test Data Environment
