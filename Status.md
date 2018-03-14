@@ -20,27 +20,9 @@ We are planning for 2 sprints before the end of the second milestone.
 
 * Sprint 2: February 10th to February 24th [Basic coding of all components, setup and testing of communication between different components, preparing a rough draft for requirements in the form of user stories.]
 
-* Sprint 3: February 25th to March 2nd [Resolving component connection issues, improving and adding to basic code, updating wiki and architecture as we go, work on issues in git hub.]
-
-## Status Report (Due February 24th, 2018)
-
-Sprint 2: February 10th - February 24th
-
-## Status Report (Due Mar 2nd, 2018)
-
-Sprint 3: February 25th - Mar 2nd
-
-Tasks accomplished:
-- Basic implementation of the back end
-- Basic implementation of the front-end (supporting the last updated camera data use case)
-- Basic implementation of the database schema
-- Basic implementation of the camera system emulator
-- Wrote first draft of our functional requirements
-- Validated functional requirements with client
+* Sprint 3: February 25th to March 11th [Resolving component connection issues, improving and adding to basic code, updating wiki and architecture as we go, work on issues in git hub.]
 
 ## Status Report (Due Mar 12th, 2018)
-
-Sprint 4: Mar 4th - Mar 10th
 
 Tasks accomplished:
 - Web API can now receive HTTP requests from our embedded system stub.
