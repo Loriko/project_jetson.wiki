@@ -6,3 +6,6 @@ See the [DB Schema page](https://github.com/Loriko/project_jetson/wiki/Database)
 
 ## Algorithms Documentation
 See the [Algorithms page](https://github.com/Loriko/project_jetson/wiki/Algorithms).
+
+## Web API Documentation
+See the [Web API page](https://github.com/Loriko/project_jetson/wiki/Web-API-Documentation#persist)
