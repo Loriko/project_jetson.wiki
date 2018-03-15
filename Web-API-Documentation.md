@@ -1,5 +1,3 @@
-## Web API Documentation
-
 This is just a quick draft, nothing formal !!!
 
 ## Persist:
