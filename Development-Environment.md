@@ -36,6 +36,12 @@ There are multiple components making up the system. Each of these components wil
 6. Deploying the Web API on a server:
 * Steps TBD.
 
+### Web-Server:
+1. Install ASP.NET Core 2.0 framework.
+2. Install IDE of choice (visual studio preferred, but Jetbrains Rider also usable for mac operating systems).
+3. Build the project using the the ASP.NET Core 2.0 framework.
+4. Run the built WebServer.dll
+
 ### Front-end:
 * IDE: Install WebStorm by JetBrains (v2017.3.4)
 * Browser: Install Google Chrome (same version to be used by client, view Architecture Page for version and link)
