@@ -23,6 +23,7 @@ The following mockups describe how a user would interact with the system's web i
 ![Imgur](https://i.imgur.com/KeHKEHT.png)
 ### Most Recently Updated Camera Information
 ![Imgur](https://i.imgur.com/qayptX6.png)
+
 The picture shown in this mockup is not meant to be a recently updated picture captured by the camera but a sample picture taken randomly to show for each camera what area is monitored.
 ### Camera History
 ![Imgur](https://i.imgur.com/D9GeDXi.png)
