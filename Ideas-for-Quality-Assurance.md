@@ -4,3 +4,4 @@ This page's purpose is to keep track of informal ideas we could implement to ens
 ## Ideas
 
 * Control of the number of dependencies: We will control how many dependencies exist in the software to reduce the amount of components affected at a time by some change in another component (reduce coupling).
+* Perform continuous tests for scalability non functional requirements to ensure each commit doesn't endanger this characteristic of the system. What we want to evade by implementing this is a situation where we can't tell anymore what change we made that didn't scale well, and now would need to inspect each commit in order to tell where it went wrong.
