@@ -35,6 +35,16 @@
 |020| Matches the data of number of people from a page with the http protocol to get data from the camera | Pass | CAMERA-PROTOCOL |
 |021| Matches the data of number of people from a page with the http protocol to get data from the camera, parses it into JSON then reads the data accordingly | Pass | CAMERA-FORMAT |
 
+### API Requirements Tests
+| Test Case ID | Test Description | Pass/Fail | Related Requirement ID |
+| ---| ---------------------------- | ----- | --------- |
+|022| Make a successful API call to the system | Pass | API |
+|023| Check if requests made with API response is a JSON object | Pass | API-FORMAT |
+|024| When user is requesting to access the API through the web interface their credentials they enter should be correct and checks if a successful API call is made by checking "STATUS=OK" | Pass | API-AUTHEN |
+|025| Checks if credentials entered results in a successful API call and checks "STATUS=OK" | Pass | API-UNAUTHO|
+|026| Makes a REST API call and checks that the query made successfully return a table field "numDetectedObjects" from the database | Pass | API-CURRENT |
+|027| Makes a REST API call and checks that the query made with looking by dateTime field in database, it should successfully return a table field "numDetectedObjects" from the database | Pass | API-QUERY |
+|028| Makes a REST API call and checks that the query made with looking by period in database, it should successfully return a table field "numDetectedObjects" from the database | Pass | API-AVG |
 
 
 
