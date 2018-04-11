@@ -1,10 +1,11 @@
 ## Persist:
-* Description: Called by capture system to persist PerSecondStats from a DataMessage to the database.
+* Description: Called by capture system to persist PerSecondStat objects from a DataMessage object to the database.
 * HTTP Request Type: | `POST` |
 * Local URL: http://localhost:55556/api/datareceival/persist
 * Deployed Server URL: TBD
-* Input Object Parameter: DataMessage
+* Input Object Parameter: DataMessage (Contains an array of multiple PerSecondStat objects)
 * Example Input JSON Body:
+Here is an example DataMessage transmitted every four seconds from an embedded system containing three cameras.
 ```json
 {
     "RealTimeStats": [{
