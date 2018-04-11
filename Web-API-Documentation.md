@@ -4,7 +4,10 @@
 * Local URL: http://localhost:55556/api/datareceival/persist
 * Deployed Server URL: TBD
 * Input Object Parameter: DataMessage
-* Example Input JSON Body: {"RealTimeStats":[{"UnixTime":1521080558,"CameraId":5,"NumTrackedPeople":18,"HasSavedImage":true},{"UnixTime":152108058,"CameraId":5,"NumTrackedPeople":18,"HasSavedImage":true}]}
+* Example Input JSON Body:
+```json
+{"RealTimeStats":[{"DateTime":"2000-08-30 10:23:45","CameraId":0,"NumTrackedPeople":5,"HasSavedImage":false},{"DateTime":"2000-08-30 10:23:45","CameraId":1,"NumTrackedPeople":3,"HasSavedImage":false},{"DateTime":"2000-08-30 10:23:45","CameraId":2,"NumTrackedPeople":4,"HasSavedImage":false},{"DateTime":"2000-08-30 10:23:46","CameraId":0,"NumTrackedPeople":4,"HasSavedImage":false},{"DateTime":"2000-08-30 10:23:46","CameraId":1,"NumTrackedPeople":4,"HasSavedImage":false},{"DateTime":"2000-08-30 10:23:46","CameraId":2,"NumTrackedPeople":4,"HasSavedImage":false},{"DateTime":"2000-08-30 10:23:47","CameraId":0,"NumTrackedPeople":15,"HasSavedImage":true},{"DateTime":"2000-08-30 10:23:47","CameraId":1,"NumTrackedPeople":2,"HasSavedImage":false},{"DateTime":"2000-08-30 10:23:47","CameraId":2,"NumTrackedPeople":5,"HasSavedImage":false},{"DateTime":"2000-08-30 10:23:48","CameraId":0,"NumTrackedPeople":15,"HasSavedImage":false},{"DateTime":"2000-08-30 10:23:48","CameraId":1,"NumTrackedPeople":2,"HasSavedImage":false},{"DateTime":"2000-08-30 10:23:48","CameraId":2,"NumTrackedPeople":8,"HasSavedImage":true}]}
+``` 
 * Possible Responses:
 200 with Success Message (String) in HTTP Response Body <br />
 400 with InvalidDataMessageResponseBody Json-Serialized Object in HTTP Response Body <br />
