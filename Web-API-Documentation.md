@@ -1,15 +1,16 @@
-This is just a quick draft, nothing formal !!!
-
 ## Persist:
 * Description: Called by capture system to persist PerSecondStats from a DataMessage to the database.
 * HTTP Request Type: | `POST` |
-* URL: api/datareceival
+* Local URL: http://localhost:55556/api/datareceival/persist
+* Deployed Server URL: TBD
 * Input Object Parameter: DataMessage
 * Example Input JSON Body: {"RealTimeStats":[{"UnixTime":1521080558,"CameraId":5,"NumTrackedPeople":18,"HasSavedImage":true},{"UnixTime":152108058,"CameraId":5,"NumTrackedPeople":18,"HasSavedImage":true}]}
-* Possible Responses: 
-400 with InvalidDataMessageResponseBody Json-Serialized Object <br />
-500 with FailedPersistResponseBody object (Json serialized) <br />
+* Possible Responses:
+200 with Success Message (String) in HTTP Response Body <br />
+400 with InvalidDataMessageResponseBody Json-Serialized Object in HTTP Response Body <br />
+500 with FailedPersistResponseBody Json-Serialized Object in HTTP Response Body <br />
 
+## BELOW IS OUT OF DATE
 
 ## GetPerSecondStatsFromTimeInterval:
 * Description: Called by Web Server to request all PerSecondStats within an interval of time and return them in a DataMessage.
