@@ -71,9 +71,9 @@
 }
 ``` 
 * Possible Responses:
-200 with Success Message (String) in HTTP Response Body <br />
-400 with InvalidDataMessageResponseBody Json-Serialized Object in HTTP Response Body <br />
-500 with FailedPersistResponseBody Json-Serialized Object in HTTP Response Body <br />
+1. 200 with Success Message (String) in HTTP Response Body
+2. 400 with InvalidDataMessageResponseBody Json-Serialized Object in HTTP Response Body
+3. 500 with FailedPersistResponseBody Json-Serialized Object in HTTP Response Body
 
 ## BELOW IS OUT OF DATE
 
