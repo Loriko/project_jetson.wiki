@@ -72,9 +72,15 @@ Here is an example DataMessage transmitted every four seconds from an embedded s
 }
 ``` 
 * Possible Responses:
-1. 200 with Success Message (String) in HTTP Response Body
-2. 400 with InvalidDataMessageResponseBody Json-Serialized Object in HTTP Response Body
-3. 500 with FailedPersistResponseBody Json-Serialized Object in HTTP Response Body
+1. **200** with Success Message (String) in HTTP Response Body
+2. **400** with InvalidDataMessageResponseBody Json-Serialized Object in HTTP Response Body
+3. **500** with FailedPersistResponseBody Json-Serialized Object in HTTP Response Body
+* Important Notes:
+1. The PerSecondStat object's "DateTime" attribute follows the MySQL DATETIME attribute format [ https://dev.mysql.com/doc/refman/5.7/en/datetime.html ] and is in 24 hour clock format.
+2. The PerSecondStat object's "CameraId" attribute must be greater or equal to zero.
+3. The PerSecondStat object's "NumTrackedPeople" attribute must be greater or equal to zero.
+4. Duplicate PerSecondStat objects for the same CameraId will be eliminated without warning before being persisted to the database.
+
 
 ## BELOW IS OUT OF DATE
 
