@@ -107,3 +107,37 @@ Please note that the alternatives were not shown on the diagram in order to redu
 
 ## Significant Components of System and Dependencies Between Them
 
+
+### The following code indicates the most important API call of the entire system, used to persist all statistics obtained, performed by the Camera System (Jetson TX2 or other) and received by the Web API:
+```cs
+/// <summary>
+/// API service that allows a capture system to store statistics into the database by providing a DataMessage Object.
+/// </summary>
+/// <param name="receivedMessage">DataMessage object received from a capture system. May contain PerSecondStat from multiple cameras.</param>
+/// <returns>HTTP Response (401, 400, 200 or 500) with or without response object in body.</returns>
+[HttpPost] // HTTP POST REQUEST
+[Route("DataMessage")] // "api/datareceival/datamessage"
+public IActionResult DataMessage([FromBody] DataMessage receivedMessage)
+
+// Objects involved in call contain the following attributes:
+
+// DataMessage attributes:
+/*
+	API Key provided to the capture system must be provided with every call for authorization purposes:
+		string API_Key
+	An array of PerSecondStat objects to persist:
+		PerSecondStat[] RealTimeStats
+*/
+
+// PerSecondStat attributes:
+/*
+	Date and Time Information in MySQL Format, representing the exact second represented by the statistics in this object.
+		string DateTime
+	The ID of the camera which produced these statistics for this exact second.
+		int CameraId
+	Statistic #1: Stores the number of people identified within the second.
+		int NumTrackedPeople
+	Statistic #2: Indicates if the embedded system has stored an image locally of this second. This happens when a key statistic has occured. 
+		bool HasSavedImage
+*/
+```
