@@ -12,10 +12,10 @@ The entire system will use a combination of:
 ## Definition of components
 The system is made up of the following components:
 * Image capture and processing system: This system could be any computer with at least one camera module capable of sending HTTP requests with the data obtained from the camera(s). For this specific project, the embedded system will be the Nvidia Jetson TX2 running a custom Linux Ubuntu OS, a program (with algorithms) provided by the client to capture and process footage, as well as our own program (in Python) that will send the data from the processed footage to the Web API.
-* Web Server: Will be responsible for receiving HTTP requests from a browser, calling the Web API for data, combining the data to predefined HTML Web Pages and returning those web pages to the browser (front-end client).
-* Web API: An API (based on the ASP.NET Core open-source Framework) that will be dedicated to receive and persist the data from the image processing system. The Web API will has full responsibility for database communication. This Web API will also serve the web server's data requests. 
-* Database: A simple database that the Web-API will use to persist and query its data. An open-source Relational Database Management System (RDBMS), such as MySQL should be enough for our simple database. 
-* Front-end: HTML pages with the main goal of displaying data to the end-user. This will include graphs for past statistics.
+* Web Server: Will be responsible for receiving HTTP requests from a browser, combining the data to predefined HTML Web Pages and returning those web pages to the browser (front-end client).
+* Web API: An API that will be dedicated to receive, perform calculations and persist the data from the image processing system. The Web API will also be able to provide various data to external systems through HTTP requests.
+* Database: A simple database that the Web-API and Web Server will use to persist and query its data. An open-source Relational Database Management System (RDBMS), such as MySQL should be enough for our simple database. 
+* Front-end: HTML pages using Bootstrap and Jquery, with the main goal of displaying data to the end-user. This will include graphs for past statistics.
 
 ## Key Notes
 * Note for HTTP/HTTPS (connections in deployment diagram): These must be requests/responses with only JSON within the body.
@@ -70,7 +70,7 @@ These are the goals for our technology choices, depending on roadblocks, these m
 	* OS: Deployed on cloud server (https://github.com/Loriko/project_jetson/wiki/Cloud-Server)
 
 6. Front-end (HTML Pages on Browser):
-	* Plain HTML5, CSS3 and JavaScript (No Framework Needed)
+	* HTML5, CSS3, Bootstrap and JavaScript/Jquery
 	* Graph API: Google Charts API https://developers.google.com/chart/
 	* Browser: Google Chrome v60.0.3112.78 http://www.filepuma.com/download/google_chrome_64bit_60.0.3112.78-16030/
 	* OS: Windows 10 64-Bit
@@ -82,9 +82,6 @@ These are the goals for our technology choices, depending on roadblocks, these m
 8. Web Server <-> Browser: 
 	* Requests from browser: JavaScript HTTP GET Requests for HTML pages.
 	* Responses to browser: HTTP Responses to browser.
-
-9. Web Server <-> Web API: 
-	* HTTP Requests and Responses.
 
 ## Critical Scenario #1 as an Interaction Diagram
 
@@ -107,3 +104,6 @@ This interaction diagram shows how the system's architecture supports the implem
 Please note that the alternatives were not shown on the diagram in order to reduce its complexity.
 
 ![](https://i.imgur.com/S99XMT5.png)
+
+## Significant Components of System and Dependencies Between Them
+
