@@ -142,3 +142,24 @@ public IActionResult DataMessage([FromBody] DataMessage receivedMessage)
 		bool HasSavedImage
 */
 ```
+
+### Packages of Back-end Components: Web Server and Web API
+
+#### Classes:
+Contains various classes used for a variety of reasons througout the backend software.
+
+##### Data Request Classes:
+Classes that are sent in the JSON body of HTTP Requests from External Systems to the Web API in order to acquire data. Specifies the exact attributes required when the object is sent as JSON by External Systems and is essential for the JSON deserialization into .NET classes as well.
+
+##### Data Response Classes:
+Classes that are sent in the JSON body of HTTP Responses from the Web API to External Systems in response to Data Requests. These .NET objects are serialized into JSON when the HTTP Response is sent.
+
+##### Entity Definition Classes:
+Classes that are sent in the JSON body of HTTP Requests from the Camera System to the Web API in order to persist data. Specifies the exact attributes required when the object is sent as JSON by the Capture System and is essential for the JSON deserialization into .NET classes as well.
+
+##### Error Response Classes:
+Classes representing error message objects that are sent in the JSON body of HTTP Responses when an invalid HTTP request is received from the Capture System or External Systems. These classes contain a string error message attribute and possibly other attributes.
+
+
+
+
