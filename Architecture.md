@@ -107,8 +107,9 @@ Please note that the alternatives were not shown on the diagram in order to redu
 
 ## Significant Components of System and Dependencies Between Them
 
+### Most Significant API Call(s):
 
-### The following code indicates the most important API call of the entire system, used to persist all statistics obtained, performed by the Camera System (Jetson TX2 or other) and received by the Web API:
+#### The following code indicates the most important API call of the entire system, used to persist all statistics obtained, performed by the Camera System (Jetson TX2 or other) and received by the Web API:
 ```cs
 /// <summary>
 /// API service that allows a capture system to store statistics into the database by providing a DataMessage Object.
