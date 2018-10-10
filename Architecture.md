@@ -107,6 +107,11 @@ Please note that the alternatives were not shown on the diagram in order to redu
 
 ## Significant Components of System and Dependencies Between Them
 
+The following section will assume the existance of three systems:
+1. Camera System: System which transmits real-time data to the back-end system.
+2. External System(s): External system that requests data (no web pages) from the back-end's Web API and uses it in their own system (mobile app, external web application, etc.).
+3. Back-end System: Includes the Web Server and the Web API.
+
 ### Most Significant API Call(s):
 
 #### The following code indicates the most important API call of the entire system, used to persist all statistics obtained, performed by the Camera System (Jetson TX2 or other) and received by the Web API:
@@ -160,6 +165,11 @@ Classes that are sent in the JSON body of HTTP Requests from the Camera System t
 ##### Error Response Classes:
 Classes representing error message objects that are sent in the JSON body of HTTP Responses when an invalid HTTP request is received from the Capture System or External Systems. These classes contain a string error message attribute and possibly other attributes.
 
+#### Controllers:
+Interfaces offered by the Back-end System that provide users with a variety of actions that can be called in order to request web pages or request/send data to/from the Back-end System.
 
+##### API Controllers:
+Contains controllers specific to the Web API. Data Receival controller which supports data persist requests from Camera Systems. Data Request controller which supports data requests from External Systems.
 
-
+##### Front-End Controllers:
+Contains controllers specific to the Web Server. Supports all requests to web pages (Views) accessible through the UI and transfer of data/files sent via web forms to the Web Server. 
