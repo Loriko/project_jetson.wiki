@@ -79,6 +79,8 @@ For interaction diagrams showing how the system's architecture is used to implem
 #### Preconditions
 The user is signed in and has navigated to the camera registration page where he fills in all the fields in the camera registration form
 
+#### Code Explanation
+
 ```c#
 [HttpPost]
 public async Task<IActionResult> RegisterCamera(CameraDetails cameraDetails)
@@ -108,7 +110,66 @@ public async Task<IActionResult> RegisterCamera(CameraDetails cameraDetails)
 
 Let's now dig deeper in the CameraService.getCameraStatisticsForNowById(cameraId) method.
 
+```c#
+public bool RegisterCamera(CameraDetails cameraDetails)
+{
+    if (cameraDetails.UploadedImage == null || PerformCameraImageUpload(cameraDetails))
+    {
+        return _dbQueryService.PersistExistingCameraByCameraKey(new DatabaseCamera(cameraDetails));
+    }
 
+    return false;
+}
+```
+
+0. This method takes as a parameter a view model representing the camera which is to be registered.
+1. First, if an image is to be uploaded we try to save to the server's file system the image that can be associated with a camera during camera registration. This method won't be covered in details but basically returns true or false depending on whether the upload succeeds or not (all exceptions are caught within that method).
+2. If the camera upload check succeeds, we proceed to persist the view model by storing it inside our "mysql" database. This is done by calling a method from the "_dbQueryService", which is the service **exclusively** in charge of interacting with the database. From that service we call the "PersistExistingCameraByCameraKey" method which takes care of persisting the camera. This method takes a "DatabaseCamera", which is a "DBModel", so we have to convert our "CameraDetails" view model to a DBModel. This is easily done with a constructor inside the CameraDetails view model which makes the mapping between the properties of the view model and its own properties.
+
+```c#
+public bool PersistExistingCameraByCameraKey(DatabaseCamera databaseCamera)
+{
+    using (MySqlConnection conn = GetConnection())
+    {
+        if (databaseCamera.ImagePath != null)
+        {
+            databaseCamera.ImagePath = databaseCamera.ImagePath.Replace("\\", "/");
+        }
+
+        //We use formatNullableString for non nullable strings so that
+        //we don't accidently insert an empty string and instead cause an SQL exception
+        string query = $"UPDATE {DatabaseCamera.TABLE_NAME} SET " +
+                       $"{DatabaseCamera.CAMERA_NAME_LABEL} = {formatNullableString(databaseCamera.CameraName)}," +
+                       $"{DatabaseCamera.RESOLUTION_LABEL} = {formatNullableString(databaseCamera.Resolution)}," +
+                       $"{DatabaseCamera.BRAND_LABEL} = {formatNullableString(databaseCamera.Brand)}," +
+                       $"{DatabaseCamera.MODEL_LABEL} = {formatNullableString(databaseCamera.Model)}," +
+                       $"{DatabaseCamera.MONITORED_AREA_LABEL} = {formatNullableString(databaseCamera.MonitoredArea)}," +
+                       $"{DatabaseCamera.LOCATION_ID_LABEL} = {formatNullableInt(databaseCamera.LocationId)}," +
+                       $"{DatabaseCamera.USER_ID_LABEL} = {formatNullableInt(databaseCamera.UserId)}," +
+                       // Ensure that the file path to the image contains only forward slashes, so replace all backslashes with a forward slash.
+                       $"{DatabaseCamera.IMAGE_PATH_LABEL} = {formatNullableString(databaseCamera.ImagePath)} " +
+                       $"WHERE {DatabaseCamera.CAMERA_KEY_LABEL} = '{databaseCamera.CameraKey}';";
+        
+        conn.Open();
+        MySqlCommand cmd = new MySqlCommand(query, conn);
+
+        int success = cmd.ExecuteNonQuery();
+        if (success != 0)
+        {
+            return true;
+        }
+    }
+    return false;
+}
+```
+
+0. This method takes a DatabaseCamera, which is a database model representing 1 to 1 the attributes of our camera table in the database.
+1. We get a new MySql database connection.
+2. We create the query to persist the camera. This is done by using the c# syntax for strings which lets us fill in certain parts of a string by preceding the string with the "$" sign and identifying where we want to insert dynamic data with curly braces and putting the data we want to insert within these curly braces. Here we hardcode the static parts of the query (syntax mostly) and we insert the data specific to our camera model inside our query using this string syntax. Also interesting to note is that we don't hardcode the name of the table and its attributes inside the query and instead we have static constants inside the database model which has a constantly updated values for the table and attribute names.
+2. We open the database connection we just got and use it to execute our query.
+3. We use the return value from the query execution call to inform us of whether or not the query succeeded and return that value.
+
+An important thing to note here is that we do not create a new camera. There are basically "unclaimed" cameras in the database which have no actual information linked to them save for a "Camera Key". A user who wants to register a camera will first have to get a "Camera Key" from the admin and he will then be able to register a camera if the camera didn't exist, where as he will actually be modifying an almost empty row from the camera database table and filling in the empty information, and linking his own "UserId" to the camera thus claiming the camera.
 
 ## Application of Critical Scenarios to the Test Data
 
