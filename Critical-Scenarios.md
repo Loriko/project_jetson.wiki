@@ -108,7 +108,7 @@ public async Task<IActionResult> RegisterCamera(CameraDetails cameraDetails)
 3. We call another method of the same service in order to query the database for all the existing cameras available to the user. This service method takes care of querying the database (which returns its results inside a "DBModel") and extracting the information it needs from that "DBModel" and putting inside a view model.
 4. We navigate our user to the camera management page. We call the "View" method with our view model "availableCameras" as a parameter. This call looks up a view (.cshtml file containing html markup structuring our web page) with the name "ManageCameras.cshtml" (if no parameter is specified when calling "View", a view with the same name as the controller method is looked up) and fills in the "slots" requiring dynamic data from our view model with data from the view model.
 
-Let's now dig deeper in the CameraService.getCameraStatisticsForNowById(cameraId) method.
+Let's now dig deeper in the CameraService.getCameraStatisticsForNowById(cameraId) method call.
 
 ```c#
 public bool RegisterCamera(CameraDetails cameraDetails)
@@ -125,6 +125,8 @@ public bool RegisterCamera(CameraDetails cameraDetails)
 0. This method takes as a parameter a view model representing the camera which is to be registered.
 1. First, if an image is to be uploaded we try to save to the server's file system the image that can be associated with a camera during camera registration. This method won't be covered in details but basically returns true or false depending on whether the upload succeeds or not (all exceptions are caught within that method).
 2. If the camera upload check succeeds, we proceed to persist the view model by storing it inside our "mysql" database. This is done by calling a method from the "_dbQueryService", which is the service **exclusively** in charge of interacting with the database. From that service we call the "PersistExistingCameraByCameraKey" method which takes care of persisting the camera. This method takes a "DatabaseCamera", which is a "DBModel", so we have to convert our "CameraDetails" view model to a DBModel. This is easily done with a constructor inside the CameraDetails view model which makes the mapping between the properties of the view model and its own properties.
+
+Let's now dig deeper in the _dbQueryService.PersistExistingCameraByCameraKey(new DatabaseCamera(cameraDetails)) method call.
 
 ```c#
 public bool PersistExistingCameraByCameraKey(DatabaseCamera databaseCamera)
