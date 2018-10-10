@@ -110,7 +110,7 @@ Please note that the alternatives were not shown on the diagram in order to redu
 The following section will assume the existance of three systems:
 1. Camera System: System which transmits real-time data to the back-end system.
 2. External System(s): External system that requests data (no web pages) from the back-end's Web API and uses it in their own system (mobile app, external web application, etc.).
-3. Back-end System: Includes the Web Server and the Web API.
+3. Back-end System: Includes the Web Server, the Web API and the database.
 
 ### Most Significant API Call(s):
 
@@ -163,39 +163,50 @@ public IActionResult DataMessage([FromBody] DataMessage receivedMessage)
 #### Classes:
 Contains various classes used for a variety of reasons througout the backend software.
 
-##### Data Request Classes:
+#### Data Request Classes:
 Classes that are sent in the JSON body of HTTP Requests from External Systems to the Web API in order to acquire data. Specifies the exact attributes required when the object is sent as JSON by External Systems and is essential for the JSON deserialization into .NET classes as well.
 
-##### Data Response Classes:
+#### Data Response Classes:
 Classes that are sent in the JSON body of HTTP Responses from the Web API to External Systems in response to Data Requests. These .NET objects are serialized into JSON when the HTTP Response is sent.
 
-##### Entity Definition Classes:
+#### Entity Definition Classes:
 Classes that are sent in the JSON body of HTTP Requests from the Camera System to the Web API in order to persist data. Specifies the exact attributes required when the object is sent as JSON by the Capture System and is essential for the JSON deserialization into .NET classes as well.
 
-##### Error Response Classes:
+#### Error Response Classes:
 Classes representing error message objects that are sent in the JSON body of HTTP Responses when an invalid HTTP request is received from the Capture System or External Systems. These classes contain a string error message attribute and possibly other attributes.
 
 #### Controllers:
 Interfaces offered by the Back-end System that provide users with a variety of actions that can be called in order to request web pages or request/send data to/from the Back-end System.
 
-##### API Controllers:
+#### API Controllers:
 Contains controllers specific to the Web API. Data Receival controller which supports data persist requests from Camera Systems. Data Request controller which supports data requests from External Systems.
 
-##### Front-End Controllers:
+#### Front-End Controllers:
 Contains controllers specific to the Web Server. Supports all requests to web pages (Views) accessible through the UI and transfer of data/files sent via web forms to the Web Server. 
 
 #### Models:
+Contains classes representing models for the components of the Back-end system.
 
-##### API Models:
+#### API Models:
+Models used strictly by the Web API (i.e. API Key model).
 
-##### DB Models:
+#### DB Models:
+Models used by the Web API and Web Server when calling the Database Query Service. These models replicate (columns become attributes) the MySQL entities (tables) as .NET objects. These models also contain read-only string attributes for the MySQL column names and the table names. Any modification to the MySQL entity in the database schema must be performed to the corresponding DB Model.
 
-##### View Models:
+#### View Models:
+Models used strictly by the Web Server. Supports inserting data into web pages (Views) before being displayed to the web client. Used by the services dedicated to the Web Server.
 
 #### Services:
+Contains all services used by the Web API and Web Server. Services are dedicated for use by either the Web API or the Web Server, with the exception of the Database Query Service (and Helper Services). The Database Query Service is dedicated for database communication and is called by both the Web API services and Web Server services.
+
+#### Helper Services:
+Contains static classes used by the Web API, Web Server or both. The purpose of having these helper classes is to reduce code duplication, improve reusability and reduce complexity of the logic in controllers and other services. 
 
 #### View Components:
+Called by Views for the instantiation and displaying of reusable components from the Components package. 
 
 #### Views:
+Template web pages which can have dynamic data inserted into them before being displayed. These Views are the UI of the system. 
 
-###### Components:
+#### Components:
+Reusable UI components that are used by multiple Views.
