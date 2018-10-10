@@ -72,6 +72,44 @@ The generic "Customer" user is the actor for this scenario.
 ## High Level Interaction Diagram
 For interaction diagrams showing how the system's architecture is used to implement the critical scenarios, check the [architecture page](https://github.com/Loriko/project_jetson/wiki/Architecture#critical-scenario-1-as-an-interaction-diagram).
 
+## Critical Scenarios Illustrated with Code Samples
+
+### Scenario 2: Successful Camera Registration 
+
+#### Preconditions
+The user is signed in and has navigated to the camera registration page where he fills in all the fields in the camera registration form
+
+```c#
+[HttpPost]
+public async Task<IActionResult> RegisterCamera(CameraDetails cameraDetails)
+{
+    int? currentUserId = HttpContext.Session.GetInt32("currentUserId");
+
+    if (currentUserId != null)
+    {
+        cameraDetails.UserId = currentUserId.Value;
+        CameraService.RegisterCamera(cameraDetails);
+
+    }
+    else
+    {
+        return RedirectToAction("SignIn", "Home");
+    }
+    CameraInformationList availableCameras = CameraService.GetAllCamerasOwnedByUser(currentUserId.Value);
+    return View("ManageCameras", availableCameras);
+}
+```
+
+0. This controller method is called when a POST request is made to the path "Camera/RegisterCamera" with the post request's body containing the all the fields inside the "CameraDetails" view model under JSON format. This is done when the user clicks submit on the camera registration page after having filled in all the fields.
+1. We check if the user is signed in, if not then he is redirected to the "Sign In" page
+2. We call what we call a "service" in order to take care of the validation of the form information and if the validation is successful then persisting the information (we will dig deeper into this method). The required services are injected into the controller at the startup of the app.
+3. We call another method of the same service in order to query the database for all the existing cameras available to the user. This service method takes care of querying the database (which returns its results inside a "DBModel") and extracting the information it needs from that "DBModel" and putting inside a view model.
+4. We navigate our user to the camera management page. We call the "View" method with our view model "availableCameras" as a parameter. This call looks up a view (.cshtml file containing html markup structuring our web page) with the name "ManageCameras.cshtml" (if no parameter is specified when calling "View", a view with the same name as the controller method is looked up) and fills in the "slots" requiring dynamic data from our view model with data from the view model.
+
+Let's now dig deeper in the CameraService.getCameraStatisticsForNowById(cameraId) method.
+
+
+
 ## Application of Critical Scenarios to the Test Data
 
 ### Test Data Environment
