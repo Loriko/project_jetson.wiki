@@ -151,10 +151,14 @@ public IActionResult DataMessage([FromBody] DataMessage receivedMessage)
 ### Packages of Back-end Components: Web Server and Web API
 
 #### Source Folder Structure: Part 1
-![Source Folder Structure Part 1](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/source-folder-part-1.png =1920x1080)      
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/source-folder-part-1.png" width="1080"/>
+</p>
 
 #### Source Folder Structure: Part 2
-![Source Folder Structure Part 2](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/source-folder-part-2.png =1920x1080)      
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/source-folder-part-2.png" width="1080"/>
+</p>
 
 #### Classes:
 Contains various classes used for a variety of reasons througout the backend software.
