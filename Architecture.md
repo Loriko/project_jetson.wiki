@@ -183,3 +183,19 @@ Contains controllers specific to the Web API. Data Receival controller which sup
 
 ##### Front-End Controllers:
 Contains controllers specific to the Web Server. Supports all requests to web pages (Views) accessible through the UI and transfer of data/files sent via web forms to the Web Server. 
+
+#### Models:
+
+##### API Models:
+
+##### DB Models:
+
+##### View Models:
+
+#### Services:
+
+#### View Components:
+
+#### Views:
+
+###### Components:
