@@ -93,17 +93,17 @@ Please note that the scenario has been cut short in the implementation diagram a
 
 Please also note that most of the alternatives were not shown on the diagram in order to reduce its complexity.
 
-![](https://i.imgur.com/cnLU7B8.png)
+![](https://github.com/Loriko/project_jetson/blob/master/documentation/diagrams/png/FinalInteractionDiagram-Page-1.png?raw=true)
 
 ## Critical Scenario #2 as an Interaction Diagram
 
 Details about Critical Scenario #2 can be found [here](https://github.com/Loriko/project_jetson/wiki/Critical-Scenarios#scenario-2-successful-camera-registration).
 
-This interaction diagram shows how the system's architecture supports the implementation of critical scenario #1: Successful Camera Registration.
+This interaction diagram shows how the system's architecture supports the implementation of critical scenario #2: Successful Camera Registration.
 
 Please note that the alternatives were not shown on the diagram in order to reduce its complexity.
 
-![](https://i.imgur.com/S99XMT5.png)
+![](https://github.com/Loriko/project_jetson/blob/master/documentation/diagrams/png/FinalInteractionDiagram-Page-2.png?raw=true)
 
 ## Significant Components of System and Dependencies Between Them
 
