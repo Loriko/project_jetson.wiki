@@ -210,3 +210,34 @@ Template web pages which can have dynamic data inserted into them before being d
 
 #### Components:
 Reusable UI components that are used by multiple Views.
+
+## Error Handling
+The philosophy behind our use of exceptions is that if our software was perfect, that we validated every single piece of data our users presented to us and that we fixed every single bug present in our software, then no exception should ever be thrown. 
+
+Exceptions should mean something and thus should always be logged at error level when caught. That was a developer can look at the logs and figure out where the bugs in the software lie and go on to fix them. Every single exception that occurs in our system indicate that a bug occurred. 
+
+Particularly, we want to avoid cases where we have “accepted/expected exceptions” where some exceptions always happen when the user does a certain thing but we have come to accept them as inconsequential exceptions that do not indicate that any problem has really occurred. If something is not really a problem then no exception should be thrown.
+
+Moreover, right now our main error handling strategy is to log every exception in our logs with the "Error" log level. We detail how this is done by using one of our critical scenarios in our [critical scenario page](https://github.com/Loriko/project_jetson/wiki/Critical-Scenarios#scenario-2-successful-camera-registration-1).
+
+We also have a mechanism in place to log to the "fatal" level every unhandled exception which makes isn't caught by anything and would crash the app. Here is the code that performs this:
+
+```c#
+[STAThread]
+public static void Main(string[] args)
+{
+    AppDomain currentDomain = AppDomain.CurrentDomain;
+    // Handler for unhandled exceptions.
+    currentDomain.UnhandledException += GlobalUnhandledExceptionHandler;
+    BuildWebHost(args).Run();
+}
+
+private static void GlobalUnhandledExceptionHandler(object sender, UnhandledExceptionEventArgs e)
+{
+    Exception ex = (Exception)e.ExceptionObject;
+    Logger log = LogManager.GetLogger("UnhandledExceptionHandler");
+    log.Fatal(ex);
+}
+```
+
+The way this code works is quite straightforward, we add an event listener for the UnhandledException event and inside this event listener we log the exception with the fatal log level.
