@@ -241,3 +241,6 @@ private static void GlobalUnhandledExceptionHandler(object sender, UnhandledExce
 ```
 
 The way this code works is quite straightforward, we add an event listener for the UnhandledException event and inside this event listener we log the exception with the fatal log level.
+
+## Persistence
+Persistence is done by saving sql representation's of our application's objects inside a mysql database. The process through which these objects end up getting saved inside the database is detailed quite well in our [critical scenario page](https://github.com/Loriko/project_jetson/wiki/Critical-Scenarios#scenario-2-successful-camera-registration-1). The use of the DatabaseQueryService to interface with the database is universal all through-out the app.
