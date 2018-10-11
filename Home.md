@@ -26,4 +26,3 @@ that would analyze the images. For now, all we want to extract from the pictures
 * Lead Developer for Web Server: Kevin
 * Lead Developer for Front-End: Umar [Note: Front-End means the HTML pages that are returned by the WebServer, without the data to be inserted by the WebServer]
 * Lead Developer for Database: Sarmad
-* Lead Developer for Machine Learning/Training (If required): TBD 
