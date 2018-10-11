@@ -87,16 +87,17 @@ public async Task<IActionResult> RegisterCamera(CameraDetails cameraDetails)
 {
     int? currentUserId = HttpContext.Session.GetInt32("currentUserId");
 
-    if (currentUserId != null)
-    {
-        cameraDetails.UserId = currentUserId.Value;
-        CameraService.RegisterCamera(cameraDetails);
-
-    }
-    else
+    if (currentUserId == null)
     {
         return RedirectToAction("SignIn", "Home");
     }
+    
+    cameraDetails.UserId = currentUserId.Value;
+    if (!CameraService.RegisterCamera(cameraDetails))
+    {
+        return View("Error");
+    }
+    
     CameraInformationList availableCameras = CameraService.GetAllCamerasOwnedByUser(currentUserId.Value);
     return View("ManageCameras", availableCameras);
 }
@@ -105,17 +106,25 @@ public async Task<IActionResult> RegisterCamera(CameraDetails cameraDetails)
 0. This controller method is called when a POST request is made to the path "Camera/RegisterCamera" with the post request's body containing the all the fields inside the "CameraDetails" view model under JSON format. This is done when the user clicks submit on the camera registration page after having filled in all the fields.
 1. We check if the user is signed in, if not then he is redirected to the "Sign In" page
 2. We call what we call a "service" in order to take care of the validation of the form information and if the validation is successful then persisting the information (we will dig deeper into this method). The required services are injected into the controller at the startup of the app.
-3. We call another method of the same service in order to query the database for all the existing cameras available to the user. This service method takes care of querying the database (which returns its results inside a "DBModel") and extracting the information it needs from that "DBModel" and putting inside a view model.
-4. We navigate our user to the camera management page. We call the "View" method with our view model "availableCameras" as a parameter. This call looks up a view (.cshtml file containing html markup structuring our web page) with the name "ManageCameras.cshtml" (if no parameter is specified when calling "View", a view with the same name as the controller method is looked up) and fills in the "slots" requiring dynamic data from our view model with data from the view model.
+3. If the "CameraService.RegisterCamera(cameraDetails)" returned false, then it means something went wrong with the camera registration. Therefore we forward our user to the error page to let him now something went wrong. Right now the error page used is our generic error page, this might change in the future depending on the client's priorities. 
+4. We call another method of the same service in order to query the database for all the existing cameras available to the user. This service method takes care of querying the database (which returns its results inside a "DBModel") and extracting the information it needs from that "DBModel" and putting inside a view model.
+5. We navigate our user to the camera management page. We call the "View" method with our view model "availableCameras" as a parameter. This call looks up a view (.cshtml file containing html markup structuring our web page) with the name "ManageCameras.cshtml" (if no parameter is specified when calling "View", a view with the same name as the controller method is looked up) and fills in the "slots" requiring dynamic data from our view model with data from the view model.
 
 Let's now dig deeper in the CameraService.getCameraStatisticsForNowById(cameraId) method call.
 
 ```c#
 public bool RegisterCamera(CameraDetails cameraDetails)
 {
-    if (cameraDetails.UploadedImage == null || PerformCameraImageUpload(cameraDetails))
+    try
     {
-        return _dbQueryService.PersistExistingCameraByCameraKey(new DatabaseCamera(cameraDetails));
+        if (cameraDetails.UploadedImage == null || PerformCameraImageUpload(cameraDetails))
+        {
+            return _dbQueryService.PersistExistingCameraByCameraKey(new DatabaseCamera(cameraDetails));
+        }
+    }
+    catch (Exception e)
+    {
+        logger.Error(e, "Unhandled exception occured while trying to register camera");
     }
 
     return false;
@@ -123,8 +132,9 @@ public bool RegisterCamera(CameraDetails cameraDetails)
 ```
 
 0. This method takes as a parameter a view model representing the camera which is to be registered.
-1. First, if an image is to be uploaded we try to save to the server's file system the image that can be associated with a camera during camera registration. This method won't be covered in details but basically returns true or false depending on whether the upload succeeds or not (all exceptions are caught within that method).
+1. First, if an image is to be uploaded we try to save to the server's file system the image that can be associated with a camera during camera registration. This method will do some validation on the image like checking if it's under 5 MB. This method won't be covered in details but basically returns true or false depending on whether the upload succeeds or not.
 2. If the camera upload check succeeds, we proceed to persist the view model by storing it inside our "mysql" database. This is done by calling a method from the "_dbQueryService", which is the service **exclusively** in charge of interacting with the database. From that service we call the "PersistExistingCameraByCameraKey" method which takes care of persisting the camera. This method takes a "DatabaseCamera", which is a "DBModel", so we have to convert our "CameraDetails" view model to a DBModel. This is easily done with a constructor inside the CameraDetails view model which makes the mapping between the properties of the view model and its own properties.
+3. If an exception is thrown while the image is being saved or the camera is being persisted, the exception is caught and logged. The method then returns false so that the controller method can know that something went wrong and return the error page.
 
 Let's now dig deeper in the _dbQueryService.PersistExistingCameraByCameraKey(new DatabaseCamera(cameraDetails)) method call.
 
