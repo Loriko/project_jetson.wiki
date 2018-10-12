@@ -1,8 +1,11 @@
 ## Purpose of Page
 This page's purpose is to document any complex algorithm used by the system.
 
-## Client's Image Recognition Algorithm
-Upon acceptation of the acceptation of the project, it was agreed with the client that an image recognition algorithm he was working on with his graduate students would be handed down to us. This algorithm will be integrated in the embedded camera system that we are building and used to process the video footage from the camera.
+## Client's Image Recognition Program
+Upon acceptation of the acceptation of the project, it was agreed with the client that an image recognition algorithm he was working on with his graduate students would be handed down to us. This algorithm will be integrated in the embedded camera system that we are building and used to process the video footage from the camera. 
+
+
+It is encapsulated inside a program inside which we are adding hooks to make the image recognition algorithm report what it sees to our web server application
 
 While this algorithm is a black box and we do not know its inner functions, we know the following about the algorithm:
 
