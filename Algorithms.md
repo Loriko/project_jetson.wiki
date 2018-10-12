@@ -25,7 +25,7 @@ While this algorithm is a black box and we do not know its inner functions, we k
 Here is what an "Inference Resource" looks like:
 
 ```
-Class InferenceResource{
+Class InferenceResource {
     //For each area where it identifies a person, gives a confidence rating for how likely it is to be a person
     map detectionScores;
     //Says what he identifies in the frame. Since it is only trained to identify persons every element gives 'person'
@@ -44,4 +44,30 @@ The algorithm's model was trained to be especially good at identifying persons i
 ### Integration of Algorithm
 We have write access to the source code of the algorithm and integrate our "jetson_stats_sender" python package inside the program's source code.
 
-While we don't have the algorithm, we assume that it writes to a socket in order to pass the arrays of bounded boxes to the embedded system program. This lets us develop the part of the embedded system that communicates with the back-end without worrying about the algorithm while we don't have it at our disposal.
+This role of this package is to hide the details regarding how we send stats to the Web Server and lessen our footprint in the image recognition algorithm's code since it is mostly a black box for us and we do not want to modify things we don't completely understand.
+
+The first thing we do with this package is initialize it. We use the program’s config file to store parameters required for the image recognition program to interface with our application. These parameters are:
+1. Camera Key: Identifies the camera under which we are sending stats
+2. Api Key: Identifies the camera program as belonging to an valid user
+3. Destination Address: Ip Address or Domain Name locating where the Web Server is located and what port it is listening on
+
+```python
+if 'stats_sender_params' in config:
+            ssp = config.get('stats_sender_params')
+            if 'api_key' in ssp and 'camera_key' in ssp and 'destination_address' in ssp:
+                initialize_stats_sender(ssp['api_key'], ssp['camera_key'], ssp['destination_address'])
+```
+
+As can be seen here, we called the initialization function of the package with the parameters stored in image recognition program's config file so that we don't need to repeat using these parameters everywhere in the app.
+
+
+The only other change we make to the program's source code is to add a hook to the "send_per_second_stats" function of our package so that the image recognition program reports what it sees to our Web Server. This call is done using the "Inference Resource" object detailed above and is done right after inference is performed.
+
+```python
+send_per_second_stats([jetson_stats_sender.PerSecondStats(stat_time=datetime.datetime.now(), num_tracked_people=inference_resource['num_detections'], has_saved_image=0), ])
+```
+
+As can be seen here, we simply pass in the number of detections that were made on a frame and associate the frame with a timestamp to our package. The package then takes care of sending this statistic to our Web Server.
+
+
+More details regarding the "jetson_stats_sender" package can be seen inside its dedicated page in our wiki.
