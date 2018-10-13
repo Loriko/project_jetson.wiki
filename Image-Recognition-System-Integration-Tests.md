@@ -64,4 +64,13 @@ test #1 logs_match_between_stats_sender_and_receiver: OK
 test #2 last_updated_received_on_timestamp_updated: OK
 test #3 last_amount_spotted_count_updated: OK
 test #4 activity_in_last_30_minutes_graph_updated: OK
+test #5 past_year_graph_updated: OK
+test #6 past_month_graph_updated: OK
+test #7 past_week_graph_updated: OK
+test #8 past_day_graph_updated: OK
+test #9 reachable_trigger_conditions_alerts_triggered: OK
+test #10 not_reachable_trigger_conditions_alerts_not_triggered: OK
+test #11 disabled_alerts_not_triggered: OK
+test #12 triggering_stat_in_alert_email_match_sent_stat: OK
+test #13 triggering_stat_in_notification_match_sent_stat: OK
 ```
