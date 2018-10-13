@@ -14,6 +14,16 @@ To create the logs on the "jetson_stats_sender" package, we used the default Pyt
 These tests are all manually and thus time consuming. Therefore they should only be run before a release to ensure that all the components were integrated properly and identify and fix any potential defects in the integration.
 
 ## Preconditions
+The following conditions should be met before starting the integration tests sequence:
+1. The web server should be up and running.
+2. The image recognition system should hold a reference to the location where the web server is running and be able to reach it through the network from its location
+3. The image recognition system should hold a reference to its own "camera key" and hold it inside the correct section of its config file. This camera key should be a valid one.
+4. The web server's database should have an entry inside its "camera" table for the "camera key" held by the image recognition system.
+5. The image recognition system should hold a reference to an "api key" and hold it inside the correct section of its config file. This api key should be a valid one.
+6. The web server's database should have an entry inside its "api_key" table for the "api key" held by the image recognition system.
+7. An MP4 which presents a video of various people walking in front of a camera should be present inside the image recognition system and a reference to this file should be held inside the correct section of the image recognition system's config file.
+8. The person going the testing process should have the credentials to an account with which the view access to the test camera has been shared.
+
 
 ## Test Scenarios
 The idea behind the tests is to boot the image recognition system with one of its three input types and go through a review of the web server to ensure that all of the stats sent by the Image Recognition System have been received.
