@@ -19,6 +19,7 @@ From the development environment (i.e. your computer) or anywhere that has the p
 Copy the published folder to another location
 
 > cp -r <project_dir>/Backend/BackEndServer/bin/Debug/netcoreapp2.0/publish/ /home/az-user/publish/  
+
 Change the database credentials and email password to the correct values.  
 > sudo vi /home/az-user/publish/appsettings.Release.json  
 
