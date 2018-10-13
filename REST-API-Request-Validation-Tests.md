@@ -10,3 +10,10 @@ These tests are built using the Postman format for representing Http requests. P
 
 ## Testing Frequency
 These tests should be run before every release and after every change vaguely related to the REST API.
+
+## Preconditions
+The system should be up and running before and while running the tests and should be available through the network from where the Http Requests are to be sent from.
+
+## Test Scenarios
+
+## Test Run Report
