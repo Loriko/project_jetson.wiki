@@ -7,6 +7,9 @@ These tests ensure that our REST API possesses these two attributes. There is on
 These tests were built using our own custom Python API Performance and Scalability test library. It can be found in the repository under the `Testing/API Performance Test` directory.
 The tests we are performance are wrapped inside Python unit tests so that we can run them as well would run unit tests and obtain a nice error report at the end. We also use the "pyunitreport" python package to obtain a better looking report at the end since the default Python one leaves to be desired.
 
+## Testing Frequency
+These tests should be run before every release and after every change vaguely related to the REST API.
+
 ## Prerequisites
 For these tests to run correctly, the following is required:
 1. The Web Server must be up and running.
@@ -16,9 +19,6 @@ For these tests to run correctly, the following is required:
 5. The Test Library's config file must contain an API Key it can use to send stats.
 6. The Test Library's config file must contain at least 25 valid Camera Keys it can use to send stats under.
 7. The Web Server must be "networkly" reachable from where the Test Library is set up.
-
-## Testing Frequency
-These tests should be run before every release and after every change vaguely related to the REST API.
 
 ## Tests Conducted
 The basic idea behind these tests is to generate artificial traffic at a certain frequency on the endpoint using random based camera emulators, and ensure the correct response is produced by the web server for each stat. We keep track of how many stats were sent and how many were correctly answered by the web server to establish an error rate for each emulated camera. The test passes or fails depending on whether any camera used for the test has an error rate higher than the permitted threshold.
