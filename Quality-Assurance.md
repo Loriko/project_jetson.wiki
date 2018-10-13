@@ -31,4 +31,9 @@ The Maintainability requirements are covered with our **Web Server Unit Tests** 
 
 The Alpha version was released on October 13 2018. It marks the point in our system where all the major functionalities are complete and that we have a **fully-integrated system** no longer dependant on stubbing the Image Recognition Systems that feed stats to the system.
 
-The requirements that this release does not meet are documented here: http://google.com
+The requirements that this release does not meet are documented here: http://google.com.
+The main features that it lacks are:
+1. The functionality to let a user share view access to a camera he registered with another user
+2. 
+
+### Release Alpha (ver 0.8-beta)
