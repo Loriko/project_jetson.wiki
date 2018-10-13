@@ -1,12 +1,15 @@
 ## Quality Assurance Strategy
 Our quality assurance process must ensure that both our functional and non functional requirements are met.
 
-The functional requirements of our project can be found here: https://github.com/Loriko/project_jetson/wiki/Project-Requirements#functional-requirements
+### Functional Requirements Strategy
+
+The functional requirements of our project can be found on our [Requirements Page](https://github.com/Loriko/project_jetson/wiki/Project-Requirements#functional-requirements).
 
 These requirements are covered with our **User Acceptance Tests** and our **Image Recognition System Integration Tests**.
 
-The non-functional requirements of our project can be found here:
-https://github.com/Loriko/project_jetson/wiki/Project-Requirements#non-functional-requirements
+### Non-Functional Requirements Strategy
+
+The non-functional requirements of our project can be found on our [Requirements Page](https://github.com/Loriko/project_jetson/wiki/Project-Requirements#functional-requirements).
 
 They are divided within 4 groups:
 * Usability requirements
@@ -21,3 +24,11 @@ The Usability requirements are covered with our **User Acceptance Tests**.
 The Security requirements are covered with our **User Acceptance Tests**.
 
 The Maintainability requirements are covered with our **Web Server Unit Tests** and our **REST API Request Validation Tests**.
+
+## Formal Releases
+
+### Release Alpha (ver 0.5-alpha)
+
+The Alpha version was released on October 13 2018. It marks the point in our system where all the major functionalities are complete and that we have a **fully-integrated system** no longer dependant on stubbing the Image Recognition Systems that feed stats to the system.
+
+The requirements that this release does not meet are documented here: http://google.com
