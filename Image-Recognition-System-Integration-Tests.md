@@ -50,3 +50,18 @@ By looking through the logs of the image recognition system, we can identify wha
 11. The alert that was disabled prior to the test starting should not have been triggered under any circumstance.
 12. The triggering stat details of the alert triggered notification email (that was sent if test #9 succeeded) should match the details of the associated stat in the "jetson_stats_sender" logs.
 13. The triggering stat details listed on the "Notification Details" page of the notification (that was created if test #9 succeeded) match the details of the associated stat in the "jetson_stats_sender" logs.
+
+## Test Run Report
+This test run report was manually prepared in a console-like format so that it matches the look of our other test run reports.
+
+```
+Test Parameters:
+image_recognition_system_input_type = "MP4 file"
+image_recognition_system_input_value = "waiting_room_2018_09_09_footage.mp4"
+
+Test Results:
+test #1 logs_match_between_stats_sender_and_receiver: OK
+test #2 last_updated_received_on_timestamp_updated: OK
+test #3 last_amount_spotted_count_updated: OK
+test #4 activity_in_last_30_minutes_graph_updated: OK
+```
