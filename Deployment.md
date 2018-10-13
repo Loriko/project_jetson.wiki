@@ -1,0 +1,75 @@
+## Deployment diagram
+![Deployment Diagram](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/deploymentDiagram.jpg)
+
+## Key Notes
+* Note for HTTP/HTTPS (connections in deployment diagram): These must be requests/responses with only JSON within the body.
+* The Web Server allows future expansion (scalability, interoperability) of the system to any front-end software capable of performing HTTP/HTTPS Requests (i.e. mobile application, desktop application, etc.).
+* The Web API allows future expansion (scalability, interoperability) of the system to any custom (not the Jetson TX2) image capture and processing system that supports HTTP/HTTPS and is capable of running the data transmittal application developed by us or this could even be a custom data transmittal application as well.
+
+## Definition of components
+The system is made up of the following components:
+* Image capture and processing system: This system could be any computer with at least one camera module capable of sending HTTP requests with the data obtained from the camera(s). For this specific project, the embedded system will be the Nvidia Jetson TX2 running a custom Linux Ubuntu OS, a program (with algorithms) provided by the client to capture and process footage, as well as our own program (in Python) that will send the data from the processed footage to the Web API.
+* Web Server: Will be responsible for receiving HTTP requests from a browser, combining the data to predefined HTML Web Pages and returning those web pages to the browser (front-end client).
+* Web API: An API that will be dedicated to receive, perform calculations and persist the data from the image processing system. The Web API will also be able to provide various data to external systems through HTTP requests.
+* Database: A simple database that the Web-API and Web Server will use to persist and query its data. An open-source Relational Database Management System (RDBMS), such as MySQL should be enough for our simple database. 
+* Front-end: HTML pages using Bootstrap and Jquery, with the main goal of displaying data to the end-user. This will include graphs for past statistics.
+
+## Technologies
+These are the goals for our technology choices, depending on roadblocks, these may change.
+
+0. Host PC for Setting Up and Training Embedded System
+	* OS: Ubuntu 16.04 (Nvidia Jetson Setup Requirement)
+	* TensorFlow for Ubuntu (training model creation) https://www.tensorflow.org/install/install_linux 
+
+1. Embedded System
+	
+	Prototype:
+	* OS: Windows 10
+	* Programming Language: Python v2.7.5
+	* OpenCV for Python on Windows : http://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_setup/py_setup_in_windows/py_setup_in_windows.html
+	* TensorFlow Python API r1.5 : https://www.tensorflow.org/api_docs/python/
+	
+	Intended Device:
+	* OS: Linux For Tegra v28.1 (Custom Ubuntu)
+	* SDK: Nvidia Jetpack v3.1
+	
+	* Programming Language: Python v3.6.4 
+	* Libraries: 
+		* OpenCV Unix v3.4.0 (with all prerequisite packages) 
+			* https://docs.opencv.org/2.4/doc/tutorials/introduction/linux_install/linux_install.html
+			* https://sourceforge.net/projects/opencvlibrary/
+		* TensorRT v2.1 (included in Jetpack SDK)
+			* https://devblogs.nvidia.com/tensorrt-3-faster-tensorflow-inference/
+			* Python API, Allows importing TensorFlow models
+	* Hardware: Nvidia Jetson TX2
+
+2. Embedded System <-> Web API: HTTP Requests/Responses https://stackoverflow.com/questions/17301938/making-a-request-to-a-restful-api-using-python
+
+3. Web API: 
+	* Framework: ASP.Net Core v2.0 https://docs.microsoft.com/en-us/aspnet/core/
+	* Programming Language: C#
+	* Libraries (Optional): NewtonSoft Json.Net v11.0.1 https://www.newtonsoft.com/json
+	* OS: Will be deployed on cloud server (https://github.com/Loriko/project_jetson/wiki/Cloud-Server)
+
+4. Web API <-> Database: MySQL.Data v6.10.6 Library https://www.nuget.org/packages/MySql.Data/6.10.6
+
+5. Database: 
+	* RDBMS: MySQL v5.7.21 64-Bit https://dev.mysql.com/downloads/mysql/
+	* OS: Deployed on cloud server (https://github.com/Loriko/project_jetson/wiki/Cloud-Server)
+
+6. Front-end (HTML Pages on Browser):
+	* HTML5, CSS3, Bootstrap and JavaScript/Jquery
+	* Graph API: Google Charts API https://developers.google.com/chart/
+	* Browser: Google Chrome v60.0.3112.78 http://www.filepuma.com/download/google_chrome_64bit_60.0.3112.78-16030/
+	* OS: Windows 10 64-Bit
+
+7. Web Server:
+	* Same technology as used for the Web API.
+	* Additional technology to be added as we progress.
+	
+8. Web Server <-> Browser: 
+	* Requests from browser: JavaScript HTTP GET Requests for HTML pages.
+	* Responses to browser: HTTP Responses to browser.
+	
+## Deployment Instructions
+To Be Determined
