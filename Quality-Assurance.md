@@ -20,4 +20,4 @@ The Usability requirements are covered with our **User Acceptance Tests**.
 
 The Security requirements are covered with our **User Acceptance Tests**.
 
-The Maintainability requirements are covered with our **Web Server Unit Tests** and our "REST API Request Validation Tests".
+The Maintainability requirements are covered with our **Web Server Unit Tests** and our **REST API Request Validation Tests**.
