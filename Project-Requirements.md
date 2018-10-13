@@ -82,15 +82,9 @@ The system consists of a platform to which users send information perceived by t
 
 |Id|Description|Related Test Case Id|
 |-|-|-|
-|SCAL-CAMERA|The system must be able to simultaneously receive people sighting data from at least 150 camera systems each communicating with the system via their own communication channels.|-|
-|SCAL-USERS|The system must be able to serve web pages to at least 30 simultaneous users.|-|
-|SCAL-API|The system must be receive and serve at least 50 simultaneous GET requests directed to its REST API.|-|
+|SCAL-CAMERA|The system must be able to simultaneously receive people sighting data from at least 50 camera systems each communicating with the system via their own communication channels.|-|
 
-Note: Each of these requirements are stackable, meaning the system must be able to receive data from 
-150 camera systems on top of handling 30 requests for web pages and 50 GET requests.
-
-These numbers were estimated considering that we believe we should be able support the needs of around 30 camera owners. If each camera owner has around 5 cameras to its name, then we need to support 150 camera systems sending the data they capture every few seconds (exact amount of seconds to be determined depending on what is realistically doable). 
-Needing to support 50 GET requests comes from 30 of these GET requests being the web server asking the back-end for data to insert into the web pages it is serving. We don't expect massive usage for the REST API so a total of 50 GET requests should be enough to cover the needs of our users.
+These numbers were estimated considering that we believe we should be able support the needs of around 10 camera owners. If each camera owner has around 5 cameras to its name, then we need to support 50 camera systems sending the data they capture every few seconds (exact amount of seconds to be determined depending on what is realistically doable).
 
 ### Security Requirements
 
