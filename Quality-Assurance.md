@@ -36,4 +36,8 @@ The main features that it lacks are:
 1. The functionality to let a user share view access to a camera he registered with another user
 2. 
 
-### Release Alpha (ver 0.8-beta)
+### Release Beta (ver 0.8-beta)
+
+The Beta version will be release on ... or before. The beta release should include every feature promised to the client, meaning it will meet the requirements that the alpha release didn't meet documented here http://google.com.
+
+In terms of quality assurance, this release may still contain bugs, but these should have been clearly identified by the now mature testing process and well-tracked in our defect tracking system.
