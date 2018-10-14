@@ -16,7 +16,7 @@ The following section will assume the existance of three systems:
 2. External System(s): External system that requests data (no web pages) from the back-end's Web API and uses it in their own system (mobile app, external web application, etc.).
 3. Back-end System: Includes the Web Server, the Web API and the database.
 
-### Significant Components Diagram (Camera System + Back-end System)
+### Package Diagram (Camera System + Back-end System)
 <p align="center">
   <img src="https://raw.githubusercontent.com/Loriko/project_jetson/master/documentation/diagrams/png/MVC%20Pattern%20of%20Back-End%20System.png" width="1080"/>
 </p>
