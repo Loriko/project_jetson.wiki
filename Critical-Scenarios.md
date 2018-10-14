@@ -69,8 +69,25 @@ The generic "Customer" user is the actor for this scenario.
   * (Step 3.a.4) The location is created, the location modal creation is closed automatically and the newly created location is available for selection in the location selection dropdown. Normal sequence of steps resumes.
   * (Step 3.b.1) If an incorrect value was detected for one of the fields (such as one of the required fields being missing, or incorrect characters used for some of the fields), then the erroneous fields are highlighted and an error message is shown to the user telling him the problem with the values he entered. Execution of interactions resumes to step 3.
 
-## High Level Interaction Diagram
-For interaction diagrams showing how the system's architecture is used to implement the critical scenarios, check the [architecture page](https://github.com/Loriko/project_jetson/wiki/Architecture#critical-scenario-1-as-an-interaction-diagram).
+## High Level Interaction Diagrams
+
+Both interaction diagrams assume that the user is already signed in
+
+## Critical Scenario #1 as an Interaction Diagram
+
+This interaction diagram shows how the system's architecture supports the implementation of critical scenario #1: Successful access to camera sighting statistics and graphs.
+
+This interaction diagram serves as an example of how the MVC architecture supports our critical scenario #1. Please note it has been simplified in order to get the message across better (alternatives not shown).
+
+![](https://github.com/Loriko/project_jetson/blob/master/documentation/diagrams/png/FinalInteractionDiagram-Page-1.png?raw=true)
+
+### Critical Scenario #2 as an Interaction Diagram
+
+This interaction diagram shows how the system's architecture supports the implementation of critical scenario #2: Successful Camera Registration.
+
+This interaction diagram serves as an example of how the MVC architecture supports our critical scenario #2. Please note it has been simplified in order to get the message across better (alternatives not shown).
+
+![](https://github.com/Loriko/project_jetson/blob/master/documentation/diagrams/png/FinalInteractionDiagram-Page-2.png?raw=true)
 
 ## Critical Scenarios Illustrated with Code Samples
 
@@ -238,28 +255,6 @@ In order to see how the second scenario would be illustrated with the use of tes
 
 **Additional Information:**
 Not illustrated in the mockups is what the IT Personnel would do with the connection information returned by the system. This will be detailed more the next time this page is updated, but put simply, every time he wishes to send information to the system under this camera's name, he will provide the presented camera id and passphrase in the POST request made to the Web API so that the Web API knows that what camera the information it receives is related to using the camera id and whether or not this information really comes from this camera by using the provided passphrase.
-
-## Critical Scenario #1 as an Interaction Diagram
-
-Details about Critical Scenario #1 can be found [here](https://github.com/Loriko/project_jetson/wiki/Critical-Scenarios#scenario-1-successful-access-to-camera-sighting-statistics-and-graphs).
-
-This interaction diagram shows how the system's architecture supports the implementation of critical scenario #1: Successful access to camera sighting statistics and graphs.
-
-Please note that the scenario has been cut short in the implementation diagram as the diagram stops when the camera details page is shown, where as the scenario goes up to the showing of the camera history page. We didn't bother including this last step in the interaction diagram as there are many implementation details we still need to define in order to execute this last step.
-
-Please also note that most of the alternatives were not shown on the diagram in order to reduce its complexity.
-
-![](https://github.com/Loriko/project_jetson/blob/master/documentation/diagrams/png/FinalInteractionDiagram-Page-1.png?raw=true)
-
-## Critical Scenario #2 as an Interaction Diagram
-
-Details about Critical Scenario #2 can be found [here](https://github.com/Loriko/project_jetson/wiki/Critical-Scenarios#scenario-2-successful-camera-registration).
-
-This interaction diagram shows how the system's architecture supports the implementation of critical scenario #2: Successful Camera Registration.
-
-Please note that the alternatives were not shown on the diagram in order to reduce its complexity.
-
-![](https://github.com/Loriko/project_jetson/blob/master/documentation/diagrams/png/FinalInteractionDiagram-Page-2.png?raw=true)
 
 ## Error Handling
 The philosophy behind our use of exceptions is that if our software was perfect, that we validated every single piece of data our users presented to us and that we fixed every single bug present in our software, then no exception should ever be thrown. 
