@@ -18,21 +18,23 @@ The following mockups describe how a user would interact with the system's web i
 ### Sign In
 ![Imgur](https://i.imgur.com/UxEGTt6.jpg)
 ### Location Selection
-![Imgur](https://i.imgur.com/cKNCti9.png)
+![Imgur](https://i.imgur.com/mIBuxa3.jpg)
 ### Camera Selection
-![Imgur](https://i.imgur.com/KeHKEHT.png)
+![Imgur](https://i.imgur.com/MW7OUlW.jpg)
 ### Most Recently Updated Camera Information
-![Imgur](https://i.imgur.com/qayptX6.png)
+![Imgur](https://i.imgur.com/aODhPE7.jpg)
 
 The picture shown in this mockup is not meant to be a recently updated picture captured by the camera but a sample picture taken randomly to show for each camera what area is monitored.
 ### Camera History
-![Imgur](https://i.imgur.com/D9GeDXi.png)
+![Imgur](https://i.imgur.com/zEQSIML.jpg)
 ### Camera Registration
-![Imgur](https://i.imgur.com/fnzLquu.png)
+![Imgur](https://i.imgur.com/TT48A2D.jpg)
 ### Location Creation
-![Imgur](https://i.imgur.com/vsxrhv5.png)
-### Camera Registration Successful
-![Imgur](https://i.imgur.com/oCRhIap.png)
+![Imgur](https://i.imgur.com/fNuVvrx.jpg)
+### Camera Management
+![Imgur](https://i.imgur.com/JUwE4Xf.jpg)
+### Alert Creation
+![Imgur](https://i.imgur.com/oVxdD4Y.jpg)
 
 ## Explanation of storyboard
 We are very unsure of the actual demonstration that will be made in the end because our demo is based entirely off the information that the professor will provide us. The system is made to recognize humans and count how many of them are present in the footage captured by the camera.
