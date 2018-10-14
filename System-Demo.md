@@ -16,7 +16,7 @@ The following images describe how the cameras will be installed in vague details
 The following mockups describe how a user would interact with the system's web interface.
 
 ### Sign In
-![Imgur](https://imgur.com/UxEGTt6)
+![Imgur](https://i.imgur.com/UxEGTt6.jpg)
 ### Location Selection
 ![Imgur](https://i.imgur.com/cKNCti9.png)
 ### Camera Selection
