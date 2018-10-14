@@ -16,7 +16,7 @@ The following images describe how the cameras will be installed in vague details
 The following mockups describe how a user would interact with the system's web interface.
 
 ### Sign In
-![](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/amvStoryboard/amvStoryBoardStep1.png)
+![Imgur](https://imgur.com/UxEGTt6)
 ### Location Selection
 ![Imgur](https://i.imgur.com/cKNCti9.png)
 ### Camera Selection
