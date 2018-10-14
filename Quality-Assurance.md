@@ -17,7 +17,7 @@ They are divided within 4 groups:
 * Security requirements
 * Maintainability requirements
 
-The Scalability requirements are covered with our **REST API Performance and Scalability Tests**.
+The Scalability requirements are covered with our **REST API Scalability Tests**.
 
 The Usability requirements are covered with our **User Acceptance Tests**.
 
