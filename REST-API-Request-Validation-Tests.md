@@ -26,7 +26,7 @@ These tests should be run before every release and after every change vaguely re
 | 1 | Test to PASS | Multiple cameras with multiple *PerSecondStat* objects transmitted per camera. | 
 | 2 | Test to FAIL | Invalid *DateTime* attribute of one of the *PerSecondStat* objects. | 
 | 3 | Test to FAIL | Invalid *CameraKey* attribute of one of the *PerSecondStat* objects. | 
-| 4 | Test to FAIL | Invalid *NumTrackedPeople * attribute of one of the *PerSecondStat* objects. | 
+| 4 | Test to FAIL | Invalid *NumTrackedPeople* attribute of one of the *PerSecondStat* objects. | 
 | 5 | Test to FAIL | All four attributes of the *PerSecondStat* object are invalid across three different instances (one *PerSecondStat* object has errors with two of its attributes). | 
 | 6 | Test to FAIL | Valid *RealTimeStats* attribute, but invalid *API_Key* attribute for the *DataMessage* object. | 
 
