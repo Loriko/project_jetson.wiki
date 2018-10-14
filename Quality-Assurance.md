@@ -30,8 +30,10 @@ The Maintainability requirements are covered with our **Web Server Unit Tests** 
 ### Release Alpha (ver 0.5-alpha)
 The Alpha Version was released on October 13 2018. It marks the point in our system where all the major functionalities are complete and that we have a **fully-integrated system** no longer dependant on stubbing the Image Recognition Systems that feed stats to the system.
 
+More details about this release including the Quality Assurance report for this release can be found on the [official Release Alpha page](https://github.com/Loriko/project_jetson/releases/tag/v0.5-alpha).
+
 ### Release Beta (ver 0.8-beta)
-The Beta Version will be released on November 16 2018 or before. The beta release should include every feature promised to the client, meaning it will meet the requirements that the alpha release didn't meet documented here http://google.com.
+The Beta Version will be released on November 16 2018 or before. The beta release should include every feature promised to the client, meaning it will meet the requirements that the alpha release didn't meet.
 
 In terms of quality assurance, this release may still contain bugs, but these should have been clearly identified by the now mature testing process and well-tracked in our defect tracking system.
 
