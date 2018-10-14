@@ -21,18 +21,14 @@ These tests should be run before every release and after every change vaguely re
 
 ## Test Scenarios
 
-| Postman Collection Test # | Test Type | Scenario Under Test |
+| Postman Collection Test # | Scenario Under Test | Http Response Expected |
 | --- | --- | --- |
-| 1 | Test to PASS | Multiple cameras with multiple *PerSecondStat* objects transmitted per camera. | 
-| 2 | Test to FAIL | Invalid *DateTime* attribute of one of the *PerSecondStat* objects. | 
-| 3 | Test to FAIL | Invalid *CameraKey* attribute of one of the *PerSecondStat* objects. | 
-| 4 | Test to FAIL | Invalid *NumTrackedPeople* attribute of one of the *PerSecondStat* objects. | 
-| 5 | Test to FAIL | All four attributes of the *PerSecondStat* object are invalid across three different instances (one *PerSecondStat* object has errors with two of its attributes). | 
-| 6 | Test to FAIL | Valid *RealTimeStats* attribute, but invalid *API_Key* attribute for the *DataMessage* object. | 
-
-**Test to Pass**: Defined as expecting to receive an HTTP Status code 200 (OK) to the HTTP Request send by Postman.
-
-**Test to Fail**: Defined as expecting to receive any HTTP Status code other than 200 (OK) to the HTTP Request send by Postman.
+| 1 | Multiple cameras with multiple *PerSecondStat* objects transmitted per camera. | 200 OK |
+| 2 | Invalid *DateTime* attribute of one of the *PerSecondStat* objects. | 4xx CLIENT ERROR |
+| 3 | Invalid *CameraKey* attribute of one of the *PerSecondStat* objects. | 4xx CLIENT ERROR | 
+| 4 | Invalid *NumTrackedPeople* attribute of one of the *PerSecondStat* objects. |  4xx CLIENT ERROR |
+| 5 | All four attributes of the *PerSecondStat* object are invalid across three different instances (one *PerSecondStat* object has errors with two of its attributes). | 4xx CLIENT ERROR |
+| 6 | Test to FAIL | Valid *RealTimeStats* attribute, but invalid *API_Key* attribute for the *DataMessage* object. | 4xx CLIENT ERROR |
 
 ## Test Run Report
 
