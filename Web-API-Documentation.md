@@ -8,7 +8,7 @@
 Here is an example DataMessage transmitted every four seconds from an embedded system containing three cameras.
 ```json
 {
-    "RealTimeStats": [{
+    "PerSecondStats": [{
         "DateTime": "2000-08-30 10:23:45",
         "CameraId": 0,
         "NumTrackedPeople": 5,
