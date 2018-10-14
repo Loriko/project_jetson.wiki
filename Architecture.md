@@ -21,6 +21,12 @@ The following section will assume the existance of three systems:
   <img src="https://raw.githubusercontent.com/Loriko/project_jetson/master/documentation/diagrams/png/MVC%20Pattern%20of%20Back-End%20System.png" width="1080"/>
 </p>
 
+### Model-View-Controller (MVC) Pattern of the System Demonstrated By Example
+The following diagram represents the interactions among components in the system for the Register New Camera user story.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Loriko/project_jetson/master/documentation/diagrams/png/MVC_Pattern_Camera_Example%20.png" width="1080"/>
+</p>
+
 ### Packages of Back-end Components: Web Server and Web API
 
 #### Source Folder Structure: Part 1
