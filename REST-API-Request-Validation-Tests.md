@@ -36,8 +36,7 @@ These tests should be run before every release and after every change vaguely re
 
 ## Test Run Report
 
-These tests are run manually in Postman and tests 1 to 5 are expected to fail due to the fact that a test API Key has not been setup.
-Cannot be run until MySQL Data insertion script supports prerequisite 5.
+These tests are run manually in Postman and tests 1 to 5 are expected to fail due to the fact that a test API Key (prerequisite 5) has not been setup.
 
 #### Postman Test 1
 
