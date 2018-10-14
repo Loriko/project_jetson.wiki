@@ -70,6 +70,3 @@ These are the goals for our technology choices, depending on roadblocks, these m
 8. Web Server <-> Browser: 
 	* Requests from browser: JavaScript HTTP GET Requests for HTML pages.
 	* Responses to browser: HTTP Responses to browser.
-	
-## Deployment Instructions
-To Be Determined
