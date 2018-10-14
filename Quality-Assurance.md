@@ -91,25 +91,34 @@ test #13 triggering_stat_in_notification_match_sent_stat: OK
 Ran 13 tests
 
 OK
-
 ```
 
+**Quality Assurance Report by Types of Tests Conducted**
+
+| Test Suite | Testing Type | Number of Tests Planned | Number of Tests Implemented | Number of Tests Passing |
+|-|-|-|-|-|
+| UI Selenium Tests | Regression Testing | 30 | 10 | 8 |
+| REST API Performance and Scalability Tests | Load Testing | 12 | 12 | 12 |
+| REST API Request Validation Tests | Functional Testing | 6 | 6 | 6 |
+| Web Server Unit Tests | Unit Testing | ? | ? | ? |
+| Image Recognition System Integration Tests | Integration Testing | 13 | 13 | 13 |
 
 
+**Defect Identification Report**
 
+| Issue # | Bug Description | Severity (1-5) | Fixed? | To Be Fixed For Next Version? |
+|-|-|-|-|-|
+| 30 | Location creation causes page refresh | 3 | No | Yes |
+| 30 | Location creation causes page refresh | 3 | No | Yes |
 
-
-
-
-
-
+For this release, X bugs were identified. Out of those bugs, Y were fixed, but X-Y remain.
 
 ### Release Beta (ver 0.8-beta)
 The Beta Version will be released on November 16 2018 or before. The beta release should include every feature promised to the client, meaning it will meet the requirements that the alpha release didn't meet documented here http://google.com.
 
 In terms of quality assurance, this release may still contain bugs, but these should have been clearly identified by the now mature testing process and well-tracked in our defect tracking system.
 
-### Official Release (ver 1.0.0)
+### Official Release (ver 1.0)
 The Official Release will be released on December 7 2018 or before. The official release aims to be free of all bugs. From the beta version onwards all features should have been implemented, meaning that the time between the beta release and the official release should all be spent perfecting our quality assurance process, identifying every bug and fixing it.
 
 This is the version that will be handed off to the client. Any bug that somehow did not get fixed will have to be clearly documented and communicated to the client.
