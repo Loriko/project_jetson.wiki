@@ -66,7 +66,7 @@ Test Result: PASS
 HTTP Response: Status: 401 Unauthorized Time: 45 ms Size: 286 B
 
 ----------------------------------------------------------------------
-Ran 6 tests in 421.022s
+Ran 6 tests
 
 5 FAIL
 1 PASS
