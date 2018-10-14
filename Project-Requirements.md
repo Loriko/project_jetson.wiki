@@ -11,7 +11,6 @@ On this page are listed the up-to-date requirements for the project.
 |-|-|-|
 |PURPOSE|The system must let users view how many people passed in front of cameras integrated with the system.|001|
 |CURRENT|The system must let user view for each camera integrated to the system what was the last recorded people count by the camera.|001|
-|COMPARE-AVG|When the system shows the last recorded people count data for a camera, it must also present the average people count for the same day of the week and time.|002|
 |HISTORY|The system must let users view an overview of the history of the people count data recorded by a camera.|-|
 |HISTORY-GRAPH|The system must offer graphs when presenting the camera history to the users.|003|
 |QUERY|The system must let users view the people count recorded by a camera on a specific date and time.|004|
@@ -59,9 +58,7 @@ On this page are listed the up-to-date requirements for the project.
 |API-FORMAT|The system must respond to requests made to its REST API with responses formatted with the JSON format.|023|
 |API-AUTHEN|The system's REST API must offer a mechanism allowing third party systems wanting to use to API to authenticate themselves to the system through the REST API using a user account's authentication information.|024|
 |API-UNAUTHO|The same access restrictions will apply to users accessing the system through the REST API as they do to users accessing the system through the web interface.|025|
-|API-CURRENT|The REST API offered by the system must answer queries trying to access the people count last recorded by a camera.|026|
-|API-QUERY|The REST API offered by the system must answer queries trying to access the people count recorded on a specific time by a camera.|027|
-|API-AVG|The REST API offered by the system must answer queries trying to access the average people count recorded by a camera over a specified period.|028|
+
 
 ## Non Functional Requirements
 
