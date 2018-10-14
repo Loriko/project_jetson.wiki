@@ -38,4 +38,19 @@ Install Node.js then after installation run the following:
 | 15 | Check if modifying user's personal settings is done successfully | No |
 | 16 | Sign out from current user session | Yes |
 ## Test Run Report
-![Example of Sanity test run report](https://i.imgur.com/MZURzZZ.png)
+```
+Sanity
+    ✓ Login (380ms)
+    ✓ Locations all visible (181ms)
+    ✓ Check camera rooms in location (176ms)
+    ✓ Check camera info page (498ms)
+    ✓ Check Graph page (862ms)
+    ✓ Users camera shown on manage camera page (192ms)
+    ✓ Go to Alert page (166ms)
+    ✓ Check alerts
+    ✓ Check profile dropdown (2098ms)
+    ✓ Sign out (168ms)
+
+
+  10 passing (6s)
+```
