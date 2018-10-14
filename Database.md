@@ -4,6 +4,6 @@ The Database is our most important mean of storing data. The other mean is to st
 
 The EER diagram below represents how our database is structured.
 
-![](https://github.com/Loriko/project_jetson/blob/master/documentation/diagrams/png/dbEER.JPG)
+![Imgur](https://i.imgur.com/40zzlET.png)
 
 
