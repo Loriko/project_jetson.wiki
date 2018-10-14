@@ -1,9 +1,7 @@
 ## Scope
 The purpose of these tests is to verify in an automated way that changes made to the source code will not break the interactions between the user interface, the web server and the database. These are regression tests.
 
-These tests will focus on the user interface of the system and how it allows the user to perform certain actions and how it blocks unwanted interactions. We will use Selenium and Mocha to verify that whatever is displayed on the 
-
-These tests also lightly cover how the system supports the usability requirements since the client will be required to perform these tests at the end thus proving that our system is easy enough to use for our client
+These tests will focus on the user interface of the system and how it allows the user to perform certain actions and how it blocks unwanted interactions. We will use Selenium and Mocha to navigate the user interface and  verify that whatever is displayed on the user interface matches what data is present inside the database and that the data was correctly routed and transformed all the way through the web server to the user interface.
 
 ## Technologies Used
 We are using the Selenium-Mocha framework to automate these tests when possible as time allows. These technologies allow the automated navigation of a web user interface. The tests themselves are written in Javascript and run on Node JS.
