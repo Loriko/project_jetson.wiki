@@ -1,14 +1,14 @@
 ## Scope
-The purpose of these tests is to ensure that the system satisfies all of the users functional requirements and that all of his use cases can be accomplished using our system.
+The purpose of these tests is to verify in an automated way that changes made to the source code will not break the interactions between the user interface, the web server and the database. These are regression tests.
 
-These tests will focus on the user interface of the system and how it allows the user to perform certain actions and how it blocks unwanted interactions.
+These tests will focus on the user interface of the system and how it allows the user to perform certain actions and how it blocks unwanted interactions. We will use Selenium and Mocha to verify that whatever is displayed on the 
 
 These tests also lightly cover how the system supports the usability requirements since the client will be required to perform these tests at the end thus proving that our system is easy enough to use for our client
 
 ## Technologies Used
 These tests are worded in such a way that anyone with the test script could manually perform them.
 
-With that said we are using the Selenium-Mocha framework to automate these tests when possible as time allows. Tests with a Selenium-Mocha implementation have been specifically identified, manual implementation is to be expected otherwise.
+We are using the Selenium-Mocha framework to automate these tests when possible as time allows. These technologies allow the automated navigation of a web user interface. The tests themselves are written in Javascript and run on Node JS.
 
 ## Testing Frequency
 Every time there is to be a release, these tests should be run on the release branch to validate whether that release branch should be officially released. Moreover, these tests should be ran by the client when the project is to be handed off to him at the end to make him accept that the system meets all of this functional requirements (**User Acceptance Testing**).
