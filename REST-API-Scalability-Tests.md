@@ -4,8 +4,8 @@ The Web Server must always be listening at a certain endpoint for data messages 
 These tests ensure that our REST API possesses these two attributes. There is only one REST endpoint absolutely vital to our system and that is the one we are stressing with these tests.
 
 ## Technologies Used
-These tests were built using our own custom Python API Performance and Scalability test library. It can be found in the repository under the `Testing/API Performance Test` directory.
-The tests we are performance are wrapped inside Python unit tests so that we can run them as well would run unit tests and obtain a nice error report at the end. We also use the "pyunitreport" python package to obtain a better looking report at the end since the default Python one leaves to be desired.
+These tests were built using our own custom Python API Scalability test library. It can be found in the repository under the `Testing/API Scalability Test` directory.
+The tests we are performing are wrapped inside Python unit tests so that we can run them as well would run unit tests and obtain a nice error report at the end. We also use the "pyunitreport" python package to obtain a better looking report at the end since the default Python one leaves to be desired.
 
 ## Testing Frequency
 These tests should be run before every release and after every change vaguely related to the REST API.
