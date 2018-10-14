@@ -6,12 +6,10 @@ These tests will focus on the user interface of the system and how it allows the
 These tests also lightly cover how the system supports the usability requirements since the client will be required to perform these tests at the end thus proving that our system is easy enough to use for our client
 
 ## Technologies Used
-These tests are worded in such a way that anyone with the test script could manually perform them.
-
 We are using the Selenium-Mocha framework to automate these tests when possible as time allows. These technologies allow the automated navigation of a web user interface. The tests themselves are written in Javascript and run on Node JS.
 
 ## Testing Frequency
-Every time there is to be a release, these tests should be run on the release branch to validate whether that release branch should be officially released. Moreover, these tests should be ran by the client when the project is to be handed off to him at the end to make him accept that the system meets all of this functional requirements (**User Acceptance Testing**).
+Every time there is to be a release, these tests should be run on the release branch to validate whether that release branch should be officially released. Moreover, these tests should be integrated to the Travis CI build routine and be used to judge the quality of a branch which is to be merged inside the master branch. In the meantime, these tests are to be manually booted () every time a branch is to be merged inside the master branch.
 
 ## Prerequisites
 To run these tests, the system should be running and the proper testing data should have been injected inside the database. The Test Data Injection Script can be found at `BackEnd/BackEndServer/Database/jetson_initial_insertion.sql`.
