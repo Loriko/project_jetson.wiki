@@ -69,7 +69,7 @@ To work on the stub of the embedded system, the following development is recomme
 2. Install Intellij Ultimate 2017.3 and up
 
 ### MySQL server tunnelling:
-To use the sql server as if it was installed on your computer, it would require tunneling.
+To use the deployed sql server as if it was installed on your computer, it would require tunnelling.
 
 Once tunnel is open, it would act as if the mysql server was running on 127.0.0.1:3307
 
@@ -95,7 +95,7 @@ Setup config for SSH tunnel in Putty
 
 6.Go back to "Sessions" and click save.
 
-<b>Opening Tunnel</b>
+##### Opening Tunnel
 
 Load your session info from putty by clicking the session name and press load.
 
