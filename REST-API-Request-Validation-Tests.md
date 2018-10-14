@@ -12,8 +12,23 @@ These tests are built using the Postman format for representing Http requests. P
 These tests should be run before every release and after every change vaguely related to the REST API.
 
 ## Preconditions
-The system should be up and running before and while running the tests and should be available through the network from where the Http Requests are to be sent from.
+1. The system should be up and running before and while running the tests and should be available through the network from where the Http Requests are to be sent from.
+2. Postman must be installed and running and the Postman Collection (https://github.com/Loriko/project_jetson/blob/Milestone4_API_Postman_Tests/Testing/API%20Postman%20Tests/Postman%20Tests/API_DataReceival_Tests.postman_collection.json) must be imported for use.
+3. The MySQL Database must have three valid cameras with the following camera keys (within quotes): "AFRJNILIJHRU", "HGTIBNERMESD" and "EPOVHTRKMQZU".
+4. An invalid camera key must be used in certain tests, meaning that a string value that is not in the MySQL database as a camera_key attribute should be used.
+5. An API Key must be defined in the MySQL database and the unsalted/unhashed version must be used in all tests.
 
 ## Test Scenarios
 
+| Postman Collection Test # | Test Type | Scenario Under Test |
+| --- | --- | --- |
+| 1 | Test to PASS | Multiple cameras with multiple *PerSecondStat* objects transmitted per camera. | 
+| 2 | Test to FAIL | Invalid *DateTime* attribute of one of the *PerSecondStat* objects. | 
+| 3 | Test to FAIL | Invalid *CameraKey* attribute of one of the *PerSecondStat* objects. | 
+| 4 | Test to FAIL | Invalid *NumTrackedPeople * attribute of one of the *PerSecondStat* objects. | 
+| 5 | Test to FAIL | All four attributes of the *PerSecondStat* object are invalid across three different instances (one *PerSecondStat* object has errors with two of its attributes). | 
+| 6 | Test to FAIL | Valid *RealTimeStats* attribute, but invalid *API_Key* attribute for the *DataMessage* object. | 
+
 ## Test Run Report
+
+Cannot be run until MySQL Data insertion script supports prerequisite 5.
