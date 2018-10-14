@@ -51,6 +51,8 @@ On this page are listed the up-to-date requirements for the project.
 |CAMERA-NAME|Every camera integrated with the system must be identified by a name.|019|
 |CAMERA-PROTOCOL|The system will must be able to receive and process people count data sent from the cameras with the HTTP protocol.|020|
 |CAMERA-FORMAT|The system must be able to process people count data sent from the cameras formatted with the JSON format.|021|
+|CAMK-CREATE|The system must let administrators create new camera keys|-|
+|CAM-FRM|The camera integrated with the system must send an image of what it is monitoring every hour.|-|
 
 ### API Requirements
 
