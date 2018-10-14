@@ -32,18 +32,6 @@ On this we will list for each non functional requirement our general strategy fo
 **Design Plan:** When picking server technologies, give preference to the fast and efficient ones. Also organize the back-end code in a way that the request handling could be shared between multiple servers if need be.
 **Testing Plan:** Using a python script, we will create 150 threads in order to emulate 150 cameras that each quasi-simultaneously send a data message containing people sighting information to the back-end and repeat the process for a certain period of time. We will then with the help of the web interface make sure that the data sent by these emulated cameras (threads) is accessible in the web interface, meaning it was correctly received by the back-end.
 
-#SCAL-USERS:
-
-**Design Plan:** We want to ensure that the web server remains very light-weight, such that its job is only to receive requests for web pages and serve these web pages. It will be built (was built) separately from the web api which means that they can each be run on different machines and thus have more resources at their disposal.
-**Testing Plan:** Using a python script, we will create 30 threads that each make GET requests to the web server for web pages. We will repeat these requests every 5 seconds for 2 minutes and ensure that each of these requests get served in that 5 seconds interval.
-
-#SCAL-API:
-
-**Design Plan:** One of the problem we anticipate is that in order to meet the requests made to the web api, we will need to extract a lot of information from the database and process many rows of informations. Part of the answer to that problem will be to use a clever indexing strategy on more popular tables of our database (namely PerSecondStat). The second part of our solution will be to aggregate the data in our database and make use of these aggregates to handle requests. For example, we will aggregate the per second statistics into per minute and per hour statistics.
-**Testing Plan:** Using a python script, we will create 50 threads that each make GET requests to the web api. We will repeat these requests every 5 seconds for 2 minutes and ensure that each of these requests get served in that 5 seconds interval.
-
-Note: The testing plan of the three scalability requirements must made simultaneously.
-
 ### Security Requirements
 
 #RESTRICT:
