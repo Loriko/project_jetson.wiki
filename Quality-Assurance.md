@@ -41,7 +41,58 @@ The main features that it lacks are:
 7. The functionality to identify two cameras as belonging to the same room and viewing a graph containing the two cameras' aggregated stats (Nice to have)
 8. The Image Recognition System should send a picture every hour of the last frame that it processed.
 
+#### Quality Assurance Report
 
+Here is the complete Quality Assurance Report of all the tests we are conducting on the system. This is essentially the Test Run Report of each type of testing we are conducting on the system concatenated together.
+
+```
+REST API Scalability and Performance Tests
+----------------------------------------------------------------------
+ test_10_cameras_in_parallel_100ms_delay (__main__.RandomBasedCameraEmulatorTests) ... OK (35.064570)s
+ test_10_cameras_in_parallel_10ms_delay (__main__.RandomBasedCameraEmulatorTests) ... OK (35.043308)s
+ test_15_cameras_in_parallel_100ms_delay (__main__.RandomBasedCameraEmulatorTests) ... OK (35.107435)s
+ test_15_cameras_in_parallel_10ms_delay (__main__.RandomBasedCameraEmulatorTests) ... OK (35.067981)s
+ test_1_camera_100ms_delay (__main__.RandomBasedCameraEmulatorTests) ... OK (35.014752)s
+ test_1_camera_10ms_delay (__main__.RandomBasedCameraEmulatorTests) ... OK (35.024400)s
+ test_20_cameras_in_parallel_100ms_delay (__main__.RandomBasedCameraEmulatorTests) ... OK (35.127368)s
+ test_20_cameras_in_parallel_10ms_delay (__main__.RandomBasedCameraEmulatorTests) ... OK (35.139122)s
+ test_25_cameras_in_parallel_100ms_delay (__main__.RandomBasedCameraEmulatorTests) ... OK (35.161456)s
+ test_25_cameras_in_parallel_10ms_delay (__main__.RandomBasedCameraEmulatorTests) ... OK (35.147503)s
+ test_5_cameras_in_parallel_100ms_delay (__main__.RandomBasedCameraEmulatorTests) ... OK (35.098008)s
+ test_5_cameras_in_parallel_10ms_delay (__main__.RandomBasedCameraEmulatorTests) ... OK (35.023473)s
+
+----------------------------------------------------------------------
+Ran 12 tests in 421.022s
+
+OK
+
+Image Recognition System Integration Tests
+----------------------------------------------------------------------
+Test Parameters:
+image_recognition_system_input_type = "MP4 file"
+image_recognition_system_input_value = "waiting_room_2018_09_09_footage.mp4"
+
+Test Results:
+test #1 logs_match_between_stats_sender_and_receiver: OK
+test #2 last_updated_received_on_timestamp_updated: OK
+test #3 last_amount_spotted_count_updated: OK
+test #4 activity_in_last_30_minutes_graph_updated: OK
+test #5 past_year_graph_updated: OK
+test #6 past_month_graph_updated: OK
+test #7 past_week_graph_updated: OK
+test #8 past_day_graph_updated: OK
+test #9 reachable_trigger_conditions_alerts_triggered: OK
+test #10 not_reachable_trigger_conditions_alerts_not_triggered: OK
+test #11 disabled_alerts_not_triggered: OK
+test #12 triggering_stat_in_alert_email_match_sent_stat: OK
+test #13 triggering_stat_in_notification_match_sent_stat: OK
+
+----------------------------------------------------------------------
+Ran 13 tests
+
+OK
+
+```
 
 
 
