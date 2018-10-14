@@ -36,7 +36,9 @@ Install Node.js then after installation run the following:
 | 13 | Check notifications tab in the navigation bar to see if notifications of current user match database values of notifications | No |
 | 14 | Check profile tab to see if there is a modify personal settings button and a sign out button | Yes |
 | 15 | Check if modifying user's personal settings is done successfully | No |
-| 16 | Sign out from current user session | Yes |
+| 16 | After creating alert, check if user can edit the settings of the alert created | No |
+| 17 | After creating alert, check if user can delete the alert successfully | No |
+| 18 | Sign out from current user session | Yes |
 ## Test Run Report
 ```
 Sanity
