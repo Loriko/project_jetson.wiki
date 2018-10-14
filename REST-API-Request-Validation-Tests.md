@@ -38,38 +38,36 @@ These tests should be run before every release and after every change vaguely re
 
 These tests are run manually in Postman and tests 1 to 5 are expected to fail due to the fact that a test API Key (prerequisite 5) has not been setup.
 
-#### Postman Test 1
-
+```
+REST API Validation Tests
+----------------------------------------------------------------------
+Postman Test 1
 Test Result: FAIL
-
 HTTP Response: Status: 401 Unauthorized Time: 57 ms Size: 286 B
 
-#### Postman Test 2
-
+Postman Test 2
 Test Result: FAIL
-
 HTTP Response: Status: 401 Unauthorized Time: 44 ms Size: 286 B
 
-#### Postman Test 3
-
+Postman Test 3
 Test Result: FAIL
-
 HTTP Response: Status: 401 Unauthorized Time: 39 ms Size: 286 B
 
-#### Postman Test 4
-
+Postman Test 4
 Test Result: FAIL
-
 HTTP Response: Status: 401 Unauthorized Time: 40 ms Size: 286 B
 
-#### Postman Test 5
-
+Postman Test 5
 Test Result: FAIL
-
 HTTP Response: Status: 401 Unauthorized Time: 39 ms Size: 286 B
 
-#### Postman Test 6
-
+Postman Test 6
 Test Result: PASS
-
 HTTP Response: Status: 401 Unauthorized Time: 45 ms Size: 286 B
+
+----------------------------------------------------------------------
+Ran 6 tests in 421.022s
+
+5 FAIL
+1 PASS
+```
