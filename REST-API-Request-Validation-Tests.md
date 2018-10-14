@@ -31,8 +31,46 @@ These tests should be run before every release and after every change vaguely re
 | 6 | Test to FAIL | Valid *RealTimeStats* attribute, but invalid *API_Key* attribute for the *DataMessage* object. | 
 
 **Test to Pass**: Defined as expecting to receive an HTTP Status code 200 (OK) to the HTTP Request send by Postman.
+
 **Test to Fail**: Defined as expecting to receive any HTTP Status code other than 200 (OK) to the HTTP Request send by Postman.
 
 ## Test Run Report
 
+These tests are run manually in Postman and tests 1 to 5 are expected to fail due to the fact that a test API Key has not been setup.
 Cannot be run until MySQL Data insertion script supports prerequisite 5.
+
+#### Postman Test 1
+
+Test Result: FAIL
+
+HTTP Response: Status: 401 Unauthorized Time: 57 ms Size: 286 B
+
+#### Postman Test 2
+
+Test Result: FAIL
+
+HTTP Response: Status: 401 Unauthorized Time: 44 ms Size: 286 B
+
+#### Postman Test 3
+
+Test Result: FAIL
+
+HTTP Response: Status: 401 Unauthorized Time: 39 ms Size: 286 B
+
+#### Postman Test 4
+
+Test Result: FAIL
+
+HTTP Response: Status: 401 Unauthorized Time: 40 ms Size: 286 B
+
+#### Postman Test 5
+
+Test Result: FAIL
+
+HTTP Response: Status: 401 Unauthorized Time: 39 ms Size: 286 B
+
+#### Postman Test 6
+
+Test Result: PASS
+
+HTTP Response: Status: 401 Unauthorized Time: 45 ms Size: 286 B
