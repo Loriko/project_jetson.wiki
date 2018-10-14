@@ -56,7 +56,7 @@ These are the goals for our technology choices, depending on roadblocks, these m
 	* OS: Windows 10 64-Bit
 
 5. Web Server:
-        * Framework: ASP.Net Core v2.0 https://docs.microsoft.com/en-us/aspnet/core/
+	* Framework: ASP.Net Core v2.0 https://docs.microsoft.com/en-us/aspnet/core/
 	* Programming Language: C#
 	* Json Conversion: NewtonSoft Json.Net NuGet Package v11.0.1 https://www.newtonsoft.com/json
         * Logging: NLog NuGet Package v4.5.10
