@@ -25,6 +25,7 @@ On this page are listed the up-to-date requirements for the project.
 |LOGOUT|The system must lets users close their session.|008|
 |PERMISION-GIVE|The system must let users who possess a camera authorize other users to view people count data pertaining to that camera.|009|
 |PRF|The system must let users modify their account preferences.|010|
+|PWD-RESET|The system must let users send themselves a password reset email that will allow them to reset their passwords when followed.|010|
 
 ### Alert Requirements
 
