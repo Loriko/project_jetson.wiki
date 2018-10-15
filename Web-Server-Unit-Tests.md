@@ -28,15 +28,16 @@ Currently testing the web services for our project.
 | 4 | Modify camera details | No |
 | 5 | Get graph statistics of a camera within a date time range | Yes |
 | 6 | Retrieve all locations associated with a user | Yes |
-| 7 | Create a new location | Yes |
-| 7 | Create a new location | Yes |
-| 8 | New notification when alert condition is met | No |
-| 9 | Create an alert | Yes |
-| 10 | Modify an alert | Yes |
-| 11 | Delete an alert | No |
-| 12 | Retrieve all alerts for a user | Yes |
-| 13 | Authenticate user using username and password | Yes |
-| 14 | Change user profile | No |
+| 7 | Create a new location | No|
+| 8 | Modify a location | No |
+| 9 | Delete a location | No |
+| 10 | New notification when alert condition is met | No |
+| 11 | Create an alert | Yes |
+| 12 | Modify an alert | Yes |
+| 13 | Delete an alert | No |
+| 14 | Retrieve all alerts for a user | Yes |
+| 15 | Authenticate user using username and password | Yes |
+| 16 | Change user profile | No |
 
 
 
