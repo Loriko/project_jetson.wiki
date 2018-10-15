@@ -70,4 +70,5 @@ send_per_second_stats([jetson_stats_sender.PerSecondStats(stat_time=datetime.dat
 As can be seen here, we simply pass in the number of detections that were made on a frame and associate the frame with a timestamp to our package. The package then takes care of sending this statistic to our Web Server.
 
 
-More details regarding the "jetson_stats_sender" package can be seen inside its dedicated page in our wiki.
+The "jetson_stats_sender" package is hosted on a separate repository, available at the location below:
+https://github.com/Loriko/jetson_stats_sender
