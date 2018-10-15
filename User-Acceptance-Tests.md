@@ -8,38 +8,39 @@ These tests are all manual tests to be executed by our client under our supervis
 These tests are to be run by the client only and not by the development team. Since these tests take some time to run and that it is hard to obtain the client's time, these tests will be run only twice, sometimes between the Alpha and the Beta release and upon the delivery of the official release.
 
 ## Preconditions
-To run these tests, the system should be running and the proper testing data should have been injected inside the database. The Test Data Injection Script can be found at `BackEnd/BackEndServer/Database/jetson_initial_insertion.sql`.
+To run these tests, the system should be running and the proper testing data should have been injected inside the database. The Test Data Injection Script can be found at `BackEnd/BackEndServer/Database/jetson_initial_insertion.sql`. All of these tests assume that the user is already signed in unless specified otherwise.
 
 ## Test Scenario
 To perform the User Acceptance Tests, the client show be asked to perform the steps denoted in the test and then be asked whether or not what he just did satisfies the related requirement
 
 ### Main Functionality Tests
-| Test Case ID | Test Description | Pass/Fail | Related Requirement ID |
+| Test Case ID | Test Description | Accepted/Rejected | Related Requirement ID |
 | ---| ---------------------------- | ----- | --------- |
-|001| On web interface, all the camera waiting room pages and locates a number next to string "Number of people spotted: " | Pass | PURPOSE, CURRENT |
-|002| On web interface, on the camera waiting room pages it looks for data underneath that would have the number of people on that day between certain times and the average number of people displayed | Pass | COMPARE-AVG |
-|003| On the web interface, in the graph pages it checks if a graph is present and historical data according to day, week, month trend data is available | Pass | HISTORY-GRAPH |
-|004| On web interface, on the camera waiting room pages the number of people spotted on the web page matches a query made to the database at that specific date and time | Pass | QUERY, CAMERA-DEF |
+|001| After selecting the location, then the camera, the user can get a quick overview of the details regarding this camera and the stats it received in the last 30 minutes. | ? | PURPOSE, CURRENT |
+|002| After performing the steps in test #001, the user can click on "Camera Statistics" to view statistics about the camera over a longer period of time | ? | HISTORY-GRAPH HISTORY |
+|003| After performing the steps in test #002, the user can click on "Custom", which will cause a date period selector to appear. He can then select a date using this selector which will cause the graph displayed to only include stats with timestamps that are between the selected time period. | ? | QUERY |
 
 ### User Management Tests
-| Test Case ID | Test Description | Pass/Fail | Related Requirement ID |
+| Test Case ID | Test Description | Accepted/Rejected | Related Requirement ID |
 | ---| ---------------------------- | ----- | --------- |
-|005| Create a user account on the database and then log in to the website | Pass | ACT-CREATE |
-|006| On an already created user, it will change the password for the user and then login to the system | Pass | PWD-CHANGE |
-|007| Logs in from a pre-created user account from the database into the web interface | Pass | LOGIN|
-|008| While a user is signed in, it will logout a user | Pass | LOGOUT |
-|009| While a user is signed in, they access a DMV location and check if there is a people count on all waiting room pages | Pass | PERMISION-GIVE |
-|010| While a user is signed in, they click profile and adjust their account preferences | Fail | PRF |
+|004| When logged in as an administrator, under the "Administrative Functions" dropdown menu, the "Create User Account" option should be visible. When it is clicked, a user creation form should appear. After filling in the data and clicking submit, a user account will be created. | ? | ACT-CREATE |
+|005| When logged in as an administrator, under the "Administrative Functions" dropdown menu, the "Create API Key" option should be visible. When it is clicked, a page presenting a single button should appear. When this button is pressed, a page will be returned inside which data about the API Key that was just created will be returned. | ? | APIK-Create |
+|006| Under the "Profile" dropdown menu, a "Change Password" option should be visible. When it is clicked, a password modification page should be presented. After filling in the password modification form and pressing submit, the user's password will be modified. The user should then sign out and verify he can log in using the new password. | ? | PWD-CHANGE|
+|007| When a user that is not logged in navigates to the web application's address, he should be presented the Sign In page. When he enters his user authentication information and presses submit, he should be directed to the location selection page, indicating he was logged in. | ? | LOGIN|
+|008| Under the "Profile" dropdown menu, a "Sign Out" option should be visible. When it is clicked, the user should be signed out and presented the Sign In page. | ? | LOGOUT |
+|009| After performing the steps in test #001, the user can click on "Share Camera". He will be presented in a modal that will ask for the username or email address of the person he wishes to share view access to his camera with. After entering a valid username or email address, if that person is in the system, that person will now be able to access information about the camera that was shared. | ? | PERMISION-GIVE |
+|010| Under the "Profile" dropdown menu, a "Change Personal Settings" option should be visible. When it is clicked, a user settings modification page should be presented, with the current personal settings pre-filled in. After filling in the form and pressing submit, the user's personal settings will be modified. | ? | PRF |
+|011| When a user that is not logged in navigates to the web application's address, he should be presented the Sign In page. He can then select "Forgot your password?", which will present him with a modal where he will be asked to enter his email address. After filling in his email address, an email containing a link to set up a new password will be emailed to him. If he opens his emails and opens the password reset link, he will be presented with a password modification form where he will be asked to enter his new password twice. After doing so, his password will be changed. He should sign out and verify he can sign in using this new password. | ? | PWD-RESET |
 
 ### Alert Requirements Tests
-| Test Case ID | Test Description | Pass/Fail | Related Requirement ID |
+| Test Case ID | Test Description | Accepted/Rejected | Related Requirement ID |
 | ---| ---------------------------- | ----- | --------- |
 |011| Goes on user configurations and sets up contact information for alerts to user | Fail | ALERT |
 |012| There is an email field available for contacting users in configurations | Fail | ALERT-EMAIL |
 |013| Checks if email is sent user to alert user when user count is less than 10 on a camera page | Fail | ALERT-CFG|
 
 ### Camera Management Requirements Tests
-| Test Case ID | Test Description | Pass/Fail | Related Requirement ID |
+| Test Case ID | Test Description | Accepted/Rejected | Related Requirement ID |
 | ---| ---------------------------- | ----- | --------- |
 |014| When user is logged in, they register a camera and that camera id and location would be sent to the database | Pass | RGSTR-CAMERA |
 |015| Goes through a location and checks to see the camera in all locations | Pass | CAMERA_LOC |
@@ -51,7 +52,7 @@ To perform the User Acceptance Tests, the client show be asked to perform the st
 |021| Matches the data of number of people from a page with the http protocol to get data from the camera, parses it into JSON then reads the data accordingly | Pass | CAMERA-FORMAT |
 
 ### API Requirements Tests
-| Test Case ID | Test Description | Pass/Fail | Related Requirement ID |
+| Test Case ID | Test Description | Accepted/Rejected | Related Requirement ID |
 | ---| ---------------------------- | ----- | --------- |
 |022| Make a successful API call to the system | Pass | API |
 |023| Check if requests made with API response is a JSON object | Pass | API-FORMAT |
