@@ -21,7 +21,7 @@ The Scalability requirements are covered with our **REST API Scalability Tests**
 
 The Usability requirements are covered with our **User Acceptance Tests**.
 
-The Security requirements are covered with our **User Acceptance Tests**.
+The Security requirements are objective and do not require their own dedicated test suite. They are sufficiently covered with our **User Acceptance Tests**.
 
 The Maintainability requirements are covered with our **Web Server Unit Tests** and our **REST API Request Validation Tests**.
 
