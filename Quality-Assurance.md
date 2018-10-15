@@ -5,7 +5,7 @@ Our quality assurance process must ensure that both our functional and non funct
 
 The functional requirements of our project can be found on our [Requirements Page](https://github.com/Loriko/project_jetson/wiki/Project-Requirements#functional-requirements).
 
-These requirements are covered with our **User Acceptance Tests** and our **Image Recognition System Integration Tests**.
+The **Functional** requirements are covered with our **[User Acceptance Tests](https://github.com/Loriko/project_jetson/wiki/User-Acceptance-Tests)**, our **[Selenium Regression Tests](https://github.com/Loriko/project_jetson/wiki/Selenium-Regression-Tests)** and our **[Image Recognition System Integration Tests](https://github.com/Loriko/project_jetson/wiki/Image-Recognition-System-Integration-Tests)**.
 
 ### Non-Functional Requirements Strategy
 
@@ -17,13 +17,13 @@ They are divided within 4 groups:
 * Security requirements
 * Maintainability requirements
 
-The Scalability requirements are covered with our **REST API Scalability Tests**.
+The **Scalability** requirements are covered with our **[REST API Scalability Tests](https://github.com/Loriko/project_jetson/wiki/REST-API-Scalability-Tests)**.
 
-The Usability requirements are covered with our **User Acceptance Tests**.
+The **Usability** requirements are covered with our **[User Acceptance Tests](https://github.com/Loriko/project_jetson/wiki/User-Acceptance-Tests)**.
 
-The Security requirements are objective and do not require their own dedicated test suite. They are sufficiently covered with our **User Acceptance Tests**.
+The **Security** requirements are objective and do not require their own dedicated test suite. They are sufficiently covered with our **[User Acceptance Tests](https://github.com/Loriko/project_jetson/wiki/User-Acceptance-Tests)**.
 
-The Maintainability requirements are covered with our **Web Server Unit Tests** and our **REST API Request Validation Tests**.
+The **Maintainability** requirements are covered with our **[Web Server Unit Tests](https://github.com/Loriko/project_jetson/wiki/Web-Server-Unit-Tests)** and our **[REST API Request Validation Tests](https://github.com/Loriko/project_jetson/wiki/REST-API-Request-Validation-Tests)**.
 
 ## Formal Releases
 
