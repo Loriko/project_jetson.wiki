@@ -43,4 +43,22 @@ Currently testing the web services for our project.
 
 ## Test Run Report
 
+```
+NUnit3TestExecutor converted 16 of 16 NUnit test cases
+Failed   createAlertTest
+Failed   deleteAnAlertTest
+Failed   modifyExistingAlertTest
+Failed   createNewCameraTest
+Failed   deleteCameraTest
+Failed   createNewLocationTest
+Failed   deleteLocation
+Failed   modifyExistingLocationTest
+Failed   getNotificationWhenAlertConditionIsMetTest
+Failed   modifyUserDetailsTest
+
+NUnit Adapter 3.10.0.21: Test execution complete
+
+Total tests: 16. Passed: 5. Failed: 11. Skipped: 0.
+
+```
 
