@@ -50,6 +50,7 @@ Failed   deleteAnAlertTest
 Failed   modifyExistingAlertTest
 Failed   createNewCameraTest
 Failed   deleteCameraTest
+Failed   editCameraTest
 Failed   createNewLocationTest
 Failed   deleteLocation
 Failed   modifyExistingLocationTest
