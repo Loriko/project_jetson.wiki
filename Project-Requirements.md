@@ -83,9 +83,9 @@ The system consists of a platform to which users send information perceived by t
 
 |Id|Description|
 |-|-|
-|SCAL-CAMERA|The system must be able to simultaneously receive people sighting data from at least 50 camera systems each communicating with the system via their own communication channels.|
+|SCAL-CAMERA|The system must be able to simultaneously receive people sighting data from at least 25 camera systems each communicating with the system via their own communication channels.|
 
-These numbers were estimated considering that we believe we should be able support the needs of around 10 camera owners. If each camera owner has around 5 cameras to its name, then we need to support 50 camera systems sending the data they capture every few seconds (exact amount of seconds to be determined depending on what is realistically doable).
+These numbers were estimated considering that we believe we should be able support the needs of around 5 camera owners. If each camera owner has around 5 cameras to its name, then we need to support 25 camera systems sending the data they capture every few seconds (exact amount of seconds to be determined depending on what is realistically doable).
 
 ### Security Requirements
 
