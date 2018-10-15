@@ -32,8 +32,8 @@ Currently testing the web services for our project.
 | 8 | Modify a location | No |
 | 9 | Delete a location | No |
 | 10 | New notification when alert condition is met | No |
-| 11 | Create an alert | Yes |
-| 12 | Modify an alert | Yes |
+| 11 | Create an alert | No |
+| 12 | Modify an alert | No |
 | 13 | Delete an alert | No |
 | 14 | Retrieve all alerts for a user | Yes |
 | 15 | Authenticate user using username and password | Yes |
