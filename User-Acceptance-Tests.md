@@ -46,20 +46,15 @@ To perform the User Acceptance Tests, the client show be asked to perform the st
 |015| After following the steps described in test #001, the user will be at the camera details screen. There is a field on that screen which lists the last time that a stat was received for that camera. This gives the ping since he can use that time to identify whether that camera is online or offline. | Fail | PING |
 |016| When registering a camera on the camera registration form, the user can select to register a camera under the same room as another camera. If he clicks submit, the two cameras will become linked as belonging to the same room. He may then follow the steps described in test #001 to navigate to the "Camera Details" page, where he may see a button which when clicked will direct him to a page where he may see stats about the two cameras on the same graph. | ? | COLLIDE COLLIDE_PER |
 |017| After following the steps described in test #001, the user will be at the camera details screen. There, a card will display all the metadata about the camera like its resolution, the brand of the camera, the room where it was installed, the location where it was installed and more. | ? | CAMERA-META CAMERA-NAME |
-|019| When a use clicks on "Manage Camera" in the navigation bar, he will be directed to a page where he may modify information about his cameras. Only his own cameras should be displayed there and not the ones to which he only has view access. | Pass | CAMERA-OWNER |
-|020| Matches the data of number of people from a page with the http protocol to get data from the camera | Pass | CAMERA-PROTOCOL |
-|021| Matches the data of number of people from a page with the http protocol to get data from the camera, parses it into JSON then reads the data accordingly | Pass | CAMERA-FORMAT |
+|019| When a use clicks on "Manage Camera" in the navigation bar, he will be directed to a page where he may modify information about his cameras. Only his own cameras should be displayed there and not the ones to which he only has view access. | ? | CAMERA-OWNER |
+|020| When logged in as an administrator, under the "Administrative Functions" dropdown menu, the "Create Camera Key" option should be visible. When it is clicked, a form where a button titled "Create Camera Key" will appear. After clicking that button, a new camera key will be created and the user will be direct to a screen where the created API Key is displayed. | ? | CAMERAK-CREATE |
 
-### API Requirements Tests
+### Security Requirements Tests
 | Test Case ID | Test Description | Accepted /Rejected | Related Requirement ID |
 | ---| ---------------------------- | ----- | --------- |
-|022| Make a successful API call to the system | Pass | API |
-|023| Check if requests made with API response is a JSON object | Pass | API-FORMAT |
-|024| When user is requesting to access the API through the web interface their credentials they enter should be correct and checks if a successful API call is made by checking "STATUS=OK" | Pass | API-AUTHEN |
-|025| Checks if credentials entered results in a successful API call and checks "STATUS=OK" | Pass | API-UNAUTHO|
-|026| Makes a REST API call and checks that the query made successfully return a table field "numDetectedObjects" from the database | Pass | API-CURRENT |
-|027| Makes a REST API call and checks that the query made with looking by dateTime field in database, it should successfully return a table field "numDetectedObjects" from the database | Pass | API-QUERY |
-|028| Makes a REST API call and checks that the query made with looking by period in database, it should successfully return a table field "numDetectedObjects" from the database | Pass | API-AVG |
+|022| When using any browser (Chrome, Safari, Firefox) and navigation the web application's address, the browser should indicate that it is holding a secure connection to the application's server. | ? | INTR-PRTC |
+|023| When presented with a print-out of the information held for every user account inside the database, the password of every single user account should be encrypted. | ? | ENCRYPTION-PWD |
+|024| The user should create a camera with one account using the steps described in test #013. He should then sign out and log in as another user. If he selects the location where the camera he just registered was located, he should not be able to spot the newly created camera because he does not have view access to it. | ? | RESTRICT |
 
 ## Test Run Result
 There are X tests in total. Neither of them can be run currently. They can only be run by the client who is not available right now.
