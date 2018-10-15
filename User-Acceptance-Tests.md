@@ -35,19 +35,18 @@ To perform the User Acceptance Tests, the client show be asked to perform the st
 ### Alert Requirements Tests
 | Test Case ID | Test Description | Accepted /Rejected | Related Requirement ID |
 | ---| ---------------------------- | ----- | --------- |
-|011| Goes on user configurations and sets up contact information for alerts to user | Fail | ALERT |
-|012| There is an email field available for contacting users in configurations | Fail | ALERT-EMAIL |
-|013| Checks if email is sent user to alert user when user count is less than 10 on a camera page | Fail | ALERT-CFG|
+|011| The user can click on the "My Alerts" option of the navigation bar, which will forward him to a page where all of his currently created alerts are displayed. There, he can click on the alert creation button which will open a modal containing the alert creation form. This form asks him for the camera he wishes to set up the alert, what conditions should cause the alert to be triggered and how he wants to be notified that the alert was triggered. He can then click submit which will add the new alert to the list of existing alerts on the page. He can then click on the edit button next to this alert, which will open the alert editing modal where all the information entered about the alert is pre-filled in. He may modify some information regarding the alert and click submit, which will save the modified information about the alert | ? | ALERT, ALERT-CFG |
+|012| After performing the steps in #011 and selecting the alert to notify to user by email, after causing the alert to trigger by appearing on the camera associated with the alert, the user should open his emails. There, he will see that he has received an email telling him that his alert was triggered | ? | ALERT-EMAIL |
 
 ### Camera Management Requirements Tests
 | Test Case ID | Test Description | Accepted /Rejected | Related Requirement ID |
 | ---| ---------------------------- | ----- | --------- |
-|014| When user is logged in, they register a camera and that camera id and location would be sent to the database | Pass | RGSTR-CAMERA |
-|015| Goes through a location and checks to see the camera in all locations | Pass | CAMERA_LOC |
-|016| Checks all cameras of a location and checks underneath the camera whether the camera is online or offline | Fail | PING |
-|017| Checks when a user requests to make a merged graph with all the cameras data in a certain location plotted on a graph by checking all the inputs on the in the graph match each graphs input separately | Fail | COLLIDE|
-|018| When a user requests cameras to merge, it would make sure the cameras merged would belong to the user requesting a merge by checking the database for the user's cameras registered | Pass | COLLIDE_PER |
-|019| When a user clicks on see details of camera then the data presented should match the data in the database about the camera | Pass | CAMERA-META, CAMERA-OWNER, CAMERA-NAME |
+|013| On the navigation bar, a "Register Camera" option should be visible. Clicking that option will redirect the user to the camera registration form. He will then identify the camera he wishes to register by entering the Camera Key he was given to register his camera into the system. He will then fill in all the information on the form and click submit. This will register the camera and he may see it when he goes to the camera selection screen after going to the location selection screen and selecting the location where he located the camera | ? | RGSTR-CAMERA |
+|014| On the home screen, every location where the user has a camera is displayed. He can click on any of these locations. Doing so will display a camera selection screen where all the cameras available for that location are displayed. | ? | CAMERA_LOC |
+|015| After following the steps described in test #001, the user will be at the camera details screen. There is a field on that screen which lists the last time that a stat was received for that camera. This gives the ping since he can use that time to identify whether that camera is online or offline. | Fail | PING |
+|016| When registering a camera on the camera registration form, the user can select to register a camera under the same room as another camera. If he clicks submit, the two cameras will become linked as belonging to the same room. He may then follow the steps described in test #001 to navigate to the "Camera Details" page, where he may see a button which when clicked will direct him to a page where he may see stats about the two cameras on the same graph. | ? | COLLIDE COLLIDE_PER |
+|017| After following the steps described in test #001, the user will be at the camera details screen. There, a card will display all the metadata about the camera like its resolution, the brand of the camera, the room where it was installed, the location where it was installed and more. | ? | CAMERA-META CAMERA-NAME |
+|019| When a use clicks on "Manage Camera" in the navigation bar, he will be directed to a page where he may modify information about his cameras. Only his own cameras should be displayed there and not the ones to which he only has view access. | Pass | CAMERA-OWNER |
 |020| Matches the data of number of people from a page with the http protocol to get data from the camera | Pass | CAMERA-PROTOCOL |
 |021| Matches the data of number of people from a page with the http protocol to get data from the camera, parses it into JSON then reads the data accordingly | Pass | CAMERA-FORMAT |
 
