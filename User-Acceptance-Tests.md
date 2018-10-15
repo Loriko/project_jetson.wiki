@@ -14,14 +14,14 @@ To run these tests, the system should be running and the proper testing data sho
 To perform the User Acceptance Tests, the client show be asked to perform the steps denoted in the test and then be asked whether or not what he just did satisfies the related requirement
 
 ### Main Functionality Tests
-| Test Case ID | Test Description | Accepted/Rejected | Related Requirement ID |
+| Test Case ID | Test Description | Accepted / Rejected | Related Requirement ID |
 | ---| ---------------------------- | ----- | --------- |
 |001| After selecting the location, then the camera, the user can get a quick overview of the details regarding this camera and the stats it received in the last 30 minutes. | ? | PURPOSE, CURRENT |
 |002| After performing the steps in test #001, the user can click on "Camera Statistics" to view statistics about the camera over a longer period of time | ? | HISTORY-GRAPH HISTORY |
 |003| After performing the steps in test #002, the user can click on "Custom", which will cause a date period selector to appear. He can then select a date using this selector which will cause the graph displayed to only include stats with timestamps that are between the selected time period. | ? | QUERY |
 
 ### User Management Tests
-| Test Case ID | Test Description | Accepted/Rejected | Related Requirement ID |
+| Test Case ID | Test Description | Accepted / Rejected | Related Requirement ID |
 | ---| ---------------------------- | ----- | --------- |
 |004| When logged in as an administrator, under the "Administrative Functions" dropdown menu, the "Create User Account" option should be visible. When it is clicked, a user creation form should appear. After filling in the data and clicking submit, a user account will be created. | ? | ACT-CREATE |
 |005| When logged in as an administrator, under the "Administrative Functions" dropdown menu, the "Create API Key" option should be visible. When it is clicked, a page presenting a single button should appear. When this button is pressed, a page will be returned inside which data about the API Key that was just created will be returned. | ? | APIK-Create |
@@ -33,14 +33,14 @@ To perform the User Acceptance Tests, the client show be asked to perform the st
 |011| When a user that is not logged in navigates to the web application's address, he should be presented the Sign In page. He can then select "Forgot your password?", which will present him with a modal where he will be asked to enter his email address. After filling in his email address, an email containing a link to set up a new password will be emailed to him. If he opens his emails and opens the password reset link, he will be presented with a password modification form where he will be asked to enter his new password twice. After doing so, his password will be changed. He should sign out and verify he can sign in using this new password. | ? | PWD-RESET |
 
 ### Alert Requirements Tests
-| Test Case ID | Test Description | Accepted/Rejected | Related Requirement ID |
+| Test Case ID | Test Description | Accepted / Rejected | Related Requirement ID |
 | ---| ---------------------------- | ----- | --------- |
 |011| Goes on user configurations and sets up contact information for alerts to user | Fail | ALERT |
 |012| There is an email field available for contacting users in configurations | Fail | ALERT-EMAIL |
 |013| Checks if email is sent user to alert user when user count is less than 10 on a camera page | Fail | ALERT-CFG|
 
 ### Camera Management Requirements Tests
-| Test Case ID | Test Description | Accepted/Rejected | Related Requirement ID |
+| Test Case ID | Test Description | Accepted / Rejected | Related Requirement ID |
 | ---| ---------------------------- | ----- | --------- |
 |014| When user is logged in, they register a camera and that camera id and location would be sent to the database | Pass | RGSTR-CAMERA |
 |015| Goes through a location and checks to see the camera in all locations | Pass | CAMERA_LOC |
@@ -52,7 +52,7 @@ To perform the User Acceptance Tests, the client show be asked to perform the st
 |021| Matches the data of number of people from a page with the http protocol to get data from the camera, parses it into JSON then reads the data accordingly | Pass | CAMERA-FORMAT |
 
 ### API Requirements Tests
-| Test Case ID | Test Description | Accepted/Rejected | Related Requirement ID |
+| Test Case ID | Test Description | Accepted / Rejected | Related Requirement ID |
 | ---| ---------------------------- | ----- | --------- |
 |022| Make a successful API call to the system | Pass | API |
 |023| Check if requests made with API response is a JSON object | Pass | API-FORMAT |
