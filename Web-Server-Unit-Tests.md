@@ -14,8 +14,32 @@ All unit tests are written in C#.
 Since these are the most automatable tests in our system, they are ran using TravisCI every time a commit is pushed to a remote branch on a build server. Any issue found with these tests will block the merging of that remote branch into master.
 
 ## Prerequisites
-There are no prerequisites for these tests, other than having the proper development environment set up for the Web Server.
+Have a development environment set up for the Web Server.
 
 ## Test Scenarios
 
+Currently testing the web services for our project. 
+
+| Scenario Number | Scenario under test | Implemented |
+| --- | ---| --- |
+| 1 | Selecting a camera and retrieving the information related to that camera | Yes |
+| 2 | Creating a new camera | No |
+| 3 | Deleting a camera | No |
+| 4 | Modify camera details | No |
+| 5 | Get graph statistics of a camera within a date time range | Yes |
+| 6 | Retrieve all locations associated with a user | Yes |
+| 7 | Create a new location | Yes |
+| 7 | Create a new location | Yes |
+| 8 | New notification when alert condition is met | No |
+| 9 | Create an alert | Yes |
+| 10 | Modify an alert | Yes |
+| 11 | Delete an alert | No |
+| 12 | Retrieve all alerts for a user | Yes |
+| 13 | Authenticate user using username and password | Yes |
+| 14 | Change user profile | No |
+
+
+
 ## Test Run Report
+
+
