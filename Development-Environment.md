@@ -55,9 +55,25 @@ Install MySql from the instructions in the following youtube video:
 Name of Database: jetson
 
 
-### Embedded System:
+### Image Recognition System:
 
-The actual embedded system is delayed until the group gets its hand on the Jetson TK2 board. In the meantime, we use some Python scripts which emulate multiple embedded systems each sending randomly generated data to the back-end (This emulator corresponds to the training environment mentioned below).
+The Jetson TX2 Board was packaged for us by the graduate student of the client with all the necessary Python packages and model files required to launch the image recognition sequence. The following must still be done however:
+
+1. Clone "Model Streamer" Bitbucket repository somewhere on the file system.
+2. Modify the repositories config file located inside `mlrunners/config/test/tf_objdet_on_vid.json` to include a section at the root of the JSON file containing the following:
+
+```json
+"stats_sender_params": {
+    "comment": "Location of the web server",
+    "destination_address": "http://x.x.x.x:port",
+    "comment": "Camera key identifying the camera under the system",
+    "camera_key": "XXXYYYYZZZ",
+    "comment": "API Key authenticating the sender",
+    "api_key": "XXXYYYYZZZ"
+}
+```
+
+3. Run the ``run.sh`` file located on the board's desktop
 
 ### Training Environment: 
 We have built a facade that the embedded system will need to comply with in order to integrate with the other modules. In the first phase of the development, a stub filling out the role of the embedded system will be used to send fake camera footage data to the back end so that the rest of the system can be developed without being held up by the development progress of the embedded system.
