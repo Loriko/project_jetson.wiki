@@ -16,8 +16,12 @@ These tests should be run before every release and after every change vaguely re
 2. Postman must be installed and running and the Postman Collection (https://github.com/Loriko/project_jetson/blob/Milestone4_API_Postman_Tests/Testing/API%20Postman%20Tests/Postman%20Tests/API_DataReceival_Tests.postman_collection.json) must be imported for use.
 3. The MySQL Database must have three valid cameras with the following camera keys (within quotes): "AFRJNILIJHRU", "HGTIBNERMESD" and "EPOVHTRKMQZU".
 4. An invalid camera key must be used in certain tests, meaning that a string value that is not in the MySQL database as a camera_key attribute should be used.
-5. An API Key must be defined in the MySQL database and the unsalted/unhashed version must be used in all tests.
-6. An API Key (not in MySQL database) must be available to use for scenario 6.
+5. A user with id=1 must be in the database.
+6. A salted and hashed API Key with the following attributes must be in the database:
+6.1. user_id: *1*
+6.2. api_key: *91C6236CC7EFCE5A419AAD80A673A295*
+6.3. salt: *O98Qpv2QUGeRy*
+7. The tests must use the plain text version of the API Key: *IfpAF92lLGjU2PUUe3EicFSM513K0zDMVRi5SFwBhfF*
 
 ## Test Scenarios
 
