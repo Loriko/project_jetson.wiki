@@ -17,11 +17,12 @@ These tests should be run before every release and after every change vaguely re
 3. The MySQL Database must have three valid cameras with the following camera keys (within quotes): "AFRJNILIJHRU", "HGTIBNERMESD" and "EPOVHTRKMQZU".
 4. An invalid camera key must be used in certain tests, meaning that a string value that is not in the MySQL database as a camera_key attribute should be used.
 5. A user with id=1 must be in the database.
+
 6. A salted and hashed API Key with the following attributes must be in the database:
-6.1. user_id: *1*
-6.2. api_key: *91C6236CC7EFCE5A419AAD80A673A295*
-6.3. salt: *O98Qpv2QUGeRy*
-7. The tests must use the plain text version of the API Key: *IfpAF92lLGjU2PUUe3EicFSM513K0zDMVRi5SFwBhfF*
+	6.1. user_id: **1**
+	6.2. api_key: **91C6236CC7EFCE5A419AAD80A673A295**
+	6.3. salt: **O98Qpv2QUGeRy**
+7. The tests must use the plain text version of the API Key: **IfpAF92lLGjU2PUUe3EicFSM513K0zDMVRi5SFwBhfF**
 
 ## Test Scenarios
 
