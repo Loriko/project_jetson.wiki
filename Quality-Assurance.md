@@ -5,7 +5,7 @@ Our quality assurance process must ensure that both our functional and non funct
 
 The functional requirements of our project can be found on our [Requirements Page](https://github.com/Loriko/project_jetson/wiki/Project-Requirements#functional-requirements).
 
-The **Functional** requirements are covered with our **[User Acceptance Tests](https://github.com/Loriko/project_jetson/wiki/User-Acceptance-Tests)**, our **[Selenium Regression Tests](https://github.com/Loriko/project_jetson/wiki/Selenium-Regression-Tests)**, our **[Image Recognition System Integration Tests](https://github.com/Loriko/project_jetson/wiki/Image-Recognition-System-Integration-Tests)** and our **[REST API Request Validation Tests](https://github.com/Loriko/project_jetson/wiki/REST-API-Request-Validation-Tests)**.
+The **Functional** requirements are covered with our **[User Acceptance Tests](https://github.com/Loriko/project_jetson/wiki/User-Acceptance-Tests)**, our **[Selenium Regression Tests](https://github.com/Loriko/project_jetson/wiki/Selenium-Regression-Tests)**, our **[Image Recognition System Integration Tests](https://github.com/Loriko/project_jetson/wiki/Image-Recognition-System-Integration-Tests)**, our **[Web Server Unit Tests](https://github.com/Loriko/project_jetson/wiki/Web-Server-Unit-Tests)** and our **[REST API Request Validation Tests](https://github.com/Loriko/project_jetson/wiki/REST-API-Request-Validation-Tests)**.
 
 ### Non-Functional Requirements Strategy
 
@@ -19,11 +19,11 @@ They are divided within 4 groups:
 
 The **Scalability** requirements are covered with our **[REST API Scalability Tests](https://github.com/Loriko/project_jetson/wiki/REST-API-Scalability-Tests)**.
 
-The **Usability** requirements are covered with our **[User Acceptance Tests](https://github.com/Loriko/project_jetson/wiki/User-Acceptance-Tests)**.
+The **Usability** requirements are covered with our **[User Acceptance Tests](https://github.com/Loriko/project_jetson/wiki/User-Acceptance-Tests)** which take verify that the user finds the system pleasant to use.
 
 The **Security** requirements are objective and do not require their own dedicated test suite. They are sufficiently covered with our **[User Acceptance Tests](https://github.com/Loriko/project_jetson/wiki/User-Acceptance-Tests)**.
 
-The **Maintainability** requirements are covered with our **[Web Server Unit Tests](https://github.com/Loriko/project_jetson/wiki/Web-Server-Unit-Tests)** which ensures both the functionality of the functions being tested but also forces us to write maintainable code.
+The **Maintainability** requirements are covered with our **[Web Server Unit Tests](https://github.com/Loriko/project_jetson/wiki/Web-Server-Unit-Tests)** which force us to write maintainable code and give us a quick automated sanity check of the application whenever we make a commit with the help of Travis CI.
 
 ## Formal Releases
 
