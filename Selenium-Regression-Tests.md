@@ -42,17 +42,21 @@ Install Node.js then after installation run the following:
 ## Test Run Report
 ```
 Sanity
-    ✓ Login (380ms)
-    ✓ Locations all visible (181ms)
-    ✓ Check camera rooms in location (176ms)
-    ✓ Check camera info page (498ms)
-    ✓ Check Graph page (862ms)
-    ✓ Users camera shown on manage camera page (192ms)
-    ✓ Go to Alert page (166ms)
+    ✓ Login (450ms)
+    ✓ Locations all visible (156ms)
+    ✓ Check camera rooms in location (188ms)
+    ✓ Check camera info page (737ms)
+    ✓ Check Graph page (342ms)
+    ✓ Users camera shown on manage camera page (1179ms)
+    ✓ Check manage locations (165ms)
+    ✓ Locations in manage locations
+    ✓ Open Notifications (153ms)
+    ✓ Go to Alert page (204ms)
     ✓ Check alerts
-    ✓ Check profile dropdown (2098ms)
-    ✓ Sign out (168ms)
+    ✓ Check profile dropdown (2117ms)
+    ✓ Check open modify Personal settings (2198ms)
+    ✓ Sign out (2209ms)
 
 
-  10 passing (6s)
+  14 passing (13s)
 ```
