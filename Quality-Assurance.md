@@ -23,7 +23,7 @@ The **Usability** requirements are covered with our **[User Acceptance Tests](ht
 
 The **Security** requirements are objective and do not require their own dedicated test suite. They are sufficiently covered with our **[User Acceptance Tests](https://github.com/Loriko/project_jetson/wiki/User-Acceptance-Tests)**.
 
-The **Maintainability** requirements are covered with our **[Web Server Unit Tests](https://github.com/Loriko/project_jetson/wiki/Web-Server-Unit-Tests)**.
+The **Maintainability** requirements are covered with our **[Web Server Unit Tests](https://github.com/Loriko/project_jetson/wiki/Web-Server-Unit-Tests)** which ensures both the functionality of the functions being tested but also forces us to write maintainable code.
 
 ## Formal Releases
 
