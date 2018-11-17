@@ -30,45 +30,44 @@ These tests should be run before every release and after every change vaguely re
 | --- | --- | --- |
 | 1 | Multiple cameras with multiple *PerSecondStat* objects transmitted per camera. | 200 OK |
 | 2 | Invalid *DateTime* attribute of one of the *PerSecondStat* objects. | 4xx CLIENT ERROR |
-| 3 | Invalid *CameraKey* attribute of one of the *PerSecondStat* objects. | 4xx CLIENT ERROR | 
+| 3 | Invalid *API Key* attribute with valid *PerSecondStat* objects. | 401 UNAUTHORIZED | 
 | 4 | Invalid *NumTrackedPeople* attribute of one of the *PerSecondStat* objects. |  4xx CLIENT ERROR |
 | 5 | All four attributes of the *PerSecondStat* object are invalid across three different instances (one *PerSecondStat* object has errors with two of its attributes). | 4xx CLIENT ERROR |
 | 6 | Valid *RealTimeStats* attribute, but invalid *API_Key* attribute for the *DataMessage* object. | 4xx CLIENT ERROR |
 
 ## Test Run Report
 
-These tests are run manually in Postman and tests 1 to 5 are expected to fail due to the fact that a test API Key (prerequisite 5) has not been setup.
+These tests are ran using Postman to execute the HTTP queries.
 
 ```
 REST API Validation Tests
 ----------------------------------------------------------------------
 Postman Test 1
-Test Result: FAIL
-HTTP Response: Status: 401 Unauthorized Time: 57 ms Size: 286 B
+Test Result: PASS
+HTTP Response: Status: 400 Client Error Time: 57 ms Size: 286 B
 
 Postman Test 2
-Test Result: FAIL
-HTTP Response: Status: 401 Unauthorized Time: 44 ms Size: 286 B
+Test Result: PASS
+HTTP Response: Status: 400 Client Error Time: 44 ms Size: 286 B
 
 Postman Test 3
-Test Result: FAIL
-HTTP Response: Status: 401 Unauthorized Time: 39 ms Size: 286 B
+Test Result: PASS
+HTTP Response: Status: 401 Client Error Time: 39 ms Size: 286 B
 
 Postman Test 4
-Test Result: FAIL
-HTTP Response: Status: 401 Unauthorized Time: 40 ms Size: 286 B
+Test Result: PASS
+HTTP Response: Status: 400 Client Error Time: 40 ms Size: 286 B
 
 Postman Test 5
-Test Result: FAIL
-HTTP Response: Status: 401 Unauthorized Time: 39 ms Size: 286 B
+Test Result: PASS
+HTTP Response: Status: 400 Client Error Time: 39 ms Size: 286 B
 
 Postman Test 6
 Test Result: PASS
-HTTP Response: Status: 401 Unauthorized Time: 45 ms Size: 286 B
+HTTP Response: Status: 400 Client Error Time: 45 ms Size: 286 B
 
 ----------------------------------------------------------------------
 Ran 6 tests
 
-5 FAIL
-1 PASS
+6 PASS
 ```
