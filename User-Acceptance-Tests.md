@@ -57,4 +57,32 @@ To perform the User Acceptance Tests, the client show be asked to perform the st
 |024| The user should create a camera with one account using the steps described in test #013. He should then sign out and log in as another user. If he selects the location where the camera he just registered was located, he should not be able to spot the newly created camera because he does not have view access to it. | ? | RESTRICT |
 
 ## Test Run Result
-There are X tests in total. Neither of them can be run currently. They can only be run by the client who is not available right now.
+This test run report was manually prepared in a console-like format so that it matches the look of our other test run reports.
+
+```
+Test Results:
+test #1 view_30_minute_stats: NOT RUNNABLE
+test #2 view_older_period_stats: NOT RUNNABLE
+test #3 view_custom_period_stats: NOT RUNNABLE
+test #4 create_user: OK
+test #5 create_api_key: OK
+test #6 change_password: OK
+test #7 sign_in: OK
+test #8 sign_out: OK
+test #9 share_camera: NOT RUNNABLE
+test #10 change_personal_settings: OK
+test #11 password_reset: NOT RUNNABLE
+test #12 setup_alert: OK
+test #13 email_alert: NOT RUNNABLE
+test #14 register_camera: NOT RUNNABLE
+test #15 view_cameras_for_location: OK
+test #16 view_ping: NOT RUNNABLE
+test #17 view_same_room_cameras: NOT RUNNABLE
+test #18 view_camera_information: OK
+test #19 view_owned_cameras: OK
+test #20 create_camera_key: NOT RUNNABLE
+test #21 secure_connection: NOT RUNNABLE
+test #22 encrypted_password: OK
+test #23 restrict_camera_access: NOT RUNNABLE
+test #24 view_per_second_frame: NOT RUNNABLE
+```
