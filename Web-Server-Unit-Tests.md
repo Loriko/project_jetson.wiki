@@ -23,13 +23,13 @@ Currently testing the web services for our project.
 | Scenario Number | Scenario under test | Implemented |
 | --- | ---| --- |
 | 1 | Selecting a camera and retrieving the information related to that camera | Yes |
-| 2 | Creating a new camera | No |
-| 3 | Deleting a camera | No |
+| 2 | Creating a new camera | Yes |
+| 3 | Creating a new camera key | Yes |
 | 4 | Modify camera details | No |
 | 5 | Get graph statistics of a camera within a date time range | Yes |
 | 6 | Retrieve all locations associated with a user | Yes |
-| 7 | Create a new location | No|
-| 8 | Modify a location | No |
+| 7 | Create a new location | Yes|
+| 8 | Modify a location | Yes |
 | 9 | Delete a location | No |
 | 10 | New notification when alert condition is met | No |
 | 11 | Create an alert | No |
@@ -37,7 +37,7 @@ Currently testing the web services for our project.
 | 13 | Delete an alert | No |
 | 14 | Retrieve all alerts for a user | Yes |
 | 15 | Authenticate user using username and password | Yes |
-| 16 | Change user profile | No |
+| 16 | Change user profile | Yes |
 
 
 
