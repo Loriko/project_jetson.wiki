@@ -5,7 +5,7 @@ Our quality assurance process must ensure that both our functional and non funct
 
 The functional requirements of our project can be found on our [Requirements Page](https://github.com/Loriko/project_jetson/wiki/Project-Requirements#functional-requirements).
 
-The **Functional** requirements are covered with our **[User Acceptance Tests](https://github.com/Loriko/project_jetson/wiki/User-Acceptance-Tests)**, our **[Selenium UI Tests](https://github.com/Loriko/project_jetson/wiki/Selenium-Regression-Tests)**, our **[Image Recognition System Integration Tests](https://github.com/Loriko/project_jetson/wiki/Image-Recognition-System-Integration-Tests)**, our **[Web Server Unit Tests](https://github.com/Loriko/project_jetson/wiki/Web-Server-Unit-Tests)** and our **[REST API Request Validation Tests](https://github.com/Loriko/project_jetson/wiki/REST-API-Request-Validation-Tests)**.
+The **Functional** requirements are covered with our **[User Acceptance Tests](https://github.com/Loriko/project_jetson/wiki/User-Acceptance-Tests)**, our **[Selenium UI Tests](https://github.com/Loriko/project_jetson/wiki/Selenium-UI-Tests)**, our **[Image Recognition System Integration Tests](https://github.com/Loriko/project_jetson/wiki/Image-Recognition-System-Integration-Tests)**, our **[Web Server Unit Tests](https://github.com/Loriko/project_jetson/wiki/Web-Server-Unit-Tests)** and our **[REST API Request Validation Tests](https://github.com/Loriko/project_jetson/wiki/REST-API-Request-Validation-Tests)**.
 
 ### Non-Functional Requirements Strategy
 
