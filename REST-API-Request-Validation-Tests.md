@@ -30,10 +30,10 @@ These tests should be run before every release and after every change vaguely re
 | --- | --- | --- |
 | 1 | Multiple cameras with multiple *PerSecondStat* objects transmitted per camera. | 200 OK |
 | 2 | Invalid *DateTime* attribute of one of the *PerSecondStat* objects. | 4xx CLIENT ERROR |
-| 3 | Invalid *CameraKey* attribute of one of the *PerSecondStat* objects. | 401 UNAUTHORIZED | 
+| 3 | Invalid *CameraKey* attribute of one of the *PerSecondStat* objects. | 4xx CLIENT ERROR | 
 | 4 | Invalid *NumTrackedPeople* attribute of one of the *PerSecondStat* objects. |  4xx CLIENT ERROR |
 | 5 | All four attributes of the *PerSecondStat* object are invalid across three different instances (one *PerSecondStat* object has errors with two of its attributes). | 4xx CLIENT ERROR |
-| 6 | Valid *RealTimeStats* attribute, but invalid *API_Key* attribute for the *DataMessage* object. | 4xx CLIENT ERROR |
+| 6 | Valid *RealTimeStats* attribute, but invalid *API_Key* attribute for the *DataMessage* object. | 401 UNAUTHORIZED |
 
 ## Test Run Report
 
