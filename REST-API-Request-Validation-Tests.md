@@ -35,4 +35,8 @@ These tests should be run before every release and after every change vaguely re
 | 5 | All four attributes of the *PerSecondStat* object are invalid across three different instances (one *PerSecondStat* object has errors with two of its attributes). | 400 Bad Request |
 | 6 | Valid *RealTimeStats* attribute, but invalid *API_Key* attribute for the *DataMessage* object. | 401 Unauthorized |
 
+## Test Run Report
+
+Right-Click, Open in New Tab to view enlarged version of image.
+
 ![Postman Run Report](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/test%20results/Postman_Collection_Test_Results.png)
