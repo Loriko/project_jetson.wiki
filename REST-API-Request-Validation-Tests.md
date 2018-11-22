@@ -35,39 +35,4 @@ These tests should be run before every release and after every change vaguely re
 | 5 | All four attributes of the *PerSecondStat* object are invalid across three different instances (one *PerSecondStat* object has errors with two of its attributes). | 400 Bad Request |
 | 6 | Valid *RealTimeStats* attribute, but invalid *API_Key* attribute for the *DataMessage* object. | 401 Unauthorized |
 
-## Test Run Report
-
-These tests are ran using Postman to execute the HTTP queries.
-
-```
-REST API Validation Tests
-----------------------------------------------------------------------
-Postman Test 1
-Test Result: PASS
-HTTP Response: Status: 400 Client Error Time: 57 ms Size: 286 B
-
-Postman Test 2
-Test Result: PASS
-HTTP Response: Status: 400 Client Error Time: 44 ms Size: 286 B
-
-Postman Test 3
-Test Result: PASS
-HTTP Response: Status: 400 Client Error Time: 39 ms Size: 286 B
-
-Postman Test 4
-Test Result: PASS
-HTTP Response: Status: 400 Client Error Time: 40 ms Size: 286 B
-
-Postman Test 5
-Test Result: PASS
-HTTP Response: Status: 400 Client Error Time: 39 ms Size: 286 B
-
-Postman Test 6
-Test Result: PASS
-HTTP Response: Status: 401 Unauthorized Time: 45 ms Size: 286 B
-
-----------------------------------------------------------------------
-Ran 6 tests
-
-6 PASS
-```
+![Postman Run Report](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/test%20results/Postman_Collection_Test_Results.png)
