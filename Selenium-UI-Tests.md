@@ -47,16 +47,20 @@ Sanity
     ✓ Check camera rooms in location (188ms)
     ✓ Check camera info page (737ms)
     ✓ Check Graph page (342ms)
+    ✓ Check if user can view all graphs (333ms)
     ✓ Users camera shown on manage camera page (1179ms)
+    ✓ Check if user can edit camera information (269ms)
+    ✓ Check if user can successfully add camera (1774ms)
     ✓ Check manage locations (165ms)
     ✓ Locations in manage locations
     ✓ Open Notifications (153ms)
     ✓ Go to Alert page (204ms)
-    ✓ Check alerts
+    ✓ Check alerts (372ms)
+    ✓ Check create alert (1953ms)
     ✓ Check profile dropdown (2117ms)
     ✓ Check open modify Personal settings (2198ms)
     ✓ Sign out (2209ms)
 
 
-  14 passing (13s)
+  18 passing (17s)
 ```
