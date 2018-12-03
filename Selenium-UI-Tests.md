@@ -26,18 +26,18 @@ Install Node.js then after installation run the following:
 | 3 | Goes to location's cameras available and checks if the cameras displayed on the page belong to the current user signed in from the database | Yes |
 | 4 | Goes to a specific camera to check if the information of the camera is displayed on webpage and matches the values from the database | Yes |
 | 5 | Goes to a camera's statistics and trends page to see if the page and values on the page displayed match those of the database | Yes |
-| 6 | Checks the data of the graphs displayed of a camera to see if they match the values from the database | No |
+| 6 | Checks the data of the graphs displayed of a camera to see if they match the values from the database | Yes |
 | 7 | Goes to user's 'Manage Cameras' page to check if the displayed cameras belong to the current user signed in, from the database | Yes |
-| 8 | Check to see if a user can successfully edit their camera information that belongs to them | No |
-| 9 | Check to see if a user can successfully add a camera to their camera page only if the administration provided a camera key to them | No |
+| 8 | Check to see if a user can successfully edit their camera information that belongs to them | Yes |
+| 9 | Check to see if a user can successfully add a camera to their camera page only if the administration provided a camera key to them | Yes |
 | 10 | Go to camera alert page to see if there should be alerts set up for the current user signed in by checking the database | Yes |
-| 11 | Check if creating an alert is successful | No |
-| 12 | Check if creating an alert results in user getting a notification or email (Depending on the method user chooses) | No |
-| 13 | Check notifications tab in the navigation bar to see if notifications of current user match database values of notifications | No |
+| 11 | Check if creating an alert is successful | Yes |
+| 12 | Check if creating an alert results in user getting a notification or email (Depending on the method user chooses) | Yes |
+| 13 | Check notifications tab in the navigation bar to see if notifications of current user match database values of notifications | Yes |
 | 14 | Check profile tab to see if there is a modify personal settings button and a sign out button | Yes |
-| 15 | Check if modifying user's personal settings is done successfully | No |
-| 16 | After creating alert, check if user can edit the settings of the alert created | No |
-| 17 | After creating alert, check if user can delete the alert successfully | No |
+| 15 | Check if modifying user's personal settings is done successfully | Yes |
+| 16 | After creating alert, check if user can edit the settings of the alert created | Yes |
+| 17 | After creating alert, check if user can delete the alert successfully | Yes |
 | 18 | Sign out from current user session | Yes |
 ## Test Run Report
 ```
