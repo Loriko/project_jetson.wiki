@@ -2,12 +2,28 @@
 
 Reference: https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/linux-nginx?view=aspnetcore-2.1&tabs=aspnetcore2x
 
+### Install Git
+
+> yum install git
+
+### Clone the Project Repository
+
+> git clone https://github.com/Loriko/project_jetson.git
+
+### Install Wget
+
+> yum install wget
+
 ### Install .Net Core 2.0 Runtime
 
 > sudo rpm -Uvh https://packages.microsoft.com/config/rhel/7/packages-microsoft-prod.rpm  
 > sudo yum update  
 > sudo yum install libunwind libicu  
 > sudo yum install dotnet-hosting-2.0.9  
+
+### Install .NET 2.1 SDK
+
+> sudo yum install dotnet-sdk-2.1
 
 ### Publish the project
 
@@ -47,9 +63,11 @@ stopsignal=INT
 
 > wget http://repo.mysql.com/mysql-community-release-el7-5.noarch.rpm  
 > sudo rpm -ivh mysql-community-release-el7-5.noarch.rpm  
-> yum update
-> yum install mysql-server
-> sudo systemctl start mysqld  
+> yum update 
+
+> yum install mysql-server 
+
+> sudo systemctl start mysqld
 
 ### Initialize MySQL with the schema and Initial Data
 
