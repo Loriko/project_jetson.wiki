@@ -16,6 +16,12 @@ Since these are the most automatable tests in our system, they are ran using Tra
 ## Prerequisites
 Have a development environment set up for the Web Server.
 
+## How To Run?
+0. Visual Studio must be installed with all dependencies for the BackEnd application to run.
+1. Open the Project Jetson Backend: "...\GitHub\project_jetson\BackEnd\BackEnd.sln"
+2. Click Test -> Run -> All Tests
+3. Ensure that all unit tests from both the "WebAPI-UnitTests" and "WebServer-UnitTests" projects were run. 
+
 ## Test Scenarios
 
 Currently testing the web services for our project. 
