@@ -24,6 +24,21 @@ These tests should be run before every release and after every change vaguely re
 	6.3. salt: **O98Qpv2QUGeRy**
 7. The tests must use the plain text version of the API Key: **IfpAF92lLGjU2PUUe3EicFSM513K0zDMVRi5SFwBhfF**
 
+## How To Run?
+0. Visual Studio must be installed with all dependencies for the BackEnd application to run. 
+1. Install Postman: https://www.getpostman.com/
+2. Launch Postman
+3. Open the Project Jetson Backend: "...\GitHub\project_jetson\BackEnd\BackEnd.sln"
+4. Click the Debug/Play button in Visual Studio.
+5. File -> Import
+6. Navigate to: "...\GitHub\project_jetson\Testing\API Postman Tests\Postman Tests"
+7. Select "API_DataReceival_Tests.postman_collection.json" and click open.
+8. Hover on the "API_DataReceival_Tests" collection.
+9. Click the Play button that appears.
+10. Click the Run button that appears.
+11. The Collection Runner will open the collection of tests.
+12. Click "Run API_DataRece..."
+
 ## Test Scenarios
 
 | Postman Collection Test # | Scenario Under Test | Http Response Expected |
