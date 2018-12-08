@@ -69,7 +69,11 @@ stopsignal=INT
 
 > mysql -u root < "ALTER USER 'root'@'localhost' IDENTIFIED BY 'password';"
 > mysql -u root < PATH TO JETSON_SCHEMA SQL FILE  
-> mysql -u root jetson <  PATH_TO_JETSON_INITIAL_DATA_SQL_FILE  
+> mysql -u root jetson <  PATH_TO_JETSON_INITIAL_DATA_SQL_FILE
+
+### Set MySQL password to match whatever password is specified in the connection string in the config file: publish/appsettings.Release.json
+
+> SET PASSWORD FOR 'root'@'localhost' = PASSWORD('password');
 
 ### Change MySQL to not use case sensitive tablenames
 
