@@ -52,18 +52,26 @@ Change the database credentials and email password to the correct values.
 
 #Add the following:  
 ```
+[unix_http_server]
+file=/tmp/supervisor.sock   ; the path to the socket file
+[supervisord]
+logfile=/tmp/supervisord.log ; main log file; default $CWD/supervisord.log
+loglevel=info                ; log level; default info; others: debug,warn,trace
+minprocs=200           
 [program:BackEndServer]  
 command=/usr/bin/dotnet BackEndServer.dll  
-directory=_<directory to the published folder>_ e.g. /home/az-user/publish  
+directory=/root/publish ; repository where published project is located
 autostart=true  
 autorestart=true  
 stderr_logfile=/var/log/dotnet.err.log  
 stdout_logfile=/var/log/dotnet.out.log  
-environment=ASPNETCORE_ENVIRONMENT=Release  
+environment=ASPNETCORE_ENVIRONMENT=Release,ASPNETCORE_URLS="http://*:80/"
 stopsignal=INT  
-[supervisord]  
 [supervisorctl]
+serverurl=unix:///tmp/supervisor.sock ; use a unix:// URL  for a unix socket
 ```
+
+Make sure the directory option of the [program:BackEndServer] section refers to a valid path to a published BackEndServer repository.
 
 ### Initialize MySQL with the schema and Initial Data
 
