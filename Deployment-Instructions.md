@@ -2,6 +2,9 @@
 
 Reference: https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/linux-nginx?view=aspnetcore-2.1&tabs=aspnetcore2x
 
+### Set Timezone to EST
+> timedatectl set-timezone 'America/Toronto'
+
 ### Install Git
 
 > yum install git
