@@ -50,7 +50,7 @@ Change the database credentials and email password to the correct values.
 
 > sudo vi /etc/supervisord.conf  
 
-#Add the following:  
+Add the following:  
 ```
 [unix_http_server]
 file=/tmp/supervisor.sock   ; the path to the socket file
