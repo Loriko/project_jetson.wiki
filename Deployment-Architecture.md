@@ -1,5 +1,5 @@
 ## Deployment diagram
-![Deployment Diagram](https://raw.githubusercontent.com/Loriko/group2049-project/master/documentation/diagrams/png/deploymentDiagram.jpg)
+![Deployment Diagram](https://raw.githubusercontent.com/Loriko/project_jetson/master/documentation/diagrams/png/deploymentDiagram.jpg)
 
 ## Key Notes
 * Note for HTTP/HTTPS (connections in deployment diagram): These must be requests/responses with only JSON within the body.
