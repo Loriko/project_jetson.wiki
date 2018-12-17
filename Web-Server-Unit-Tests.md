@@ -31,16 +31,16 @@ Currently testing the web services for our project.
 | 1 | Selecting a camera and retrieving the information related to that camera | Yes |
 | 2 | Creating a new camera | Yes |
 | 3 | Creating a new camera key | Yes |
-| 4 | Modify camera details | No |
+| 4 | Modify camera details | Yes |
 | 5 | Get graph statistics of a camera within a date time range | Yes |
 | 6 | Retrieve all locations associated with a user | Yes |
 | 7 | Create a new location | Yes|
 | 8 | Modify a location | Yes |
-| 9 | Delete a location | No |
-| 10 | New notification when alert condition is met | No |
-| 11 | Create an alert | No |
-| 12 | Modify an alert | No |
-| 13 | Delete an alert | No |
+| 9 | Delete a location | Yes |
+| 10 | New notification when alert condition is met | Yes |
+| 11 | Create an alert | Yes |
+| 12 | Modify an alert | Yes |
+| 13 | Delete an alert | Yes |
 | 14 | Retrieve all alerts for a user | Yes |
 | 15 | Authenticate user using username and password | Yes |
 | 16 | Change user profile | Yes |
@@ -50,7 +50,7 @@ Currently testing the web services for our project.
 ## Test Run Report
 
 ```
-Total tests: 16. Passed: 10. Failed: 0. Skipped: 6.
+Total tests: 16. Passed: 16. Failed: 0. Skipped: 0.
 Test Run Successful.
 Test execution time: 2.3372 Seconds
 Completed.
