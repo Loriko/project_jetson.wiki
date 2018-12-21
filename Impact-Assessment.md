@@ -12,8 +12,8 @@ as long as other Canadian laws are not broken (for example, using monitoring equ
 
 The system under development will capture and process video information only (audio recording has little to no benefit for the use of this system), 
 and in real-time, eliminating the need to store recorded video data on permanent storage hardware. Even though this (recording of the public) would not be illegal in Canada,
-avoiding it will help reduce any risks that may or may not occur if video data was being saved.
-The system does however store key frames (image files) when certain conditions regarding the number of objects tracked are met. As mentionned previously, 
+avoiding it will help reduce any risks that may occur if the capture system was hacked and video data was somehow being saved.
+However, the system does store key frames (image files) when certain conditions regarding the number of objects tracked are met. As mentionned previously, 
 this, in general situations, does not break any Canadian laws, as long as the area captured is visible in public or the area is within property you own.
 
 The system deals with almost no personal information, except for the first and last names of users of the system.
@@ -27,7 +27,7 @@ Upon employment or accepting volunteers, personal information is collected by or
 Therefore, the fact that names of system users are stored is not a concern.
  
 The images of areas being monitored are not considered personal information, as they were publicly available or from an area considered private property.
-Anything or anyone on someone's private property should not have any expectations of privacy, with some areas mentionned previously being exceptions.
+Anything or anyone on someone else's private property should not have any expectations of privacy, with some areas mentionned previously being exceptions.
 
 IP and License Terms: MIT License
 
@@ -36,11 +36,11 @@ IP and License Terms: MIT License
 The main objective of a real-time monitoring system is to able to detect and identify objects in individual video frames.
 According to Springer Link (https://link.springer.com/article/10.1007/s11042-013-1568-8), capturing video frames in higher pixel resolutions,
 tends to improve detection probability. Capturing video frames in color instead of gray-scale (black and white) generally always leads to higher detection probabilities as well.
-Therefore, the system will be trained for a processing video captured in color in a resolution of 240p or higher. Anything lower in quality will reduce accuracy dramatically
+Therefore, the system will be trained for processing video captured in color with a resolution of 240p or higher. Anything lower in quality will reduce accuracy dramatically
 and is not a realistic option for developing a reliable system. 
 
 The system's image recognition software will be developed by a graduate student at the University of Ottawa who 
-is using one of the leading machnine learning technologies in the industry and adhering to best practices in the 
+is using one of the leading machnine learning technologies in the industry and adhering to best practices and standards in the 
 computer vision field. However, as this image recognition software is in fact out of scope of this project and we
 are not experts in the domain, additional details about its standards will not be discussed.
 
@@ -82,3 +82,11 @@ If this product were to launch, chances are that the company offering the system
 database. The embedded system would have to be maintained by the customer at his/her own costs. The installation of the embedded system on-site
 should be as simple as possible so that the customer can order the hardware, install the hardware and setup the capture functionality without
 any assistance. However, it would be beneficial if the company offered full installation services as well, for less experienced users.
+
+4. Potential Business Improvement
+Using a monitoring system in a business environment can allow businesses to ensure they have adequate staff at different times of the day.
+By analysing historical data collected by the system, managers can predict how busy everyday will be (as well as different times of day) and schedule their staff based on real data.
+Alerts can be sent to managers and supervisors when many customers/clients are in need service, and staff can be moved around or called in to satisfy the high demand of service.
+The opposite can also be done. When certain areas are less busy, the staff effort can be reassigned to perform different tasks.
+Overall, this system, if used properly, can improve customer satisfaction and staff efficiency, which may lead to financial improvements 
+for the business/organization.
