@@ -46,9 +46,10 @@ are not experts in the domain, additional details about its standards will not b
 
 ## Liability Issues
 
-Not every individual is comfortable of being video recorded without consent, nor does everyone agree with Canadian privacy laws. It is possible that 
-individuals decide to take this into their own hands and physically destroy the embedded system if it is in an insecure public environment.
-Theft of the equipment and hacking (such as data interception) of the system is also possible, however, this should not be a privacy concern. 
+Not every individual is comfortable of being video recorded/monitored without consent, nor does everyone agree with Canadian privacy laws. It is possible that 
+individuals decide to take this into their own hands and physically destroy camera hardware used by the system if it is in an insecure public environment.
+Theft of the hardware equipment and hacking (such as data interception) of the system is also possible, however, this should not be a privacy concern as
+there is no personal information that can be leaked. 
  
 ## Societal Issues
 
