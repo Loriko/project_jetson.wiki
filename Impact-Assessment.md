@@ -13,7 +13,7 @@ as long as other Canadian laws are not broken (for example, using monitoring equ
 The system under development will capture and process video information only (audio recording has little to no benefit for the use of this system), 
 and in real-time, eliminating the need to store recorded video data on permanent storage hardware. Even though this (recording of the public) would not be illegal in Canada,
 avoiding it will help reduce any risks that may occur if the capture system was hacked and video data was somehow being saved.
-However, the system does store key frames (image files) when certain conditions regarding the number of objects tracked are met. As mentionned previously, 
+However, the system does store key frames (image files) when certain conditions regarding the number of objects tracked are met. As mentioned previously, 
 this, in general situations, does not break any Canadian laws, as long as the area captured is visible in public or the area is within property you own.
 
 The system deals with almost no personal information, except for the first and last names of users of the system.
@@ -27,7 +27,7 @@ Upon employment or accepting volunteers, personal information is collected by or
 Therefore, the fact that names of system users are stored is not a concern.
  
 The images of areas being monitored are not considered personal information, as they were publicly available or from an area considered private property.
-Anything or anyone on someone else's private property should not have any expectations of privacy, with some areas mentionned previously being exceptions.
+Anything or anyone on someone else's private property should not have any expectations of privacy, with some areas mentioned previously being exceptions.
 
 IP and License Terms: MIT License
 
@@ -40,7 +40,7 @@ Therefore, the system will be trained for processing video captured in color wit
 and is not a realistic option for developing a reliable system. 
 
 The system's image recognition software will be developed by a graduate student at the University of Ottawa who 
-is using one of the leading machnine learning technologies in the industry and adhering to best practices and standards in the 
+is using one of the leading machine learning technologies in the industry and adhering to best practices and standards in the 
 computer vision field. However, as this image recognition software is in fact out of scope of this project and we
 are not experts in the domain, additional details about its standards will not be discussed.
 
