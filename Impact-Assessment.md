@@ -65,17 +65,17 @@ Benefits of using this system should begin in the short term and may include: in
 
 ## Financial Impact
 
-####1. Initial Costs:
+#### Initial Costs:
 There is an initial cost for all of the hardware to procure, as well as any paid third party libraries and/or software which would be required.
 The hardware required includes an Nvidia Jetson embedded system development kit with a camera module and a PC server for both the back-end and the database.
 No hardware is dedicated for the front-end, as any PC with Internet access which is available to the user can be used. We are assuming that the client
 who suggested this technology will provide us access to the Nvidia Jetson hardware required, for the next 12 months, eliminating the need of 
 purchasing this hardware ourselves.
 
-####2. Development Costs: 
+#### Development Costs: 
 As the 5 student software engineers are not being compensated for their work, development and initial software maintenance costs are non existent.
 
-####3. Deployment and Maintenance Costs:
+#### Deployment and Maintenance Costs:
 Depending on the customization of this system and the environment it is placed in, the hardware would have to be powered for a few hours a day to 
 running 24 hours/day non-stop, and the power consumption is a financial factor to consider. 
 If this product were to launch, chances are that the company offering the system would be responsible for maintaining a server for the back-end and the 
@@ -83,7 +83,7 @@ database. The embedded system would have to be maintained by the customer at his
 should be as simple as possible so that the customer can order the hardware, install the hardware and setup the capture functionality without
 any assistance. However, it would be beneficial if the company offered full installation services as well, for less experienced users.
 
-####4. Potential Business Improvement:
+#### Potential Business Improvement:
 Using a monitoring system in a business environment can allow businesses to ensure they have adequate staff at different times of the day.
 By analysing historical data collected by the system, managers can predict how busy everyday will be (as well as different times of day) and schedule their staff based on real data.
 Alerts can be sent to managers and supervisors when many customers/clients are in need service, and staff can be moved around or called in to satisfy the high demand of service.
