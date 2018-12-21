@@ -1,34 +1,48 @@
 ## Purpose of Page
 
-This page is meant to identify the potential impacts of the system being developed.
+This page presents many potential impacts of this software.
 
 ## Legal Issues
 
-At the time of writing, there are currently no laws against using video/audio equipment to record people or property open to public view.
-"Part VI - Invasion of Privacy" of the Canadian Criminal Code only prohibits the interception of private communications, under certain specific circumstances.
-View: http://laws-lois.justice.gc.ca/eng/acts/c-46/page-41.html#h-63 for more details.
+At the time of writing, there are currently **no laws** against using video/audio equipment to record people or property **open to public view**.
+**"Part VI - Invasion of Privacy"** of the **Canadian Criminal Code** only prohibits the interception of **private communications**, under certain specific circumstances.
+View: http://laws-lois.justice.gc.ca/eng/acts/c-46/page-41.html#h-63 for more details. 
+Therefore, as long as the area being monitored and/or recorded is private property, the owner(s) of this property can monitor/record as they wish without notifying people on this property of the surveillance/recording equipment, 
+as long as other Canadian laws are not broken (for example, using monitoring equipment in washroom/locker room/change room facilities).
 
-The system we are building will capture and process video information only (audio recording has little to no benefit for the use of this system), 
+The system under development will capture and process video information only (audio recording has little to no benefit for the use of this system), 
 and in real-time, eliminating the need to store recorded video data on permanent storage hardware. Even though this (recording of the public) would not be illegal in Canada,
-avoiding it will help reduce any risks that may or may not occur if video data was being saved. 
+avoiding it will help reduce any risks that may or may not occur if video data was being saved.
+The system does however store key frames (image files) when certain conditions regarding the number of objects tracked are met. As mentionned previously, 
+this, in general situations, does not break any Canadian laws, as long as the area captured is visible in public or the area is within property you own.
 
-IP and License Terms: Open-Source License
+The system deals with almost no personal information, except for the first and last names of users of the system.
+The Personal Information Protection and Electronic Documents Act (PIPEDA) states that organizations "must obtain an individual's consent 
+when they collect, use or disclose that individual's personal information. People have the right to access their personal
+information held by an organization. They also have the right to challenge its accuracy. Personal information can only be
+used for the purposes for which it was collected. If an organization is going to use it for another purpose, they must 
+obtain consent again. Individuals should also be assured that their information will be protected by appropriate safeguards."
+The users of the system consist of the organization owner and/or employees/volunteers of that organization. 
+Upon employment or accepting volunteers, personal information is collected by organizations and personal information agreements are signed by individuals.
+Therefore, the fact that names of system users are stored is not a concern.
+ 
+The images of areas being monitored are not considered personal information, as they were publicly available or from an area considered private property.
+Anything or anyone on someone's private property should not have any expectations of privacy, with some areas mentionned previously being exceptions.
+
+IP and License Terms: MIT License
 
 ## Standards
 
 The main objective of a real-time monitoring system is to able to detect and identify objects in individual video frames.
 According to Springer Link (https://link.springer.com/article/10.1007/s11042-013-1568-8), capturing video frames in higher pixel resolutions,
 tends to improve detection probability. Capturing video frames in color instead of gray-scale (black and white) generally always leads to higher detection probabilities as well.
+Therefore, the system will be trained for a processing video captured in color in a resolution of 240p or higher. Anything lower in quality will reduce accuracy dramatically
+and is not a realistic option for developing a reliable system. 
 
-As video capturing and displaying technology has made amazing improvements recently with Full HD (1920x1080) cameras, televisions and computer monitors becoming
-somewhat of the norm, obtaining hardware and developing software to support HD video (1280x720, 16:9 aspect ratio) capturing and processing should be the minimum
-quality to adopt for our system. Improving video quality increases the amount of information to process in real-time exponentially, therefore, the use of powerful 
-processing hardware and efficient processing algorithms becomes more and more crucial.
-
-Another important parameter to consider would be the frames per second of the video being captured. Ideally, the highest number possible supported by the camera interface
-would be best (most likely, 24, 30 or 60 fps). However, the benefit to fps ratio increases in a logarithmic way, and a target of 4 to 5 frames per second would be sufficient
-for our needs, without missing any significant amount of benefit. Having a few frames per second rather than something very low such as 0.5 fps, is that the system
-will have more opportunities to analyze the data, ignore noise and properly detect the object under monitoring.   
+The system's image recognition software will be developed by a graduate student at the University of Ottawa who 
+is using one of the leading machnine learning technologies in the industry and adhering to best practices in the 
+computer vision field. However, as this image recognition software is in fact out of scope of this project and we
+are not experts in the domain, additional details about its standards will not be discussed.
 
 ## Liability Issues
 
